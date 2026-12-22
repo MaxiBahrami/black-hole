@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Hole Explorer</title>
+<meta name="description" content="Travel to a black hole, fall in, and test ideas about it. Real physics, live in your browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Live view of the black hole. Drag to look around, scroll to move."></canvas>
+
+<header>
+  <h1>Black Hole Explorer</h1>
+  <div class="seg" id="levels" role="group" aria-label="Level"></div>
+  <span class="grow"></span>
+  <button id="shot" class="quiet">Save picture</button>
+  <button id="link" class="quiet">Copy link</button>
+  <button id="hide" class="quiet">Hide panels</button>
+</header>
+
+<section id="left" class="panel" aria-label="Controls">
+  <nav class="tabs" id="tabs" role="tablist">
+    <button role="tab" data-tab="travel">Travel</button><button role="tab" data-tab="ideas">Ideas</button>
+    <button role="tab" data-tab="lab">Lab</button><button role="tab" data-tab="learn">Missions</button>
+  </nav>
+  <div class="body" data-body="travel">
+    <div id="places" class="list"></div>
+    <label class="field">Which black hole<select id="mass"></select></label>
+    <label class="field">Brightness<input id="gain" type="range" min="-2" max="2" step="0.1" value="0"></label>
+    <div class="checks">
+      <label><input type="checkbox" id="shells"> Show the special places</label>
+      <label><input type="checkbox" id="gas" checked> Glowing gas</label>
+      <label><input type="checkbox" id="grid"> Coloured grid instead of stars</label>
+      <label><input type="checkbox" id="colour" checked> Colour and brightness change with speed</label>
+    </div>
+    <p class="hint">Drag to look around. Scroll, or W and S, to move closer or away. A and D go around, Q and E go up and down.</p>
+  </div>
+  <div class="body" data-body="ideas" hidden>
+    <div id="ideas" class="chips"></div>
+    <div id="idea"></div>
+    <label class="field" id="knobField"><span id="knobName"></span><output id="knobValue"></output><input id="knob" type="range"></label>
+    <div id="gasFields">
+      <label class="field">Heat of the gas<output id="heatValue"></output><input id="heat" type="range" min="2500" max="20000" step="100" value="4600"></label>
+      <label class="field">Size of the gas disk<output id="outerValue"></output><input id="outer" type="range" min="8" max="40" step="0.5" value="18"></label>
+    </div>
+  </div>
+  <div class="body" data-body="lab" hidden>
+    <div class="seg" id="kinds" role="group" aria-label="What to throw"><button data-kind="light">Light</button><button data-kind="matter">Matter</button></div>
+    <label class="field" id="speedField">Speed, share of light speed<output id="speedValue"></output><input id="speed" type="range" min="0" max="0.99" step="0.005" value="0.4"></label>
+    <div class="row"><button id="throw" class="main">Throw where I look</button><button id="fan">Fan of light</button><button id="clear">Clear</button></div>
+    <p class="hint" id="labHint">Or drag on the map: start where you press, aim where you drag. A simple click drops matter from rest.</p>
+    <div id="runs"></div>
+    <div class="row"><button id="csv">Save data (CSV)</button></div>
+    <div class="seg small" id="charts" role="group" aria-label="Graph"></div>
+    <figure><canvas id="chart" height="190"></canvas><figcaption id="chartNote"></figcaption></figure>
+  </div>
+  <div class="body" data-body="learn" hidden><div id="missions"></div></div>
+</section>
+
+<section id="right" class="panel" aria-label="Instruments">
+  <canvas id="map" aria-label="Map from above"></canvas>
+  <div class="row mapzoom"><span id="mapName">Map from above</span><button id="mapOut" aria-label="Show more on the map">−</button><button id="mapIn" aria-label="Show less on the map">+</button></div>
+  <dl id="dials"></dl>
+</section>
+
+<div id="say" role="status" aria-live="polite"></div>
+
+<section id="bar" aria-label="Flight">
+  <button data-go="hover">Hover</button><button data-go="orbit">Orbit</button><button data-go="fall" class="main">Fall</button>
+  <label class="against" id="againstBox"><input type="checkbox" id="against"> against the spin</label>
+  <span class="sep"></span>
+  <button id="pause" aria-label="Pause time">Pause</button>
+  <label class="rate"><span id="rateText"></span><input id="rate" type="range" min="-2" max="6" step="0.25" value="2" aria-label="Speed of time"></label>
+</section>
+
+<div id="card" class="panel" role="dialog" aria-modal="false" hidden><h2></h2><p></p><div class="row"></div></div>
+<div id="fail" hidden></div>
+<script src="physics.js"></script><script src="render.js"></script><script src="content.js"></script><script src="app.js"></script>
+</body>
+</html>

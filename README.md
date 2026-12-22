@@ -1,5 +1,11 @@
 # Black Hole
 
+**[Open the Black Hole Explorer](https://maxibahrami.github.io/black-hole/explorer/)**: fly to a black hole, fall in, and test ideas
+about it, live in your browser. For school, college and master's students.
+[How it works](explorer/README.md).
+
+It grew out of the Python program below.
+
 A black hole, computed from Einstein's theory of gravity in one Python file.
 No 3D engine and no graphics card: only NumPy, and Pillow to save the picture.
 
