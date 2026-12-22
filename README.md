@@ -4,6 +4,9 @@
 about it, live in your browser. For school, college and master's students.
 [How it works](explorer/README.md).
 
+**[Watch two black holes crash](https://maxibahrami.github.io/black-hole/explorer/merger.html)**: see and hear the
+gravitational waves, compare with crashes that LIGO measured, and solve a mystery signal.
+
 It grew out of the Python program below.
 
 A black hole, computed from Einstein's theory of gravity in one Python file.

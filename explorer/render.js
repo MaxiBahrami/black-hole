@@ -7,35 +7,8 @@ const BH = window.BH = window.BH || {}, P = BH.physics;
 const QUAD = `#version 300 es
 void main(){ vec2 p = vec2((gl_VertexID<<1)&2, gl_VertexID&2); gl_Position = vec4(p*2.-1.,0.,1.); }`;
 
-const TRACE = `#version 300 es
-precision highp float; precision highp int; precision highp sampler2D;
-out vec4 o;
-uniform vec2 uRes, uJit; uniform float uTan, uTime, uM, uA, uQ2, uRh, uFar, uEps, uGain;
-uniform int uSteps, uProbes, uSky, uHole, uDoppler, uShells, uInside, uClouds;
-uniform vec3 uPos; uniform vec4 uT0, uT1, uT2, uT3; uniform mat3 uCam;
-uniform float uCut, uTurn;           // how fast the horizon turns
-uniform float uCatch;          // light traced back below this radius never came out
-uniform vec4 uDisk;            // inner edge, outer edge, temperature, amount
-uniform vec4 uMarks;           // light circle, last stable orbit, ergosphere shown, horizon grid shown
-uniform vec3 uHoleW;           // wormhole: throat, place along the tunnel
-uniform sampler2D uNoise, uBody, uMilky, uTrack;
-const float PI = 3.14159265;
-
-float rad(vec3 x){ float w = dot(x,x)-uA*uA; return sqrt(max(.5*(w+sqrt(w*w+4.*uA*uA*x.z*x.z)),1e-7)); }
-void metric(vec3 x, out float r, out float H, out vec3 l){
-  r = rad(x); float W = r*r+uA*uA; H = uM*(2.*r*r*r-uQ2*r*r)/(r*r*r*r+uA*uA*x.z*x.z);
-  l = vec3((r*x.x+uA*x.y)/W, (r*x.y-uA*x.x)/W, x.z/r); }
-void flow(vec3 x, vec3 p, float pt, out vec3 dx, out vec3 dp, out float dt){
-  float r = rad(x), r2 = r*r, W = r2+uA*uA, D = r2*r2+uA*uA*x.z*x.z;
-  float H = uM*(2.*r2*r-uQ2*r2)/D;
-  vec3 l = vec3((r*x.x+uA*x.y)/W, (r*x.y-uA*x.x)/W, x.z/r);
-  float S = dot(l,p)-pt, xp = x.x*p.x+x.y*p.y, N = r*xp+uA*(x.y*p.x-x.x*p.y);
-  float Hr = uM*(6.*r2-2.*uQ2*r)/D-H*4.*r2*r/D, Hz = -2.*H*uA*uA*x.z/D;
-  float Sr = xp/W-2.*r*N/(W*W)-x.z*p.z/r2, A = .5*S*S*Hr+H*S*Sr, HS = H*S;
-  dt = -pt+HS; dx = p-HS*l;
-  dp = A*vec3(x.xy*(r2*r/D), x.z*r*W/D)+HS*vec3((r*p.x-uA*p.y)/W,(r*p.y+uA*p.x)/W,p.z/r)+vec3(0.,0.,.5*S*S*Hz); }
-
-vec3 body(float kelvin){ return texture(uBody, vec2(clamp((kelvin-1000.)/29000.,.002,.998),.5)).rgb; }
+/* stars, galaxy and grid, used by both pages. Needs uBody, uMilky, uSky, uDoppler and PI */
+const SKY = `vec3 body(float kelvin){ return texture(uBody, vec2(clamp((kelvin-1000.)/29000.,.002,.998),.5)).rgb; }
 float hash(vec3 p){ p = fract(p*vec3(.1031,.1030,.0973)); p += dot(p,p.yxz+33.33); return fract((p.x+p.y)*p.z); }
 
 vec3 stars(vec3 d, float shift, float pix){
@@ -68,6 +41,37 @@ vec3 sky(vec3 d, float shift, bool other, float pix){
   m *= vec3(exp(-.35*tint),1.,exp(.35*tint));
   return (m+stars(d,shift,pix))*gain; }
 
+`;
+
+const TRACE = `#version 300 es
+precision highp float; precision highp int; precision highp sampler2D;
+out vec4 o;
+uniform vec2 uRes, uJit; uniform float uTan, uTime, uM, uA, uQ2, uRh, uFar, uEps, uGain;
+uniform int uSteps, uProbes, uSky, uHole, uDoppler, uShells, uInside, uClouds;
+uniform vec3 uPos; uniform vec4 uT0, uT1, uT2, uT3; uniform mat3 uCam;
+uniform float uCut, uTurn;           // how fast the horizon turns
+uniform float uCatch;          // light traced back below this radius never came out
+uniform vec4 uDisk;            // inner edge, outer edge, temperature, amount
+uniform vec4 uMarks;           // light circle, last stable orbit, ergosphere shown, horizon grid shown
+uniform vec3 uHoleW;           // wormhole: throat, place along the tunnel
+uniform sampler2D uNoise, uBody, uMilky, uTrack;
+const float PI = 3.14159265;
+
+float rad(vec3 x){ float w = dot(x,x)-uA*uA; return sqrt(max(.5*(w+sqrt(w*w+4.*uA*uA*x.z*x.z)),1e-7)); }
+void metric(vec3 x, out float r, out float H, out vec3 l){
+  r = rad(x); float W = r*r+uA*uA; H = uM*(2.*r*r*r-uQ2*r*r)/(r*r*r*r+uA*uA*x.z*x.z);
+  l = vec3((r*x.x+uA*x.y)/W, (r*x.y-uA*x.x)/W, x.z/r); }
+void flow(vec3 x, vec3 p, float pt, out vec3 dx, out vec3 dp, out float dt){
+  float r = rad(x), r2 = r*r, W = r2+uA*uA, D = r2*r2+uA*uA*x.z*x.z;
+  float H = uM*(2.*r2*r-uQ2*r2)/D;
+  vec3 l = vec3((r*x.x+uA*x.y)/W, (r*x.y-uA*x.x)/W, x.z/r);
+  float S = dot(l,p)-pt, xp = x.x*p.x+x.y*p.y, N = r*xp+uA*(x.y*p.x-x.x*p.y);
+  float Hr = uM*(6.*r2-2.*uQ2*r)/D-H*4.*r2*r/D, Hz = -2.*H*uA*uA*x.z/D;
+  float Sr = xp/W-2.*r*N/(W*W)-x.z*p.z/r2, A = .5*S*S*Hr+H*S*Sr, HS = H*S;
+  dt = -pt+HS; dx = p-HS*l;
+  dp = A*vec3(x.xy*(r2*r/D), x.z*r*W/D)+HS*vec3((r*p.x-uA*p.y)/W,(r*p.y+uA*p.x)/W,p.z/r)+vec3(0.,0.,.5*S*S*Hz); }
+
+${SKY}
 vec4 disk(vec3 x, vec3 p, float pt, float t, float wide){
   float r = sqrt(max(dot(x.xy,x.xy)-uA*uA,1e-4)); if(r<uDisk.x||r>uDisk.y||uDisk.w<=0.) return vec4(0.);
   float s = sqrt(max(r-uQ2,1e-3)), om = s/(r*r+uA*s), w = (2.*r-uQ2)/(r*r);
@@ -183,12 +187,12 @@ function clouds(w, h, cx, cy, layers, fall, seed) {
   return out.map(v => v / sum); }
 
 BH.Renderer = class {
-  constructor(canvas) {
+  constructor(canvas, trace = TRACE) {
     const gl = this.gl = canvas.getContext("webgl2", { antialias: false, alpha: false, powerPreference: "high-performance", preserveDrawingBuffer: false });
     if (!gl) throw new Error("This browser has no WebGL 2, which the live view needs.");
     if (!gl.getExtension("EXT_color_buffer_float") && !gl.getExtension("EXT_color_buffer_half_float")) throw new Error("This graphics chip cannot store bright light values.");
     this.canvas = canvas; gl.bindVertexArray(gl.createVertexArray());
-    this.prog = Object.fromEntries(Object.entries({ trace: TRACE, down: DOWN, up: UP, show: SHOW }).map(([k, f]) => [k, this.program(f)]));
+    this.prog = Object.fromEntries(Object.entries({ trace, down: DOWN, up: UP, show: SHOW }).map(([k, f]) => [k, this.program(f)]));
     this.textures(); this.scale = Math.min(1, 900 / Math.max(innerHeight, 1)); this.size = [0, 0]; }
   program(frag) { const gl = this.gl, p = gl.createProgram();
     for (const [t, s] of [[gl.VERTEX_SHADER, QUAD], [gl.FRAGMENT_SHADER, frag]]) { const h = gl.createShader(t); gl.shaderSource(h, s); gl.compileShader(h);
@@ -221,17 +225,20 @@ BH.Renderer = class {
   bind(prog, to, texs) { const gl = this.gl; gl.useProgram(prog.p); gl.bindFramebuffer(gl.FRAMEBUFFER, to ? to.f : null); gl.viewport(0, 0, to ? to.w : this.canvas.width, to ? to.h : this.canvas.height);
     Object.entries(texs).forEach(([n, t], i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(prog.u[n], i); });
     if (prog.u.uRes) gl.uniform2f(prog.u.uRes, to ? to.w : this.canvas.width, to ? to.h : this.canvas.height); }
-  /* v: everything the picture depends on, made in app.js. samples > 1 gives a smoother still picture */
-  draw(v, samples = 1) {
-    const gl = this.gl, c = this.canvas, w = Math.max(64, Math.round(c.width * this.scale)), h = Math.max(64, Math.round(c.height * this.scale)); this.resize(w, h);
+  load(v, samples) { const gl = this.gl, { u } = this.prog.trace;
     gl.disable(gl.BLEND); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, this.trackTex); gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 512, 8, gl.RGBA, gl.FLOAT, this.track);
-    const { u } = this.prog.trace; this.bind(this.prog.trace, this.chain[0], { uNoise: this.noise, uBody: this.body, uMilky: this.milky, uTrack: this.trackTex });
+    this.bind(this.prog.trace, this.chain[0], { uNoise: this.noise, uBody: this.body, uMilky: this.milky, uTrack: this.trackTex });
     gl.uniform1f(u.uTan, v.tan); gl.uniform1f(u.uTime, v.time); gl.uniform1f(u.uM, v.k.M); gl.uniform1f(u.uA, v.k.a); gl.uniform1f(u.uQ2, v.k.q * v.k.q);
     gl.uniform1f(u.uRh, v.rh); gl.uniform1f(u.uCatch, v.lost); gl.uniform1f(u.uTurn, v.turn); gl.uniform1f(u.uCut, v.cut); gl.uniform1f(u.uFar, v.far); gl.uniform1f(u.uEps, v.eps); gl.uniform1f(u.uGain, v.gain / samples);
     gl.uniform1i(u.uSteps, v.steps); gl.uniform1i(u.uProbes, v.probes); gl.uniform1i(u.uSky, v.sky); gl.uniform1i(u.uHole, v.wormhole ? 1 : 0); gl.uniform1i(u.uDoppler, v.doppler ? 1 : 0);
     gl.uniform1i(u.uShells, v.shells ? 1 : 0); gl.uniform1i(u.uInside, v.inside ? 1 : 0); gl.uniform1i(u.uClouds, v.clouds ? 1 : 0);
     gl.uniform3fv(u.uPos, v.pos); v.tetrad.forEach((e, i) => gl.uniform4fv(u["uT" + i], e)); gl.uniformMatrix3fv(u.uCam, false, v.cam);
     gl.uniform4fv(u.uDisk, v.disk); gl.uniform4fv(u.uMarks, v.marks); gl.uniform3fv(u.uHoleW, v.hole);
+  }
+  /* v: everything the picture depends on, made in app.js. samples > 1 gives a smoother still picture */
+  draw(v, samples = 1) {
+    const gl = this.gl, c = this.canvas, w = Math.max(64, Math.round(c.width * this.scale)), h = Math.max(64, Math.round(c.height * this.scale)); this.resize(w, h);
+    this.load(v, samples); const { u } = this.prog.trace;
     if (samples > 1) { gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); }
     for (let i = 0; i < samples; i++) { gl.uniform2f(u.uJit, samples > 1 ? (i + .5) / samples - .5 : 0, samples > 1 ? (i * .618 + .3) % 1 - .5 : 0); gl.drawArrays(gl.TRIANGLES, 0, 3); }
     gl.disable(gl.BLEND);
@@ -241,4 +248,5 @@ BH.Renderer = class {
     gl.disable(gl.BLEND); const { u: q } = this.prog.show; this.bind(this.prog.show, null, { uTex: this.chain[0].t, uGlow: this.chain[1].t });
     gl.uniform1f(q.uFade, v.fade); gl.uniform1f(q.uWhite, v.white); gl.uniform1f(q.uBloom, .045); gl.uniform1f(q.uN, 1); gl.drawArrays(gl.TRIANGLES, 0, 3); }
 };
+BH.SKY = SKY;
 })();

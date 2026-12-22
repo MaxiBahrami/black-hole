@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two black holes crash</title>
+<meta name="description" content="Watch and hear two black holes crash. Change them, load real events, and solve a mystery signal.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='10' cy='16' r='7' fill='black' stroke='%23ffb45e' stroke-width='3'/><circle cx='24' cy='16' r='5' fill='black' stroke='%236fb1ff' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="two">
+<canvas id="view" tabindex="0" aria-label="Live view of two black holes. Drag to go around them, scroll to move closer or away."></canvas>
+<header>
+  <h1>Two black holes</h1>
+  <div class="seg" id="levels" role="group" aria-label="Level"></div>
+  <span class="grow"></span>
+  <a class="quiet" href="index.html">One black hole</a>
+  <button id="shot" class="quiet">Save picture</button>
+  <button id="hide" class="quiet">Hide panels</button>
+</header>
+<section id="left" class="panel" aria-label="Controls">
+  <nav class="tabs" id="tabs" role="tablist"><button role="tab" data-tab="crash">Crash</button><button role="tab" data-tab="listen">Wave</button><button role="tab" data-tab="mystery">Mystery</button></nav>
+  <div class="body" data-body="crash">
+    <p id="about" class="plain"></p>
+    <div id="events" class="chips"></div>
+    <p id="event" class="hint"></p>
+    <div id="masses">
+      <label class="field">First hole<output id="m1Value"></output><input id="m1" type="range" min="3" max="120" step="0.1"></label>
+      <label class="field">Second hole<output id="m2Value"></output><input id="m2" type="range" min="2.6" max="120" step="0.1"></label>
+    </div>
+    <label class="field">Spin of the first<output id="s1Value"></output><input id="s1" type="range" min="-0.9" max="0.9" step="0.01"></label>
+    <label class="field">Spin of the second<output id="s2Value"></output><input id="s2" type="range" min="-0.9" max="0.9" step="0.01"></label>
+    <label class="field">Distance from Earth<output id="farValue"></output><input id="far" type="range" min="1.6" max="4" step="0.01"></label>
+    <div class="row" id="views"></div>
+    <div class="checks"><label><input type="checkbox" id="waves" checked> Show the gravitational waves</label><label><input type="checkbox" id="grid"> Coloured grid instead of stars</label></div>
+  </div>
+  <div class="body" data-body="listen" hidden>
+    <p class="plain" id="soundText"></p>
+    <div class="row"><button id="real" class="main">Play the real sound</button><button id="high">Play it higher</button></div>
+    <p class="hint">Use headphones. The real sound is very low, and short.</p>
+    <canvas id="ring" height="190" aria-label="A ring of dots stretched by the wave"></canvas>
+    <p class="hint">A ring of dots when the wave passes. The stretch is drawn about a hundred billion billion times too big.</p>
+    <p class="plain" id="arm"></p>
+  </div>
+  <div class="body" data-body="mystery" hidden>
+    <p class="plain" id="mysteryText"></p>
+    <div id="here"></div>
+    <div class="score"><span>Match</span><output id="match"></output></div>
+    <div class="row"><button id="check" class="main">Check my answer</button><button id="fresh">New signal</button></div>
+    <p class="plain" id="answer" role="status"></p>
+  </div>
+</section>
+<section id="right" class="panel" aria-label="Instruments"><dl id="dials"></dl></section>
+<div id="say" role="status" aria-live="polite"></div>
+<section id="wave" class="panel" aria-label="The wave that reaches Earth"><canvas id="chart" height="118"></canvas></section>
+<section id="bar" aria-label="Time"><button id="again">Start again</button><button id="pause" class="main">Pause</button>
+  <label class="rate"><span id="rateText"></span><input id="rate" type="range" min="2" max="8.5" step="0.25" value="6.25" aria-label="Speed of time"></label></section>
+<div id="fail" hidden></div>
+<script src="physics.js"></script><script src="merge.js"></script><script src="render.js"></script><script src="render2.js"></script><script src="app2.js"></script>
+</body>
+</html>

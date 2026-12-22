@@ -9,6 +9,15 @@ Fly to a black hole, orbit it, fall in, and test ideas about it. It runs live in
 - **Lab:** throw light and matter, see the exact paths, compare graphs, save the data as CSV
 - **Three levels:** School, College and Master's, with ten missions
 
+## Two black holes
+
+A second page shows two black holes that crash:
+
+- **See** both holes bend the starlight, and the gravitational waves they send out
+- **Hear** the wave as sound, at its real pitch
+- **Compare** with five crashes that LIGO and Virgo measured
+- **Solve** a mystery signal: find the masses from the wave, like scientists do
+
 ## Start it on your computer
 
 Double-click `index.html`. If your browser refuses to start it that way, use a small local server:
@@ -28,7 +37,9 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `physics.js` | metric, orbits, falling, observers, real units |
 | `render.js` | the live picture, on the graphics chip |
 | `app.js` | travel, lab, map, graphs, missions |
-| `content.js` | all texts, at three levels |
+| `content.js` | all texts of the first page, at three levels |
+| `merge.js` | how two holes spiral in, crash and ring |
+| `render2.js`, `app2.js` | picture and controls of the second page |
 
 ## Is it right?
 
@@ -40,7 +51,13 @@ node tests/physics.test.js
 node tests/inside.test.js
 ```
 
-The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, and how the sky looks from inside.
+```bash
+node tests/merge.test.js
+```
+
+The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, how the sky looks from inside, and what LIGO and Virgo measured.
+
+`tests/light-check.js` runs in the browser. It compares the picture of two holes with a separate, slower program.
 
 ## What is simplified
 
@@ -48,4 +65,10 @@ The tests compare the code with results that are known exactly: light circles, l
 - The stars are invented.
 - Light bent by the wormhole is exact, but you cannot throw things there yet.
 - With spin or charge the journey stops at the inner horizon, because nobody knows what is really there.
+- **Two holes:** a perfect answer needs a supercomputer. The spiral uses the post-Newtonian formula TaylorT4, the crash the "backwards one body" formula, and the last hole fits to supercomputer results. The wave is only its main tone, so it carries 65 to 95% of the full energy.
+- The picture of two holes adds two exact holes together. That solves Einstein's equation when they are far apart and after they have become one, but not during the crash.
 - Colours far outside what eyes can see are shown as the nearest visible colour.
+
+## Sources
+
+Measured events: [Gravitational Wave Open Science Center](https://gwosc.org), and for GW250114 [arXiv:2509.08054](https://arxiv.org/abs/2509.08054) (its distance here is approximate).
