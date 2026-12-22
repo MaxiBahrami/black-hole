@@ -1,4 +1,4 @@
-:root{--ink:#f3ede4;--soft:#b9b0a4;--line:#ffffff1f;--glass:#0d0c0fd9;--lift:#ffffff12;--hot:#ffb45e;--hot-ink:#241300;--blue:#6fb1ff;--good:#7fd6a0;color-scheme:dark}
+:root{--labs:2;--ink:#f3ede4;--soft:#b9b0a4;--line:#ffffff1f;--glass:#0d0c0fd9;--lift:#ffffff12;--hot:#ffb45e;--hot-ink:#241300;--blue:#6fb1ff;--good:#7fd6a0;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{margin:0;height:100%;overflow:hidden;background:#000;color:var(--ink);font:15px/1.45 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}

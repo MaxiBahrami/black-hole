@@ -8,6 +8,8 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
 <link rel="stylesheet" href="style.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
+<script>/* the first visit after an update can still get the old style from the saved copy: open the page once more when the new copy is ready */
+if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = false; const again = () => { if (old && !sessionStorage.getItem("bh-again")) { sessionStorage.setItem("bh-again", 1); location.reload(); } }; navigator.serviceWorker.addEventListener("controllerchange", () => { navigator.serviceWorker.changed = true; again(); }); addEventListener("load", () => { old = !getComputedStyle(document.documentElement).getPropertyValue("--labs"); if (navigator.serviceWorker.changed) again(); }); }</script>
 </head>
 <body class="data photo sun book">
 <header>

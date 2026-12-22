@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-bf49d74347dd", FILES = {
+const VERSION = "black-hole-7c55123a8d01", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -14,13 +14,13 @@ const VERSION = "black-hole-bf49d74347dd", FILES = {
  "data/gw150914.js": "2ce7a1c3835d",
  "data/star.js": "bff2332fe073",
  "draw.js": "fc69c313c1ef",
- "galaxy.html": "c15c3071bf50",
+ "galaxy.html": "212a69d1b45a",
  "galaxy.js": "a37f2b83e8f6",
  "icons/180.png": "7a1060db82f8",
  "icons/192.png": "ab4a640f9543",
  "icons/512.png": "7229183a2d28",
  "index.html": "0d9e49b39046",
- "lab.html": "b1bbbf816d5d",
+ "lab.html": "8586f6cf055a",
  "lab.js": "286c54790d0d",
  "lang/fr.js": "b4023950bc7e",
  "lang/sv.js": "489aad368532",
@@ -38,7 +38,7 @@ const VERSION = "black-hole-bf49d74347dd", FILES = {
  "signal.html": "10dca74c0503",
  "signal.js": "093c7adfa375",
  "speed.js": "b2742f587b96",
- "style.css": "0fa773751c6a",
+ "style.css": "35770363b513",
  "sun.html": "e49a24577445",
  "sun.js": "0eda14aa8f50",
  "tasks.js": "b2cfb6f89b5c",
@@ -52,6 +52,8 @@ self.addEventListener("install", e => e.waitUntil((async () => { const box = awa
   await Promise.all(Object.entries(FILES).map(async ([f, h]) => { const r = await fetch(f + "?h=" + h, { cache: "no-store" }); if (!r.ok || await short(await r.clone().arrayBuffer()) !== h) throw new Error("not ready yet: " + f); await box.put(f, r); }));
   await self.skipWaiting(); })().catch(async err => { await caches.delete(VERSION); throw err; })));
 self.addEventListener("activate", e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith("black-hole-") && k !== VERSION) await caches.delete(k); await self.clients.claim(); })()));
+// Which page asks? One that is newer than this copy gets all its files from the internet, not our old ones
+const asking = (r, base) => { try { const p = new URL(r.referrer).pathname; return p.startsWith(base.pathname) ? p.slice(base.pathname.length) || "index.html" : ""; } catch { return ""; } };
 self.addEventListener("fetch", e => { const u = new URL(e.request.url), base = new URL("./", self.location); if (e.request.method !== "GET" || u.origin !== base.origin || !u.pathname.startsWith(base.pathname)) return;
-  const f = u.pathname.slice(base.pathname.length) || "index.html"; if (!(f in FILES)) return;
+  const f = u.pathname.slice(base.pathname.length) || "index.html"; const page = e.request.mode === "navigate" ? "" : asking(e.request, base); if (page.endsWith(".html") && !(page in FILES)) return e.respondWith(fetch(e.request, { cache: "no-cache" }).catch(async () => await (await caches.open(VERSION)).match(f) || Response.error())); if (!(f in FILES)) return;
   e.respondWith(caches.open(VERSION).then(c => c.match(f)).then(r => r || fetch(e.request))); });

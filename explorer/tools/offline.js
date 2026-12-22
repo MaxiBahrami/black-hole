@@ -11,8 +11,10 @@ self.addEventListener("install", e => e.waitUntil((async () => { const box = awa
   await Promise.all(Object.entries(FILES).map(async ([f, h]) => { const r = await fetch(f + "?h=" + h, { cache: "no-store" }); if (!r.ok || await short(await r.clone().arrayBuffer()) !== h) throw new Error("not ready yet: " + f); await box.put(f, r); }));
   await self.skipWaiting(); })().catch(async err => { await caches.delete(VERSION); throw err; })));
 self.addEventListener("activate", e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith("black-hole-") && k !== VERSION) await caches.delete(k); await self.clients.claim(); })()));
+// Which page asks? One that is newer than this copy gets all its files from the internet, not our old ones
+const asking = (r, base) => { try { const p = new URL(r.referrer).pathname; return p.startsWith(base.pathname) ? p.slice(base.pathname.length) || "index.html" : ""; } catch { return ""; } };
 self.addEventListener("fetch", e => { const u = new URL(e.request.url), base = new URL("./", self.location); if (e.request.method !== "GET" || u.origin !== base.origin || !u.pathname.startsWith(base.pathname)) return;
-  const f = u.pathname.slice(base.pathname.length) || "index.html"; if (!(f in FILES)) return;
+  const f = u.pathname.slice(base.pathname.length) || "index.html"; const page = e.request.mode === "navigate" ? "" : asking(e.request, base); if (page.endsWith(".html") && !(page in FILES)) return e.respondWith(fetch(e.request, { cache: "no-cache" }).catch(async () => await (await caches.open(VERSION)).match(f) || Response.error())); if (!(f in FILES)) return;
   e.respondWith(caches.open(VERSION).then(c => c.match(f)).then(r => r || fetch(e.request))); });
 `;
 if (require.main === module) { fs.writeFileSync(path.join(root, "sw.js"), code); console.log(files.length + " files, " + Math.round(files.reduce((s, f) => s + fs.statSync(path.join(root, f)).size, 0) / 1024) + " kB, version " + version); }
