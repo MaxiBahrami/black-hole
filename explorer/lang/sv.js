@@ -1751,5 +1751,293 @@
 "{0} of {1} right":
   "{0} av {1} rätt",
 "Your answers are only in this tab. They are gone when you close it.":
-  "Dina svar finns bara i den här fliken. De försvinner när du stänger den."
+  "Dina svar finns bara i den här fliken. De försvinner när du stänger den.",
+"Picture":
+  "Bild",
+"Automatic":
+  "Automatisk",
+"Beautiful":
+  "Vacker",
+"Fast":
+  "Snabb",
+"Show the speed":
+  "Visa hastigheten",
+"{0} pictures per second, {1}% of full size":
+  "{0} bilder per sekund, {1} % av full storlek",
+"After the first visit, all pages also open without internet.":
+  "Efter första besöket öppnas alla sidor även utan internet.",
+"The Sun":
+  "Solen",
+"From the Sun to a torn star":
+  "Från solen till en sönderriven stjärna",
+"Test Einstein with an eclipse, like in 1919. Then let a black hole tear a star apart, and find out when it glows.":
+  "Testa Einstein med en solförmörkelse, som 1919. Låt sedan ett svart hål slita sönder en stjärna och ta reda på när den lyser.",
+"The Sun and a torn star":
+  "Solen och en sönderriven stjärna",
+"Star number":
+  "Stjärna nummer",
+"This star moves":
+  "Den här stjärnan flyttas",
+"Never look at the Sun without real eclipse glasses. On 2 August 2027 the Moon covers the Sun over southern Spain, North Africa and Arabia.":
+  "Titta aldrig på solen utan riktiga solförmörkelseglasögon. Den 2 augusti 2027 täcker månen solen över södra Spanien, Nordafrika och Arabien.",
+"Distance from the middle of the Sun":
+  "Avstånd från solens mitt",
+"The star moves":
+  "Stjärnan flyttas",
+"How far the star has moved":
+  "Hur långt stjärnan har flyttats",
+"At the edge of the Sun":
+  "Vid solens kant",
+"Closest distance to the hole":
+  "Minsta avstånd till hålet",
+"Still together":
+  "Håller ihop",
+"How steep the line is":
+  "Hur brant linjen är",
+"Mass of the hole":
+  "Hålets massa",
+"Everything here is computed on this page. The photo plates are made up, with stars and errors like in 1919.":
+  "Allt här räknas ut på sidan. Fotoplåtarna är påhittade, med stjärnor och fel som 1919.",
+"1. The Sun goes dark":
+  "1. Solen blir mörk",
+"In a total eclipse the Moon covers the Sun, and you can see stars beside it in the middle of the day. Switch gravity on and watch the stars.":
+  "Vid en total solförmörkelse täcker månen solen, och du kan se stjärnor bredvid den mitt på dagen. Slå på gravitationen och titta på stjärnorna.",
+"Light has no mass, but it follows space, and the Sun bends space. So the light of a star behind the Sun reaches us from a slightly different direction. Switch gravity on, and choose a star to see how far it moves.":
+  "Ljus har ingen massa, men det följer rummet, och solen kröker rummet. Därför når ljuset från en stjärna bakom solen oss från en lite annan riktning. Slå på gravitationen och välj en stjärna för att se hur långt den flyttas.",
+"In a weak field light turns by α = 4GM/(c²b), where b is how far from the middle of the Sun it passes. The stars are far behind the Sun, so we see the whole angle: the picture of the star moves outwards by α.":
+  "I ett svagt fält svänger ljuset med α = 4GM/(c²b), där b är hur långt från solens mitt det passerar. Stjärnorna är långt bakom solen, så vi ser hela vinkeln: bilden av stjärnan flyttas utåt med α.",
+"Which way do the stars move?":
+  "Åt vilket håll flyttas stjärnorna?",
+"Away from the Sun":
+  "Bort från solen",
+"Towards the Sun":
+  "Mot solen",
+"They stay where they are":
+  "De står still",
+"Right! The light bends towards the Sun, so the star looks further out. At the edge of the Sun it is 1.75 arc seconds. That is a coin seen from 3 km away.":
+  "Rätt! Ljuset böjs mot solen, så stjärnan ser ut att vara längre ut. Vid solens kant är det 1,75 bågsekunder. Det är ett mynt på 3 km avstånd.",
+"Not quite. Switch gravity off and on again, and watch one star close to the Sun.":
+  "Inte riktigt. Slå av och på gravitationen igen och titta på en stjärna nära solen.",
+"2. How strong is it?":
+  "2. Hur stark är den?",
+"Move the star closer and further away. Write down a few places. What happens when the star is twice as far from the middle of the Sun?":
+  "Flytta stjärnan närmare och längre bort. Skriv upp några platser. Vad händer när stjärnan är dubbelt så långt från solens mitt?",
+"The shift gets smaller with distance. Write down a few places, for example 1, 2 and 4 radii of the Sun. Which rule do you see?":
+  "Förskjutningen blir mindre med avståndet. Skriv upp några platser, till exempel 1, 2 och 4 solradier. Vilken regel ser du?",
+"Write down a few points. The angle falls as 1/b, not as 1/b² like the force. The force is weaker further out, but the light also feels it for longer, over a path that grows with b.":
+  "Skriv upp några punkter. Vinkeln avtar som 1/b, inte som 1/b² som kraften. Kraften är svagare längre ut, men ljuset känner den också längre, över en sträcka som växer med b.",
+"Twice as far from the middle. How much does the star move then?":
+  "Dubbelt så långt från mitten. Hur mycket flyttas stjärnan då?",
+"Just as much":
+  "Lika mycket",
+"Half as much":
+  "Hälften så mycket",
+"A quarter as much":
+  "En fjärdedel så mycket",
+"Right! Twice as far, half as much. That is how the astronomers of 1919 could use stars that were not close to the edge.":
+  "Rätt! Dubbelt så långt, hälften så mycket. Därför kunde astronomerna 1919 använda stjärnor som inte låg nära kanten.",
+"Not quite. Write down the shift at 2 and at 4, and compare the numbers.":
+  "Inte riktigt. Skriv upp förskjutningen vid 2 och vid 4 och jämför talen.",
+"3. Be Eddington":
+  "3. Var Eddington",
+"In 1919 astronomers travelled to Brazil and to an island off Africa to test Einstein. They compared a photo from the eclipse with a photo of the same stars at night. Now it is your turn. Put the circle on the bright spot and write it down.":
+  "1919 reste astronomer till Brasilien och till en ö utanför Afrika för att testa Einstein. De jämförde ett foto från solförmörkelsen med ett foto av samma stjärnor på natten. Nu är det din tur. Lägg cirkeln på den ljusa fläcken och skriv upp.",
+"Three answers were possible in 1919. No bending at all. Newton's half, 0.88 at the edge, if light falls like a stone. Or 1.75 from Einstein. Measure at least four stars and see which one fits.":
+  "Tre svar var möjliga 1919. Ingen böjning alls. Newtons hälft, 0,88 vid kanten, om ljus faller som en sten. Eller 1,75 från Einstein. Mät minst fyra stjärnor och se vilket som passar.",
+"The page fits E in shift = E/x with least squares. Newton's value is what a particle with the speed of light would get, 2GM/(c²b). The other half comes from the curvature of space. In 1919 the two best sets of plates gave 1.98 and 1.61. A third, blurry set came out near Newton's half and was left out. People still discuss that choice.":
+  "Sidan anpassar E i förskjutning = E/x med minsta kvadratmetoden. Newtons värde är vad en partikel med ljusets fart skulle få, 2GM/(c²b). Den andra hälften kommer från rummets krökning. 1919 gav de två bästa serierna av plåtar 1,98 och 1,61. En tredje, suddig serie hamnade nära Newtons hälft och togs inte med. Det valet diskuteras än i dag.",
+"Which answer fits your measurements?":
+  "Vilket svar passar dina mätningar?",
+"Light does not bend":
+  "Ljuset böjs inte",
+"Newton's half: 0.88″":
+  "Newtons hälft: 0,88″",
+"Einstein: 1.75″":
+  "Einstein: 1,75″",
+"Yes! Your stars say {0}. On 7 November 1919 the newspapers wrote about it, and Einstein was famous all over the world.":
+  "Ja! Dina stjärnor säger {0}. Den 7 november 1919 skrev tidningarna om det, och Einstein blev känd i hela världen.",
+"Your own measurements say {0} at the edge of the Sun. Which of the three is closest to that?":
+  "Dina egna mätningar säger {0} vid solens kant. Vilket av de tre är närmast?",
+"4. A star gets too close":
+  "4. En stjärna kommer för nära",
+"This black hole is as heavy as a million Suns, and a star like our Sun flies past it. The hole pulls harder on the near side than on the far side, so the star gets stretched. How close can it come before most of it is torn off? Choose a distance and let it go.":
+  "Det här svarta hålet är lika tungt som en miljon solar, och en stjärna som vår sol flyger förbi. Hålet drar hårdare i den nära sidan än i den bortre, så stjärnan sträcks ut. Hur nära kan den komma innan det mesta slits loss? Välj ett avstånd och släpp i väg den.",
+"The star holds itself together with Gm/R². The hole stretches it with GMR/r³. Set them equal, and you get r = R·(M/m)^(1/3). Compute it for a million Suns, with R = 0.7 million km. Then test it on a star made of 500 dots of gas.":
+  "Stjärnan håller ihop sig med Gm/R². Hålet sträcker den med GMR/r³. Sätt dem lika, så får du r = R·(M/m)^(1/3). Räkna ut det för en miljon solar, med R = 0,7 miljoner km. Testa det sedan på en stjärna av 500 gasprickar.",
+"500 dots of gas with their own gravity and pressure (smoothed particles, γ = 5/3), on a parabola in Newton's gravity. The tearing distance R(M/m)^(1/3) is only an estimate: this star already loses its skin at 1.7 times that. Find where it loses half.":
+  "500 gasprickar med egen gravitation och eget tryck (SPH, γ = 5/3), på en parabel i Newtons gravitation. Rivavståndet R(M/m)^(1/3) är bara en uppskattning: den här stjärnan tappar sitt yttersta skikt redan vid 1,7 gånger det. Hitta var den förlorar hälften.",
+"5. The light of a torn star":
+  "5. Ljuset från en sönderriven stjärna",
+"About half of the star comes back to the hole, bit by bit. It gets hot and glows for months. In the graph, every dot shows how much comes back per day. Tilt the line until it follows the dots.":
+  "Ungefär hälften av stjärnan kommer tillbaka till hålet, bit för bit. Den blir het och lyser i månader. I diagrammet visar varje prick hur mycket som kommer tillbaka per dag. Luta linjen tills den följer prickarna.",
+"When a dot comes back depends on its energy. The graph shows how much comes back per day. Both sides count in powers of ten, so a rule like “time to the power of p” is a straight line. Tilt it until it fits, and read off p.":
+  "När en prick kommer tillbaka beror på dess energi. Diagrammet visar hur mycket som kommer tillbaka per dag. Båda axlarna räknar i tiopotenser, så en regel som ”tiden upphöjt till p” blir en rät linje. Luta den tills den passar och läs av p.",
+"Kepler gives t ∝ (−E)^(−3/2). If the gas is spread evenly over the energies, then dM/dt = dM/dE · dE/dt ∝ t^(−5/3). The dots are the star from step 4, at 0.9 times the tearing distance. Real light does not always follow this, because it also depends on how the gas cools.":
+  "Kepler ger t ∝ (−E)^(−3/2). Om gasen är jämnt fördelad över energierna blir dM/dt = dM/dE · dE/dt ∝ t^(−5/3). Prickarna är stjärnan från steg 4, vid 0,9 gånger rivavståndet. Verkligt ljus följer inte alltid detta, för det beror också på hur gasen svalnar.",
+"6. Swallowed whole":
+  "6. Slukad hel",
+"Now the star falls straight in. A small hole tears it apart before it arrives. But a giant hole is so wide that the star is inside before the pull gets too strong. How heavy must the hole be?":
+  "Nu faller stjärnan rakt in. Ett litet hål sliter sönder den innan den är framme. Men ett jättehål är så brett att stjärnan är inne innan det drar för hårt. Hur tungt måste hålet vara?",
+"The tearing distance grows with the cube root of the mass. The edge of the hole grows with the mass itself. So for heavy holes the edge is further out than the tearing distance. Find the mass where the two lines cross.":
+  "Rivavståndet växer med kubikroten ur massan. Hålets kant växer med själva massan. Därför ligger kanten längre ut än rivavståndet för tunga hål. Hitta massan där de två linjerna korsas.",
+"Set 2GM/c² = R(M/m)^(1/3) and you get M = m(Rc²/2Gm)^(3/2). For a straight fall from far away, Newton's equations are exact if the time is the star's own time, and so is the stretching 2GM/r³. A spinning hole or a bigger star moves the limit up.":
+  "Sätt 2GM/c² = R(M/m)^(1/3), så får du M = m(Rc²/2Gm)^(3/2). För ett rakt fall från långt bort är Newtons ekvationer exakta om tiden är stjärnans egen tid, och likaså sträckningen 2GM/r³. Ett snurrande hål eller en större stjärna flyttar gränsen uppåt.",
+"{0} million km":
+  "{0} miljoner km",
+"{0} million Suns":
+  "{0} miljoner solar",
+"at night":
+  "på natten",
+"distance, in radii of the Sun":
+  "avstånd, i solradier",
+"Einstein":
+  "Einstein",
+"Newton":
+  "Newton",
+"no bending":
+  "ingen böjning",
+"the hole":
+  "hålet",
+"as wide as the Sun":
+  "lika bred som solen",
+"tearing distance":
+  "rivavstånd",
+"closest distance, in million km":
+  "minsta avstånd, i miljoner km",
+"comes back":
+  "kommer tillbaka",
+"flies away":
+  "flyger bort",
+"days after the star was torn":
+  "dagar efter att stjärnan slets sönder",
+"mass of the hole, in million Suns":
+  "hålets massa, i miljoner solar",
+"edge of the hole":
+  "hålets kant",
+"The sky beside the dark Sun":
+  "Himlen bredvid den mörka solen",
+"One star, near the Sun or further away":
+  "En stjärna, nära solen eller längre bort",
+"How far the star moves, in arc seconds":
+  "Hur långt stjärnan flyttas, i bågsekunder",
+"The eclipse plate, with the places at night as circles":
+  "Plåten från solförmörkelsen, med platserna på natten som cirklar",
+"Star {0}, very close":
+  "Stjärna {0}, mycket nära",
+"Your measurements, in arc seconds":
+  "Dina mätningar, i bågsekunder",
+"The star, from close by":
+  "Stjärnan på nära håll",
+"The way past the hole, from above":
+  "Vägen förbi hålet, uppifrån",
+"How much of the star stays together":
+  "Hur mycket av stjärnan som håller ihop",
+"The torn star, from above":
+  "Den sönderrivna stjärnan, uppifrån",
+"How much comes back per day":
+  "Hur mycket som kommer tillbaka per dag",
+"Distance from the middle of the hole, in million km":
+  "Avstånd från hålets mitt, i miljoner km",
+"Nothing was torn off. The star flies on, a bit shaken.":
+  "Inget slets loss. Stjärnan flyger vidare, lite omskakad.",
+"The star lost {0} of itself, but most of it stays together.":
+  "Stjärnan förlorade {0} av sig själv, men det mesta håller ihop.",
+"Torn apart! Only {0} still holds together.":
+  "Sönderriven! Bara {0} håller fortfarande ihop.",
+"When it reached the edge, the star was {0} times as long as before.":
+  "När stjärnan nådde kanten var den {0} gånger så lång som förut.",
+"It went in as round as before. From outside you see no flash.":
+  "Den for in lika rund som förut. Utifrån ser man ingen blixt.",
+"The dark Sun with stars around it. With gravity, every star has moved away from the Sun, the closest ones most.":
+  "Den mörka solen med stjärnor runt omkring. Med gravitation har varje stjärna flyttats bort från solen, de närmaste mest.",
+"The dark Sun with stars around it. Gravity is off.":
+  "Den mörka solen med stjärnor runt omkring. Gravitationen är av.",
+"The dark Sun and one star. A line shows how far it has moved outwards.":
+  "Den mörka solen och en stjärna. En linje visar hur långt den har flyttats utåt.",
+"Graph of your points: the shift gets smaller with distance.":
+  "Diagram över dina punkter: förskjutningen blir mindre med avståndet.",
+"The eclipse plate: seven stars around the dark Sun, each a little further out than at night.":
+  "Plåten från solförmörkelsen: sju stjärnor runt den mörka solen, var och en lite längre ut än på natten.",
+"One star, very close: a bright spot, a cross where it was at night, and your blue circle. Use the slider to move the circle.":
+  "En stjärna, mycket nära: en ljus fläck, ett kors där den var på natten och din blå cirkel. Flytta cirkeln med reglaget.",
+"Graph of your measurements with three curves: Einstein, Newton's half, and no bending.":
+  "Diagram över dina mätningar med tre kurvor: Einstein, Newtons hälft och ingen böjning.",
+"The star after the pass: most of it is still together.":
+  "Stjärnan efter passagen: det mesta håller fortfarande ihop.",
+"The star after the pass: a long stream of gas.":
+  "Stjärnan efter passagen: en lång ström av gas.",
+"The star, a round ball of glowing gas.":
+  "Stjärnan, en rund boll av glödande gas.",
+"The way of the star around the hole.":
+  "Stjärnans väg runt hålet.",
+"Graph: how much of the star stays together at each distance you tried.":
+  "Diagram: hur mycket av stjärnan som håller ihop vid varje avstånd du har provat.",
+"A long stream of gas. Half of it comes back, the other half flies away.":
+  "En lång ström av gas. Hälften kommer tillbaka, den andra hälften flyger bort.",
+"Graph: the amount that comes back per day falls along a straight line. Your blue line can be tilted.":
+  "Diagram: mängden som kommer tillbaka per dag faller längs en rät linje. Din blå linje kan lutas.",
+"The star falls towards the hole.":
+  "Stjärnan faller mot hålet.",
+"Graph with two lines against the mass of the hole: the edge rises faster than the tearing distance and crosses it near 110 million Suns.":
+  "Diagram med två linjer mot hålets massa: kanten stiger snabbare än rivavståndet och korsar det nära 110 miljoner solar.",
+"″ means arc seconds. In the picture the shift is drawn {0} times too big. The real one is far too small to see.":
+  "″ betyder bågsekunder. I bilden är förskjutningen ritad {0} gånger för stor. Den verkliga är alldeles för liten för att synas.",
+"{0} radii of the Sun":
+  "{0} solradier",
+"Comes back":
+  "Kommer tillbaka",
+"Flies away for ever":
+  "Flyger bort för alltid",
+"The first piece is back after":
+  "Den första biten är tillbaka efter",
+"{0} days":
+  "{0} dagar",
+"It is torn at":
+  "Den slits sönder vid",
+"The edge is at":
+  "Kanten ligger vid",
+"Switch gravity off":
+  "Slå av gravitationen",
+"Switch gravity on":
+  "Slå på gravitationen",
+"Let the star go":
+  "Släpp i väg stjärnan",
+"First switch gravity on, and watch.":
+  "Slå först på gravitationen och titta.",
+"Measure at least four stars first. You have {0}.":
+  "Mät minst fyra stjärnor först. Du har {0}.",
+"Einstein is right, but your stars say {0}. Measure once more, with the circle in the middle of the spot.":
+  "Einstein har rätt, men dina stjärnor säger {0}. Mät en gång till, med cirkeln mitt på fläcken.",
+"First let the star go at this distance.":
+  "Släpp först i väg stjärnan på det här avståndet.",
+"At this distance most of the star stays together. Go closer.":
+  "På det här avståndet håller det mesta av stjärnan ihop. Gå närmare.",
+"Yes, it is torn here. But is that the largest distance? Try a little further out.":
+  "Ja, här slits den sönder. Men är det det största avståndet? Prova lite längre ut.",
+"Found it! The simple rule gives 70 million km, half the way from the Sun to the Earth. Your star of 500 dots lost more than half of itself at {0}.":
+  "Du hittade det! Den enkla regeln ger 70 miljoner km, halva vägen från solen till jorden. Din stjärna av 500 prickar förlorade mer än hälften av sig själv vid {0}.",
+"A good fit! The theory says −5/3, which is −1.67. In 2014 telescopes saw a real torn star fade like this, 290 million light years away. The hole there weighs about 2 million Suns.":
+  "Det passar bra! Teorin säger −5/3, alltså −1,67. 2014 såg teleskop en verklig sönderriven stjärna blekna så här, 290 miljoner ljusår bort. Hålet där väger ungefär 2 miljoner solar.",
+"Not yet. Your line is too flat: the last dots lie below it.":
+  "Inte än. Din linje är för flack: de sista prickarna ligger under den.",
+"Not yet. Your line is too steep: the last dots lie above it.":
+  "Inte än. Din linje är för brant: de sista prickarna ligger över den.",
+"First let the star fall at least once.":
+  "Låt först stjärnan falla minst en gång.",
+"Yes! From about 110 million Suns a star like ours goes in whole. So the heaviest holes in the universe eat in the dark. You went from the Sun to a torn star!":
+  "Ja! Från ungefär 110 miljoner solar går en stjärna som vår in hel. De tyngsta hålen i universum äter alltså i mörkret. Du har rest från solen till en sönderriven stjärna!",
+"Not yet. Here the star is torn before it reaches the edge. Find where the lines cross.":
+  "Inte än. Här slits stjärnan sönder innan den når kanten. Hitta var linjerna korsas.",
+"The star does go in whole here. But a lighter hole can do that too. Find where the lines cross.":
+  "Stjärnan går in hel här. Men ett lättare hål kan också göra det. Hitta var linjerna korsas.",
+"Written down: {0} at {1} radii.":
+  "Uppskrivet: {0} vid {1} radier.",
+"Written down: {0}. Here is the next star.":
+  "Uppskrivet: {0}. Här är nästa stjärna.",
+"Written down: {0}. That was the last star.":
+  "Uppskrivet: {0}. Det var den sista stjärnan.",
+"New plates, with new small errors.":
+  "Nya plåtar, med nya små fel.",
+"Test Einstein, then watch a black hole tear a star apart.":
+  "Testa Einstein och se sedan ett svart hål slita sönder en stjärna."
 };

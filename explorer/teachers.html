@@ -28,6 +28,7 @@ a{color:var(--hot)}
 @page{size:A4;margin:14mm 15mm}
 @media print{.write{height:32px}body{background:#fff;font-size:10.6pt;line-height:1.36}nav{display:none}.sheet{margin:0;padding:0;max-width:none;break-after:page}.sheet:last-child{break-after:auto}h1{font-size:19pt}h2{font-size:12.5pt;margin-top:10pt}.lead{font-size:11.5pt}.small{font-size:9.2pt}a{color:inherit;text-decoration:none}}
 </style>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
 </head>
 <body>
 <nav><a href="index.html">Black Hole Explorer</a><button data-lang="en">English</button><button data-lang="sv">Svenska</button><button id="print">Print</button></nav>
@@ -202,6 +203,7 @@ const show = l => { document.documentElement.lang = l; for (const m of document.
 let kept = null; try { kept = localStorage.getItem("bh-lang"); } catch {}
 const asked = new URLSearchParams(location.search).get("lang") || kept || navigator.language; show(/^sv/.test(asked) ? "sv" : "en");
 for (const b of document.querySelectorAll("[data-lang]")) b.onclick = () => show(b.dataset.lang); document.querySelector("#print").onclick = () => print();
+if ("serviceWorker" in navigator && (location.protocol === "https:" || new URLSearchParams(location.search).has("offline"))) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 </script>
 </body>
 </html>

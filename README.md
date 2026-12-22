@@ -13,12 +13,17 @@ Clean the noise, find the wave, and hear it.
 **[Take a photo of a black hole](https://maxibahrami.github.io/black-hole/explorer/photo.html)**: build a telescope as big as the Earth,
 measure the ring, and weigh the black hole.
 
+**[Go from the Sun to a torn star](https://maxibahrami.github.io/black-hole/explorer/sun.html)**: test Einstein with an eclipse like in 1919,
+then let a black hole tear a star apart.
+
 **[For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html)**: a ready lesson of 45 minutes with worksheets and answers,
 in English and Swedish.
 
-**[Notebook 1: falling](notebooks/1_falling.ipynb)**: the physics in simple Python. Run it in your browser and change it.
+**Notebooks**: the physics in simple Python. Run them in your browser and change them.
+[1: falling](notebooks/1_falling.ipynb), [2: light](notebooks/2_light.ipynb), [3: the real wave from 2015](notebooks/3_waves.ipynb),
+[4: how long can you live after falling in?](notebooks/4_how_long.ipynb)
 
-The Explorer has guided tours, and speaks English, Swedish and French.
+The Explorer has guided tours, speaks English, Swedish and French, and opens without internet after the first visit.
 
 It grew out of the Python program below.
 

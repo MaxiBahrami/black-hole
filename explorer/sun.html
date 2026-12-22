@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>From the Sun to a torn star</title>
+<meta name="description" content="Test Einstein with an eclipse, like in 1919. Then let a black hole tear a star apart, and find out when it glows.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
+</head>
+<body class="data photo sun">
+<header>
+  <h1>The Sun and a torn star</h1>
+  <div class="seg" id="levels" role="group" aria-label="Level"></div>
+  <span class="grow"></span>
+  <a href="index.html">One black hole</a>
+  <a href="merger.html">Two black holes</a>
+  <a href="signal.html">Real recording</a>
+  <a href="photo.html">Photo</a>
+</header>
+<section id="left" class="panel" aria-label="Steps">
+  <nav class="tabs" id="steps" role="tablist" aria-label="Steps"></nav>
+  <div class="body">
+    <h2 id="title"></h2>
+    <p class="plain" id="text"></p>
+    <div data-step="1" class="stack">
+      <label class="field">Star number<output id="pickValue"></output><input id="pick" type="range" min="0" max="6" step="1"></label>
+      <div class="score"><span>This star moves</span><output id="moves"></output></div>
+      <p class="hint" id="times"></p>
+      <p class="hint">Never look at the Sun without real eclipse glasses. On 2 August 2027 the Moon covers the Sun over southern Spain, North Africa and Arabia.</p>
+    </div>
+    <div data-step="2" class="stack">
+      <label class="field">Distance from the middle of the Sun<output id="awayValue"></output><input id="away" type="range" min="1" max="8" step="0.1"></label>
+      <div class="score"><span>The star moves</span><output id="much"></output></div>
+    </div>
+    <div data-step="3" class="stack">
+      <label class="field">How far the star has moved<output id="ringValue"></output><input id="circle" type="range" min="0" max="2.5" step="0.02"></label>
+      <div class="score"><span>At the edge of the Sun</span><output id="fit"></output></div>
+      <div class="row"><button id="again">Start over</button></div>
+    </div>
+    <div data-step="4" class="stack">
+      <label class="field">Closest distance to the hole<output id="passValue"></output><input id="pass" type="range" min="30" max="160" step="1"></label>
+      <div class="score"><span>Still together</span><output id="part"></output></div>
+    </div>
+    <div data-step="5" class="stack">
+      <label class="field">How steep the line is<output id="slopeValue"></output><input id="slope" type="range" min="-3" max="0" step="0.01"></label>
+      <dl id="fate"></dl>
+    </div>
+    <div data-step="6" class="stack">
+      <label class="field">Mass of the hole<output id="heavyValue"></output><input id="heavy" type="range" min="6" max="9" step="0.02"></label>
+      <dl id="sizes"></dl>
+    </div>
+    <p class="ask" id="ask"></p>
+    <div class="answers" id="answers"></div>
+    <p class="plain" id="answer" role="status"></p>
+    <div class="row"><button id="check">Check my answer</button><button id="next" class="main">Next step</button></div>
+  </div>
+</section>
+<main id="charts">
+  <figure class="panel"><figcaption id="cap1"></figcaption><canvas id="one" role="img"></canvas></figure>
+  <figure class="panel" id="second"><figcaption id="cap2"></figcaption><canvas id="two" role="img"></canvas></figure>
+  <figure class="panel" id="third"><figcaption id="cap3"></figcaption><canvas id="three" role="img"></canvas></figure>
+</main>
+<section id="bar" aria-label="Controls"><button id="act" class="main"></button></section>
+<p id="credit">Everything here is computed on this page. The photo plates are made up, with stars and errors like in 1919.</p>
+<div id="fail" hidden></div>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="data/star.js"></script><script src="sun.js"></script><script src="app5.js"></script>
+</body>
+</html>

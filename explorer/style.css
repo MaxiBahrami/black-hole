@@ -157,9 +157,9 @@ header a:hover{background:var(--lift)}
 #welcome .row a{color:var(--ink);padding:7px 8px}
 /* a full menu on smaller screens */
 header .seg{flex:none}header button,header a{white-space:nowrap}
-@media (min-width:761px) and (max-width:1420px){header{gap:2px}header>a,header>button{padding:7px 8px;font-size:14px}}
-@media (min-width:761px) and (max-width:1210px){#shot,#link{display:none}header .seg button{padding:6px 9px}}
-@media (min-width:761px) and (max-width:940px){header:has(#tours) h1,.two header h1,.photo header h1{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}}
+@media (min-width:761px) and (max-width:1520px){header{gap:2px}header>a,header>button{padding:7px 8px;font-size:14px}}
+@media (min-width:761px) and (max-width:1290px){#shot,#link{display:none}header .seg button{padding:6px 9px}}
+@media (min-width:761px) and (max-width:1010px){header:has(#tours) h1,.two header h1,.data header h1{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}}
 /* class mode: big text, one task at a time */
 #task{position:fixed;left:16px;top:64px;width:460px;max-height:calc(100% - 80px);overflow:auto;padding:16px 20px;font-size:20px;line-height:1.4;z-index:2}
 #task h2{font-size:29px;outline:none}#task p{margin:0 0 12px}#task .hint{font-size:16px}#task .ask{font-weight:600}
@@ -179,3 +179,10 @@ body.aiming::after{content:"";position:fixed;left:50%;top:50%;width:26px;height:
 @page{size:A4;margin:14mm 15mm}
 @media print{:root{color-scheme:light;background:#fff}#result .noprint{display:none}#result td,#result th{padding:6px 12px 6px 0}html,body{height:auto;overflow:visible;background:#fff}body>*:not(#result){display:none!important}body::after{display:none!important}#result{position:static;padding:0;font-size:11pt}#result h2{font-size:20pt}#result table{font-size:10.5pt}#result .row{display:none}#result input{border:0;border-bottom:1px solid #8d8377;border-radius:0}#result tr{break-inside:avoid}}
 @media screen and (max-width:760px) and (orientation:landscape){body.aiming::after{top:16%}}
+#settings h2:not(:first-child){margin-top:14px}#meter{position:fixed;left:50%;top:62px;transform:translateX(-50%);z-index:5;pointer-events:none;background:#000c;color:#fff;border-radius:6px;padding:4px 10px;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* the eclipse and the torn star */
+.sun #charts.e1{grid-template-columns:1fr}.sun #charts.e3,.sun #charts.e4{grid-template-rows:minmax(0,1fr) 200px}.sun #charts.e4{grid-template-columns:1.5fr 1fr}
+.sun #answers{display:flex;flex-direction:column;gap:8px}.sun #ask{font-weight:600;margin:0}.sun .e3 #two{cursor:crosshair;touch-action:none}.sun #fit,.sun #part{white-space:nowrap}
+@media (max-width:760px){.sun #charts[class]{grid-template-columns:1fr;grid-template-rows:none}.sun .e2 #two,.sun .e5 #two,.sun .e6 #two{height:220px}}
+@media (min-width:761px) and (max-width:850px){header>a,header>button{padding:7px 4px;font-size:13px}header .seg button{padding:6px 7px;font-size:14px}}
+@media (max-width:400px){header a,header #hide,header #tours,#lang{padding:6px 3px;font-size:12px}header .seg button{padding:6px 8px;font-size:14px}}

@@ -33,7 +33,7 @@ function choose(i) { const e = EVENTS[i]; S.event = i; S.p = { m1: e.m1, m2: e.m
 const place = () => P.place(S.R, S.th, S.ph, { a: 0 }), HOLE = { M: 1, a: 0, q: 0 };
 function frame(fine) { const x = place(), T = P.tetrad(x, P.hover(x, HOLE), HOLE), tall = innerWidth < innerHeight ? 1.7 : 1, low = tall > 1 && !document.body.classList.contains("clean") ? .4 : 0, c = Math.cos(low), s = Math.sin(low),   // on a phone the holes sit above the panels
      far = Math.max(78, S.R * 1.35);
-  return { tan: .5 * tall, now: S.t + S.R, gain: 1.35, far, eps: fine ? .09 : .15, steps: fine ? 420 : 190, x1: S.sol.x1, x2: S.sol.x2, waves: $("#waves").checked ? 1 : 0, sky: $("#grid").checked ? 1 : 0, pos: x, tetrad: T.e, cam: [0, 0, 1, -s, -c, 0, -c, s, 0], fade: 1, white: 0 }; }
+  return { tan: .5 * tall, now: S.t + S.R, gain: 1.35, far, eps: fine ? .09 : BH.speed.step(true) * 1.15, steps: fine ? 420 : 190, x1: S.sol.x1, x2: S.sol.x2, waves: $("#waves").checked ? 1 : 0, sky: $("#grid").checked ? 1 : 0, pos: x, tetrad: T.e, cam: [0, 0, 1, -s, -c, 0, -c, s, 0], fade: 1, white: 0 }; }
 
 /* ---------- numbers ---------- */
 const num = (v, d = 3) => !isFinite(v) ? "–" : v === 0 ? "0" : Math.abs(v) >= 1e6 || Math.abs(v) < 1e-3 ? dec(v.toExponential(1)).replace(/e([+-])(\d+)/, (_, s, e) => "×10" + (s === "-" ? "⁻" : "") + [...e].map(c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[c]).join("")) : Math.abs(v) >= 1000 ? Math.round(v).toLocaleString(BH.lang) : dec(String(+v.toPrecision(d)));
@@ -102,13 +102,13 @@ for (const n of ["pointerup", "pointercancel"]) cv.addEventListener(n, e => fing
 const keys = new Set(); addEventListener("keydown", e => { if (e.metaKey || e.ctrlKey || e.altKey || /INPUT|SELECT/.test(e.target.tagName) && e.target.type !== "checkbox") return; const k = e.key.toLowerCase(); if (k.startsWith("arrow") || "wasd".includes(k) && k.length === 1) { keys.add(k); e.preventDefault(); } if (k === " " && e.target.tagName !== "BUTTON") { $("#pause").click(); e.preventDefault(); } }); addEventListener("keyup", e => keys.delete(e.key.toLowerCase())); addEventListener("blur", () => keys.clear());
 
 /* ---------- the loop ---------- */
-let last = 0, sum = 0, n = 0, ui = 0; function resize() { const d = Math.min(devicePixelRatio || 1, 1.5); cv.width = Math.round(innerWidth * d); cv.height = Math.round(innerHeight * d); S.dirty = true; } addEventListener("resize", resize);
+let last = 0, ui = 0; function resize() { const d = Math.min(devicePixelRatio || 1, 1.5); cv.width = Math.round(innerWidth * d); cv.height = Math.round(innerHeight * d); S.dirty = true; } addEventListener("resize", resize);
 cv.addEventListener("webglcontextlost", e => { e.preventDefault(); $("#fail").hidden = false; $("#fail").textContent = tr("The graphics chip stopped the live view. Reload the page to start again."); });
-function tick(now) { requestAnimationFrame(tick); const real = (now - last) / 1000, dt = Math.min(real, .05); last = now; const f = (a, b) => (keys.has(a) ? 1 : 0) - (keys.has(b) ? 1 : 0), k1 = f("s", "w"), k2 = f("d", "a") + f("arrowright", "arrowleft"), k3 = f("arrowdown", "arrowup");
+function tick(now) { requestAnimationFrame(tick); const real = (now - last) / 1000, dt = Math.min(real, .1); last = now; const f = (a, b) => (keys.has(a) ? 1 : 0) - (keys.has(b) ? 1 : 0), k1 = f("s", "w"), k2 = f("d", "a") + f("arrowright", "arrowleft"), k3 = f("arrowdown", "arrowup");
   if (k1) zoom(k1 * dt); if (k2 || k3) { S.ph += k2 * dt * .8; S.th = clamp(S.th + k3 * dt * .8, .05, Math.PI - .05); S.dirty = true; }
   if (S.goal) { const e = BH.calm ? 1 : 1 - Math.exp(-dt * 2.2); S.th += (S.goal.th - S.th) * e; S.R += (S.goal.R - S.R) * e; S.dirty = true; if (Math.abs(S.goal.R - S.R) < .02) S.goal = null; }
   S.slow = S.rate * clamp(Math.abs(S.t + 12) / 260, .13, 1); if (!S.paused) { S.t += S.slow * dt; S.dirty = true; if (S.t > S.sol.tEnd) { S.t = S.sol.tEnd; S.paused = true; paint(); } story(); }
-  if (S.dirty) { view.draw(frame()); S.dirty = false; if (real < .3) { sum += real; if (++n >= 24) { const a = sum / n; S.fps = 1 / a; if (a > .03) view.scale = Math.max(.3, view.scale * Math.max(.75, .024 / a)); else if (a < .0235) view.scale = Math.min(1, view.scale * 1.08); n = sum = 0; } } }
+  if (S.dirty) { view.draw(frame()); S.dirty = false; BH.speed.drawn(view, real); }
   if (now - ui > 60) { ui = now; dials(); chart(); ring(); } }
 /* the view in words, for people who can't see it */
 BH.describe = () => { const s = S.sol, o = s.at(S.t), u = P.units(s.m), low = S.th < .6 || S.th > 2.5; if (S.t > s.tTouch) say(S.t > 45 ? "One black hole is left: a calm, round, black disk with bent starlight around it. The waves have gone." : "The two holes have just become one. It still shakes a little, and the last big waves run outwards.");

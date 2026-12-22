@@ -62,6 +62,8 @@ void metric(vec3 x, out float r, out float H, out vec3 l){
   r = rad(x); float W = r*r+uA*uA; H = uM*(2.*r*r*r-uQ2*r*r)/(r*r*r*r+uA*uA*x.z*x.z);
   l = vec3((r*x.x+uA*x.y)/W, (r*x.y-uA*x.x)/W, x.z/r); }
 void flow(vec3 x, vec3 p, float pt, out vec3 dx, out vec3 dp, out float dt){
+  if(uA==0.&&uQ2==0.){      // no spin and no charge: the same rule, but much shorter
+    float q = length(x); vec3 n = x/q; float B = dot(n,p), K = 2.*uM/q*(B-pt); dt = K-pt; dx = p-K*n; dp = (K*p-(.5*(B-pt)+B)*K*n)/q; return; }
   float r = rad(x), r2 = r*r, W = r2+uA*uA, D = r2*r2+uA*uA*x.z*x.z;
   float H = uM*(2.*r2*r-uQ2*r2)/D;
   vec3 l = vec3((r*x.x+uA*x.y)/W, (r*x.y-uA*x.x)/W, x.z/r);
@@ -190,9 +192,9 @@ function bodyColours() {
 function clouds(w, h, cx, cy, layers, fall, seed) {
   const out = new Float32Array(w * h); let s = seed; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647; let amp = 1, sum = 0;
   for (let L = 0; L < layers; L++, cx *= 2, cy *= 2, amp *= fall) { const g = Float32Array.from({ length: cx * cy }, rnd); sum += amp;
-    for (let y = 0; y < h; y++) { const v = y / h * cy, j = Math.floor(v), f = v - j, fy = f * f * (3 - 2 * f), a = (j % cy) * cx, b = ((j + 1) % cy) * cx;
-      for (let x = 0; x < w; x++) { const u = x / w * cx, i = Math.floor(u), e = u - i, fx = e * e * (3 - 2 * e), i0 = i % cx, i1 = (i + 1) % cx;
-        out[y * w + x] += amp * ((g[a + i0] * (1 - fx) + g[a + i1] * fx) * (1 - fy) + (g[b + i0] * (1 - fx) + g[b + i1] * fx) * fy); } } }
+    const rows = new Float32Array(cy * w);          // first along every row of dots, then between the rows
+    for (let x = 0; x < w; x++) { const u = x / w * cx, i = Math.floor(u), e = u - i, fx = e * e * (3 - 2 * e), i0 = i % cx, i1 = (i + 1) % cx; for (let j = 0; j < cy; j++) rows[j * w + x] = g[j * cx + i0] * (1 - fx) + g[j * cx + i1] * fx; }
+    for (let y = 0; y < h; y++) { const v = y / h * cy, j = Math.floor(v), f = v - j, fy = f * f * (3 - 2 * f), a = (j % cy) * w, b = ((j + 1) % cy) * w, k = y * w; for (let x = 0; x < w; x++) out[k + x] += amp * (rows[a + x] * (1 - fy) + rows[b + x] * fy); } }
   return out.map(v => v / sum); }
 
 BH.Renderer = class {
@@ -257,5 +259,5 @@ BH.Renderer = class {
     gl.disable(gl.BLEND); const { u: q } = this.prog.show; this.bind(this.prog.show, null, { uTex: this.chain[0].t, uGlow: this.chain[1].t });
     gl.uniform1f(q.uFade, v.fade); gl.uniform1f(q.uWhite, v.white); gl.uniform1f(q.uBloom, .045); gl.uniform1f(q.uN, 1); gl.drawArrays(gl.TRIANGLES, 0, 3); }
 };
-BH.SKY = SKY;
+BH.SKY = SKY; BH.TRACE = TRACE;
 })();

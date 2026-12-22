@@ -148,7 +148,7 @@ function frame(fine) {
   const T = P.tetrad(S.x, S.u, S.k), L = look(); let cam = [...L.r, ...L.u, ...L.f];
   if (worm()) cam = [L.r, L.u, L.f].flatMap(v => [0, 1, 2].map(i => v[0] * T.flat[0][i] + v[1] * T.flat[1][i] + v[2] * T.flat[2][i]));
   const inner = newton() ? 2.4 : Math.max(S.isco, .6), shells = $("#shells").checked, portrait = innerWidth < innerHeight ? 1.5 : 1, expo = Math.pow(clamp(S.lapse, .02, 1), 3.2);
-  return { tan: .5 * portrait, time: S.t, k: S.k, rh: S.rh, lost: S.rh + Math.min(.03 * S.rh, S.rph ? .5 * (S.rph - S.rh) : .01), far: Math.max(70, S.r * 1.6), eps: fine ? .06 : .1, steps: worm() ? 420 : fine ? 460 : 230, gain: 2 ** +$("#gain").value * expo * 1.15, probes: S.probes.reduce((n, p, i) => p ? i + 1 : n, 0),
+  return { tan: .5 * portrait, time: S.t, k: S.k, rh: S.rh, lost: S.rh + Math.min(.03 * S.rh, S.rph ? .5 * (S.rph - S.rh) : .01), far: Math.max(70, S.r * 1.6), eps: fine ? .06 : BH.speed.step(S.k.a > 0 || S.k.q > 0), steps: worm() ? 420 : fine ? 460 : 230, gain: 2 ** +$("#gain").value * expo * 1.15, probes: S.probes.reduce((n, p, i) => p ? i + 1 : n, 0),
     sky: $("#grid").checked ? 1 : 0, wormhole: worm(), doppler: $("#colour").checked && !newton(), shells, cut: S.cut, inside: S.rh > 0 && S.r < S.rh && !newton(), turn: S.rh ? S.k.a / (S.rh ** 2 + S.k.a ** 2) : 0, clouds: !BH.calm, pos: S.x, tetrad: T.e, cam,
     disk: [inner, Math.max(+$("#outer").value, inner * 1.3), +$("#heat").value, $("#gas").checked ? 1 : 0], marks: [S.rph, S.isco, S.k.a > 0 ? 1 : 0, shells ? 1 : 0], hole: [S.b, S.l, 0], fade: S.fade, white: S.white }; }
 
@@ -286,13 +286,13 @@ for (const n of ["pointerup", "pointercancel"]) cv.addEventListener(n, e => fing
 cv.addEventListener("wheel", e => { e.preventDefault(); if (S.mode !== "hover") return; if (S.goal) S.goal = null; nudge(clamp(e.deltaY, -60, 60) * .0022); }, { passive: false });
 
 /* ---------- the loop ---------- */
-let last = 0, slow = 0, n = 0, lastUi = 0;
+let last = 0, lastUi = 0;
 function resize() { const d = Math.min(devicePixelRatio || 1, 1.5); cv.width = Math.round(innerWidth * d); cv.height = Math.round(innerHeight * d); S.dirty = true; } addEventListener("resize", resize);
 cv.addEventListener("webglcontextlost", e => { e.preventDefault(); $("#fail").hidden = false; $("#fail").textContent = tr("The graphics chip stopped the live view. Reload the page to start again."); });
 function tick(now) {
   requestAnimationFrame(tick); const real = (now - last) / 1000, dt = Math.min(real, .1); last = now; if (!S.k) return; move(dt); watch();
   if (S.white > 0 && S.ended) { S.fade = 0; S.white = Math.max(0, S.white - dt * .35); S.dirty = true; } else if (S.ended && !newton()) { if (S.fade > .12) { S.fade = Math.max(.12, S.fade - dt * .6); S.dirty = true; } }
-  if (S.dirty) { view.draw(frame()); S.dirty = false; if (real < 2) { slow += real; n++; if (n >= 24 || n >= 6 && slow > 1) { const a = slow / n; S.fps = 1 / a; if (a > .030) view.scale = Math.max(a > .06 ? .12 : Math.min(.3, view.scale), view.scale * Math.max(a > .15 ? .45 : .75, .024 / a)); else if (a < .0235) view.scale = Math.min(1, view.scale * 1.08); n = slow = 0; } } }
+  if (S.dirty) { view.draw(frame()); S.dirty = false; BH.speed.drawn(view, real); }
   map(); if (now - lastUi > 150) { lastUi = now; dials(); if (S.tab === "lab") { runs(); chart(); } } }
 const h = new URLSearchParams(location.hash.slice(1)), first = BH.IDEAS[h.get("idea")] ? h.get("idea") : "still", kn = first === "naked" ? "qn" : BH.IDEAS[first].knob, okay = (v, a, b, d) => v !== null && isFinite(v) ? clamp(+v, a, b) : d;
 if (kn && h.has("knob")) S.knobs[kn] = okay(h.get("knob"), BH.KNOBS[kn].min, BH.KNOBS[kn].max, S.knobs[kn]);
@@ -311,5 +311,5 @@ BH.describe = describe; BH.remember = () => { if (S.touring) return null; const 
 if (["travel", "ideas", "lab", "learn"].includes(h.get("tab"))) S.tab = h.get("tab");
 if (worm()) { S.goal = null; S.l = okay(h.get("l"), -60, 60, Math.max(S.r, 6)); if (S.l < 0) S.yaw = Math.PI; }
 missions(); tab(S.tab); paint(); requestAnimationFrame(t => { last = t; tick(t); });
-Object.assign(BH, { nudge, goTo, aim: aimAt, inside, paint, fall, orbit, setIdea, launch, look, view, tab });
+Object.assign(BH, { frame, nudge, goTo, aim: aimAt, inside, paint, fall, orbit, setIdea, launch, look, view, tab });
 })();

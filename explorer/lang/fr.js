@@ -1751,5 +1751,293 @@
 "{0} of {1} right":
   "{0} sur {1} justes",
 "Your answers are only in this tab. They are gone when you close it.":
-  "Tes réponses sont seulement dans cet onglet. Elles disparaissent quand tu le fermes."
+  "Tes réponses sont seulement dans cet onglet. Elles disparaissent quand tu le fermes.",
+"Picture":
+  "Image",
+"Automatic":
+  "Automatique",
+"Beautiful":
+  "Belle",
+"Fast":
+  "Rapide",
+"Show the speed":
+  "Afficher la vitesse",
+"{0} pictures per second, {1}% of full size":
+  "{0} images par seconde, {1} % de la taille réelle",
+"After the first visit, all pages also open without internet.":
+  "Après la première visite, toutes les pages s'ouvrent aussi sans internet.",
+"The Sun":
+  "Le Soleil",
+"From the Sun to a torn star":
+  "Du Soleil à une étoile déchirée",
+"Test Einstein with an eclipse, like in 1919. Then let a black hole tear a star apart, and find out when it glows.":
+  "Teste Einstein avec une éclipse, comme en 1919. Puis laisse un trou noir déchirer une étoile et découvre quand elle brille.",
+"The Sun and a torn star":
+  "Le Soleil et une étoile déchirée",
+"Star number":
+  "Étoile numéro",
+"This star moves":
+  "Cette étoile se déplace de",
+"Never look at the Sun without real eclipse glasses. On 2 August 2027 the Moon covers the Sun over southern Spain, North Africa and Arabia.":
+  "Ne regarde jamais le Soleil sans vraies lunettes d'éclipse. Le 2 août 2027, la Lune cachera le Soleil au-dessus du sud de l'Espagne, de l'Afrique du Nord et de l'Arabie.",
+"Distance from the middle of the Sun":
+  "Distance au centre du Soleil",
+"The star moves":
+  "L'étoile se déplace de",
+"How far the star has moved":
+  "Déplacement de l'étoile",
+"At the edge of the Sun":
+  "Au bord du Soleil",
+"Closest distance to the hole":
+  "Distance minimale au trou",
+"Still together":
+  "Encore ensemble",
+"How steep the line is":
+  "Pente de la droite",
+"Mass of the hole":
+  "Masse du trou",
+"Everything here is computed on this page. The photo plates are made up, with stars and errors like in 1919.":
+  "Tout est calculé sur cette page. Les plaques photo sont inventées, avec des étoiles et des erreurs comme en 1919.",
+"1. The Sun goes dark":
+  "1. Le Soleil s'éteint",
+"In a total eclipse the Moon covers the Sun, and you can see stars beside it in the middle of the day. Switch gravity on and watch the stars.":
+  "Pendant une éclipse totale, la Lune cache le Soleil et on voit des étoiles à côté de lui en plein jour. Active la gravité et regarde les étoiles.",
+"Light has no mass, but it follows space, and the Sun bends space. So the light of a star behind the Sun reaches us from a slightly different direction. Switch gravity on, and choose a star to see how far it moves.":
+  "La lumière n'a pas de masse, mais elle suit l'espace, et le Soleil courbe l'espace. La lumière d'une étoile située derrière le Soleil nous arrive donc d'une direction un peu différente. Active la gravité et choisis une étoile pour voir de combien elle se déplace.",
+"In a weak field light turns by α = 4GM/(c²b), where b is how far from the middle of the Sun it passes. The stars are far behind the Sun, so we see the whole angle: the picture of the star moves outwards by α.":
+  "Dans un champ faible, la lumière tourne de α = 4GM/(c²b), où b est la distance à laquelle elle passe du centre du Soleil. Les étoiles sont loin derrière le Soleil, nous voyons donc l'angle entier : l'image de l'étoile se déplace de α vers l'extérieur.",
+"Which way do the stars move?":
+  "Dans quel sens les étoiles se déplacent-elles ?",
+"Away from the Sun":
+  "En s'éloignant du Soleil",
+"Towards the Sun":
+  "Vers le Soleil",
+"They stay where they are":
+  "Elles ne bougent pas",
+"Right! The light bends towards the Sun, so the star looks further out. At the edge of the Sun it is 1.75 arc seconds. That is a coin seen from 3 km away.":
+  "Exact ! La lumière est courbée vers le Soleil, donc l'étoile paraît plus loin. Au bord du Soleil, c'est 1,75 seconde d'arc : une pièce de monnaie vue à 3 km.",
+"Not quite. Switch gravity off and on again, and watch one star close to the Sun.":
+  "Pas tout à fait. Désactive puis réactive la gravité et regarde une étoile proche du Soleil.",
+"2. How strong is it?":
+  "2. Quelle est sa force ?",
+"Move the star closer and further away. Write down a few places. What happens when the star is twice as far from the middle of the Sun?":
+  "Rapproche et éloigne l'étoile. Note quelques positions. Que se passe-t-il quand l'étoile est deux fois plus loin du centre du Soleil ?",
+"The shift gets smaller with distance. Write down a few places, for example 1, 2 and 4 radii of the Sun. Which rule do you see?":
+  "Le décalage diminue avec la distance. Note quelques positions, par exemple 1, 2 et 4 rayons du Soleil. Quelle règle vois-tu ?",
+"Write down a few points. The angle falls as 1/b, not as 1/b² like the force. The force is weaker further out, but the light also feels it for longer, over a path that grows with b.":
+  "Note quelques points. L'angle diminue comme 1/b, et non comme 1/b² comme la force. La force est plus faible au loin, mais la lumière la subit aussi plus longtemps, sur un trajet qui croît avec b.",
+"Twice as far from the middle. How much does the star move then?":
+  "Deux fois plus loin du centre. De combien l'étoile se déplace-t-elle alors ?",
+"Just as much":
+  "Autant",
+"Half as much":
+  "Deux fois moins",
+"A quarter as much":
+  "Quatre fois moins",
+"Right! Twice as far, half as much. That is how the astronomers of 1919 could use stars that were not close to the edge.":
+  "Exact ! Deux fois plus loin, deux fois moins. C'est ainsi que les astronomes de 1919 ont pu utiliser des étoiles qui n'étaient pas près du bord.",
+"Not quite. Write down the shift at 2 and at 4, and compare the numbers.":
+  "Pas tout à fait. Note le décalage à 2 et à 4, puis compare les nombres.",
+"3. Be Eddington":
+  "3. Dans la peau d'Eddington",
+"In 1919 astronomers travelled to Brazil and to an island off Africa to test Einstein. They compared a photo from the eclipse with a photo of the same stars at night. Now it is your turn. Put the circle on the bright spot and write it down.":
+  "En 1919, des astronomes sont partis au Brésil et sur une île au large de l'Afrique pour tester Einstein. Ils ont comparé une photo de l'éclipse avec une photo des mêmes étoiles la nuit. À toi maintenant. Place le cercle sur la tache claire et note la valeur.",
+"Three answers were possible in 1919. No bending at all. Newton's half, 0.88 at the edge, if light falls like a stone. Or 1.75 from Einstein. Measure at least four stars and see which one fits.":
+  "Trois réponses étaient possibles en 1919. Aucune déviation. La moitié de Newton, 0,88 au bord, si la lumière tombe comme une pierre. Ou 1,75 selon Einstein. Mesure au moins quatre étoiles et vois laquelle convient.",
+"The page fits E in shift = E/x with least squares. Newton's value is what a particle with the speed of light would get, 2GM/(c²b). The other half comes from the curvature of space. In 1919 the two best sets of plates gave 1.98 and 1.61. A third, blurry set came out near Newton's half and was left out. People still discuss that choice.":
+  "La page ajuste E dans décalage = E/x par les moindres carrés. La valeur de Newton est celle d'une particule à la vitesse de la lumière, 2GM/(c²b). L'autre moitié vient de la courbure de l'espace. En 1919, les deux meilleures séries de plaques ont donné 1,98 et 1,61. Une troisième, floue, était proche de la moitié de Newton et a été écartée. Ce choix est encore discuté.",
+"Which answer fits your measurements?":
+  "Quelle réponse correspond à tes mesures ?",
+"Light does not bend":
+  "La lumière n'est pas déviée",
+"Newton's half: 0.88″":
+  "La moitié de Newton : 0,88″",
+"Einstein: 1.75″":
+  "Einstein : 1,75″",
+"Yes! Your stars say {0}. On 7 November 1919 the newspapers wrote about it, and Einstein was famous all over the world.":
+  "Oui ! Tes étoiles disent {0}. Le 7 novembre 1919, les journaux en ont parlé et Einstein est devenu célèbre dans le monde entier.",
+"Your own measurements say {0} at the edge of the Sun. Which of the three is closest to that?":
+  "Tes propres mesures disent {0} au bord du Soleil. Laquelle des trois réponses est la plus proche ?",
+"4. A star gets too close":
+  "4. Une étoile s'approche trop",
+"This black hole is as heavy as a million Suns, and a star like our Sun flies past it. The hole pulls harder on the near side than on the far side, so the star gets stretched. How close can it come before most of it is torn off? Choose a distance and let it go.":
+  "Ce trou noir est aussi lourd qu'un million de Soleils, et une étoile comme la nôtre passe à côté. Le trou tire plus fort sur le côté proche que sur le côté éloigné, donc l'étoile s'étire. À quelle distance peut-elle passer avant que la plus grande partie soit arrachée ? Choisis une distance et lâche-la.",
+"The star holds itself together with Gm/R². The hole stretches it with GMR/r³. Set them equal, and you get r = R·(M/m)^(1/3). Compute it for a million Suns, with R = 0.7 million km. Then test it on a star made of 500 dots of gas.":
+  "L'étoile se tient par Gm/R². Le trou l'étire avec GMR/r³. En les égalant, on obtient r = R·(M/m)^(1/3). Calcule-le pour un million de Soleils, avec R = 0,7 million de km. Puis teste-le sur une étoile faite de 500 points de gaz.",
+"500 dots of gas with their own gravity and pressure (smoothed particles, γ = 5/3), on a parabola in Newton's gravity. The tearing distance R(M/m)^(1/3) is only an estimate: this star already loses its skin at 1.7 times that. Find where it loses half.":
+  "500 points de gaz avec leur propre gravité et leur pression (méthode SPH, γ = 5/3), sur une parabole dans la gravité de Newton. La distance de déchirement R(M/m)^(1/3) n'est qu'une estimation : cette étoile perd déjà sa couche extérieure à 1,7 fois cette distance. Trouve où elle en perd la moitié.",
+"5. The light of a torn star":
+  "5. La lumière d'une étoile déchirée",
+"About half of the star comes back to the hole, bit by bit. It gets hot and glows for months. In the graph, every dot shows how much comes back per day. Tilt the line until it follows the dots.":
+  "Environ la moitié de l'étoile revient vers le trou, petit à petit. Elle chauffe et brille pendant des mois. Dans le graphique, chaque point montre combien revient par jour. Incline la droite jusqu'à ce qu'elle suive les points.",
+"When a dot comes back depends on its energy. The graph shows how much comes back per day. Both sides count in powers of ten, so a rule like “time to the power of p” is a straight line. Tilt it until it fits, and read off p.":
+  "Le moment où un point revient dépend de son énergie. Le graphique montre combien revient par jour. Les deux axes comptent en puissances de dix, donc une règle comme « le temps à la puissance p » est une droite. Incline-la jusqu'à ce qu'elle convienne et lis p.",
+"Kepler gives t ∝ (−E)^(−3/2). If the gas is spread evenly over the energies, then dM/dt = dM/dE · dE/dt ∝ t^(−5/3). The dots are the star from step 4, at 0.9 times the tearing distance. Real light does not always follow this, because it also depends on how the gas cools.":
+  "Kepler donne t ∝ (−E)^(−3/2). Si le gaz est réparti uniformément sur les énergies, alors dM/dt = dM/dE · dE/dt ∝ t^(−5/3). Les points viennent de l'étoile de l'étape 4, à 0,9 fois la distance de déchirement. La vraie lumière ne suit pas toujours cette loi, car elle dépend aussi du refroidissement du gaz.",
+"6. Swallowed whole":
+  "6. Avalée tout entière",
+"Now the star falls straight in. A small hole tears it apart before it arrives. But a giant hole is so wide that the star is inside before the pull gets too strong. How heavy must the hole be?":
+  "Maintenant, l'étoile tombe tout droit. Un petit trou la déchire avant qu'elle n'arrive. Mais un trou géant est si large que l'étoile est à l'intérieur avant que l'attraction soit trop forte. Quelle doit être la masse du trou ?",
+"The tearing distance grows with the cube root of the mass. The edge of the hole grows with the mass itself. So for heavy holes the edge is further out than the tearing distance. Find the mass where the two lines cross.":
+  "La distance de déchirement croît comme la racine cubique de la masse. Le bord du trou croît comme la masse elle-même. Pour les trous lourds, le bord est donc plus loin que la distance de déchirement. Trouve la masse où les deux droites se croisent.",
+"Set 2GM/c² = R(M/m)^(1/3) and you get M = m(Rc²/2Gm)^(3/2). For a straight fall from far away, Newton's equations are exact if the time is the star's own time, and so is the stretching 2GM/r³. A spinning hole or a bigger star moves the limit up.":
+  "Pose 2GM/c² = R(M/m)^(1/3) et tu obtiens M = m(Rc²/2Gm)^(3/2). Pour une chute droite depuis très loin, les équations de Newton sont exactes si le temps est le temps propre de l'étoile, tout comme l'étirement 2GM/r³. Un trou en rotation ou une étoile plus grande repousse la limite vers le haut.",
+"{0} million km":
+  "{0} millions de km",
+"{0} million Suns":
+  "{0} millions de Soleils",
+"at night":
+  "la nuit",
+"distance, in radii of the Sun":
+  "distance, en rayons du Soleil",
+"Einstein":
+  "Einstein",
+"Newton":
+  "Newton",
+"no bending":
+  "aucune déviation",
+"the hole":
+  "le trou",
+"as wide as the Sun":
+  "la largeur du Soleil",
+"tearing distance":
+  "distance de déchirement",
+"closest distance, in million km":
+  "distance minimale, en millions de km",
+"comes back":
+  "revient",
+"flies away":
+  "s'échappe",
+"days after the star was torn":
+  "jours après le déchirement",
+"mass of the hole, in million Suns":
+  "masse du trou, en millions de Soleils",
+"edge of the hole":
+  "bord du trou",
+"The sky beside the dark Sun":
+  "Le ciel à côté du Soleil noir",
+"One star, near the Sun or further away":
+  "Une étoile, près du Soleil ou plus loin",
+"How far the star moves, in arc seconds":
+  "Déplacement de l'étoile, en secondes d'arc",
+"The eclipse plate, with the places at night as circles":
+  "La plaque de l'éclipse, avec les positions de nuit en cercles",
+"Star {0}, very close":
+  "Étoile {0}, de très près",
+"Your measurements, in arc seconds":
+  "Tes mesures, en secondes d'arc",
+"The star, from close by":
+  "L'étoile, de près",
+"The way past the hole, from above":
+  "Le trajet près du trou, vu d'en haut",
+"How much of the star stays together":
+  "La part de l'étoile qui reste ensemble",
+"The torn star, from above":
+  "L'étoile déchirée, vue d'en haut",
+"How much comes back per day":
+  "Ce qui revient par jour",
+"Distance from the middle of the hole, in million km":
+  "Distance au centre du trou, en millions de km",
+"Nothing was torn off. The star flies on, a bit shaken.":
+  "Rien n'a été arraché. L'étoile continue, un peu secouée.",
+"The star lost {0} of itself, but most of it stays together.":
+  "L'étoile a perdu {0} de sa masse, mais la plus grande partie reste ensemble.",
+"Torn apart! Only {0} still holds together.":
+  "Déchirée ! Seuls {0} tiennent encore ensemble.",
+"When it reached the edge, the star was {0} times as long as before.":
+  "En atteignant le bord, l'étoile était {0} fois plus longue qu'avant.",
+"It went in as round as before. From outside you see no flash.":
+  "Elle est entrée aussi ronde qu'avant. De l'extérieur, on ne voit aucun éclat.",
+"The dark Sun with stars around it. With gravity, every star has moved away from the Sun, the closest ones most.":
+  "Le Soleil noir entouré d'étoiles. Avec la gravité, chaque étoile s'est éloignée du Soleil, surtout les plus proches.",
+"The dark Sun with stars around it. Gravity is off.":
+  "Le Soleil noir entouré d'étoiles. La gravité est désactivée.",
+"The dark Sun and one star. A line shows how far it has moved outwards.":
+  "Le Soleil noir et une étoile. Une ligne montre son déplacement vers l'extérieur.",
+"Graph of your points: the shift gets smaller with distance.":
+  "Graphique de tes points : le décalage diminue avec la distance.",
+"The eclipse plate: seven stars around the dark Sun, each a little further out than at night.":
+  "La plaque de l'éclipse : sept étoiles autour du Soleil noir, chacune un peu plus loin que la nuit.",
+"One star, very close: a bright spot, a cross where it was at night, and your blue circle. Use the slider to move the circle.":
+  "Une étoile, de très près : une tache claire, une croix à sa position de nuit et ton cercle bleu. Déplace le cercle avec le curseur.",
+"Graph of your measurements with three curves: Einstein, Newton's half, and no bending.":
+  "Graphique de tes mesures avec trois courbes : Einstein, la moitié de Newton et aucune déviation.",
+"The star after the pass: most of it is still together.":
+  "L'étoile après le passage : la plus grande partie est encore ensemble.",
+"The star after the pass: a long stream of gas.":
+  "L'étoile après le passage : un long filet de gaz.",
+"The star, a round ball of glowing gas.":
+  "L'étoile, une boule ronde de gaz brillant.",
+"The way of the star around the hole.":
+  "Le trajet de l'étoile autour du trou.",
+"Graph: how much of the star stays together at each distance you tried.":
+  "Graphique : la part de l'étoile qui reste ensemble à chaque distance essayée.",
+"A long stream of gas. Half of it comes back, the other half flies away.":
+  "Un long filet de gaz. Une moitié revient, l'autre s'échappe.",
+"Graph: the amount that comes back per day falls along a straight line. Your blue line can be tilted.":
+  "Graphique : la quantité qui revient par jour décroît le long d'une droite. Ta droite bleue peut être inclinée.",
+"The star falls towards the hole.":
+  "L'étoile tombe vers le trou.",
+"Graph with two lines against the mass of the hole: the edge rises faster than the tearing distance and crosses it near 110 million Suns.":
+  "Graphique avec deux droites selon la masse du trou : le bord monte plus vite que la distance de déchirement et la croise vers 110 millions de Soleils.",
+"″ means arc seconds. In the picture the shift is drawn {0} times too big. The real one is far too small to see.":
+  "″ signifie seconde d'arc. Dans l'image, le décalage est dessiné {0} fois trop grand. Le vrai est bien trop petit pour être vu.",
+"{0} radii of the Sun":
+  "{0} rayons du Soleil",
+"Comes back":
+  "Revient",
+"Flies away for ever":
+  "S'échappe pour toujours",
+"The first piece is back after":
+  "Le premier morceau revient après",
+"{0} days":
+  "{0} jours",
+"It is torn at":
+  "Elle est déchirée à",
+"The edge is at":
+  "Le bord est à",
+"Switch gravity off":
+  "Désactiver la gravité",
+"Switch gravity on":
+  "Activer la gravité",
+"Let the star go":
+  "Lâcher l'étoile",
+"First switch gravity on, and watch.":
+  "Active d'abord la gravité et regarde.",
+"Measure at least four stars first. You have {0}.":
+  "Mesure d'abord au moins quatre étoiles. Tu en as {0}.",
+"Einstein is right, but your stars say {0}. Measure once more, with the circle in the middle of the spot.":
+  "Einstein a raison, mais tes étoiles disent {0}. Mesure encore une fois, avec le cercle au milieu de la tache.",
+"First let the star go at this distance.":
+  "Lâche d'abord l'étoile à cette distance.",
+"At this distance most of the star stays together. Go closer.":
+  "À cette distance, la plus grande partie de l'étoile reste ensemble. Approche-toi.",
+"Yes, it is torn here. But is that the largest distance? Try a little further out.":
+  "Oui, elle est déchirée ici. Mais est-ce la plus grande distance ? Essaie un peu plus loin.",
+"Found it! The simple rule gives 70 million km, half the way from the Sun to the Earth. Your star of 500 dots lost more than half of itself at {0}.":
+  "Trouvé ! La règle simple donne 70 millions de km, la moitié du chemin entre le Soleil et la Terre. Ton étoile de 500 points a perdu plus de la moitié de sa masse à {0}.",
+"A good fit! The theory says −5/3, which is −1.67. In 2014 telescopes saw a real torn star fade like this, 290 million light years away. The hole there weighs about 2 million Suns.":
+  "Bon ajustement ! La théorie dit −5/3, soit −1,67. En 2014, des télescopes ont vu une vraie étoile déchirée faiblir ainsi, à 290 millions d'années-lumière. Le trou y pèse environ 2 millions de Soleils.",
+"Not yet. Your line is too flat: the last dots lie below it.":
+  "Pas encore. Ta droite est trop plate : les derniers points sont en dessous.",
+"Not yet. Your line is too steep: the last dots lie above it.":
+  "Pas encore. Ta droite est trop raide : les derniers points sont au-dessus.",
+"First let the star fall at least once.":
+  "Laisse d'abord tomber l'étoile au moins une fois.",
+"Yes! From about 110 million Suns a star like ours goes in whole. So the heaviest holes in the universe eat in the dark. You went from the Sun to a torn star!":
+  "Oui ! À partir d'environ 110 millions de Soleils, une étoile comme la nôtre entre tout entière. Les trous les plus lourds de l'univers mangent donc dans le noir. Tu as voyagé du Soleil à une étoile déchirée !",
+"Not yet. Here the star is torn before it reaches the edge. Find where the lines cross.":
+  "Pas encore. Ici, l'étoile est déchirée avant d'atteindre le bord. Trouve où les droites se croisent.",
+"The star does go in whole here. But a lighter hole can do that too. Find where the lines cross.":
+  "L'étoile entre bien entière ici. Mais un trou plus léger le peut aussi. Trouve où les droites se croisent.",
+"Written down: {0} at {1} radii.":
+  "Noté : {0} à {1} rayons.",
+"Written down: {0}. Here is the next star.":
+  "Noté : {0}. Voici l'étoile suivante.",
+"Written down: {0}. That was the last star.":
+  "Noté : {0}. C'était la dernière étoile.",
+"New plates, with new small errors.":
+  "De nouvelles plaques, avec de nouvelles petites erreurs.",
+"Test Einstein, then watch a black hole tear a star apart.":
+  "Teste Einstein, puis regarde un trou noir déchirer une étoile."
 };

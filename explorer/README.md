@@ -10,6 +10,8 @@ Fly to a black hole, orbit it, fall in, and test ideas about it. It runs live in
 - **Guided tours:** three tours of about 5 minutes with eight stops and eight questions each, so a class can start without any explanation
 - **Three languages:** English, Swedish and French. The button at the top right changes the language and remembers it
 - **For everybody:** works with only a keyboard, has names and descriptions for screen readers, and a calm mode with less movement
+- **Slow phone or fast computer:** the page measures its own speed and picks the sharpness that keeps it smooth. Or choose *Beautiful* or *Fast* yourself, under the language button
+- **No internet:** after the first visit all pages open in flight mode, and you can put it on your home screen like an app
 - **Three levels:** School, College and Master's, with twelve missions
 
 ## For teachers
@@ -52,6 +54,19 @@ The fourth page takes a photo of a black hole like the one from 2019. In five st
 5. Find out which film shows our own galaxy
 
 A careful measurement gives about 6.4 billion Suns for M87. The 2019 team found 6.5 ± 0.7 billion.
+
+## From the Sun to a torn star
+
+The fifth page has six steps:
+
+1. Switch gravity on during an eclipse, and see the stars move away from the Sun
+2. Find the rule: twice as far, half as much
+3. Be Eddington: measure seven stars on a plate like in 1919, and choose between no bending, Newton and Einstein
+4. Send a star of 500 dots past a black hole, and find where it is torn apart
+5. Follow the light of the torn star, which fades as time to the power of −5/3
+6. Find how heavy a hole must be to swallow a star whole: about 110 million Suns
+
+The star is real gas physics, with its own gravity and pressure. The tests compare it with the known answers.
 
 ## The real recording
 
@@ -130,6 +145,18 @@ node tests/class.test.js
 
 ```bash
 node tests/lang.test.js
+```
+
+The eclipse, the plates of 1919 and the torn star:
+
+```bash
+node tests/sun.test.js
+```
+
+The speed on slow devices, and the copy for days without internet:
+
+```bash
+node tests/speed.test.js && node tests/offline.test.js
 ```
 
 The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, how the sky looks from inside, what LIGO and Virgo measured, and the rings that the Event Horizon Telescope measured.
