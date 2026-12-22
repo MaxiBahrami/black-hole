@@ -7,12 +7,29 @@ No 3D engine and no graphics card: only NumPy, and Pillow to save the picture.
 
 ## Run it
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MaxiBahrami/black-hole/blob/main/run.ipynb)
+
+**In your browser:** click the button, then press ▶. Nothing to install.
+You can also just [look at the run and its result](run.ipynb).
+
+**On your own computer:**
+
 ```bash
 pip install -r requirements.txt
 python black_hole.py
 ```
 
-After a few seconds you get `black_hole.png` (1080 × 1920).
+This is what it prints, and the picture above is what it makes:
+
+```text
+BLACK HOLE
+  point of no return   2.598076   exact 2.598076
+  light past the Sun   1.75"      measured 1.75"
+  tracing 2,073,600 rays of light
+  tracing 4,147,200 rays of light
+  tracing 6,220,800 rays of light
+  done in 7.3 seconds: black_hole.png
+```
 
 ## Einstein's idea
 
