@@ -9,7 +9,9 @@ No 3D engine and no graphics card: only NumPy, and Pillow to save the picture.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MaxiBahrami/black-hole/blob/main/run.ipynb)
 
-**In your browser:** click the button, then press ▶. Nothing to install.
+**In your browser:** click the button, then **Run all**. Nothing to install, but you need a
+Google account. Google asks if you trust the code: choose **Run anyway**. It takes about
+half a minute.
 You can also just [look at the run and its result](run.ipynb).
 
 **On your own computer:**
