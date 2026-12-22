@@ -1766,8 +1766,6 @@
   "{0} bilder per sekund, {1} % av full storlek",
 "After the first visit, all pages also open without internet.":
   "Efter första besöket öppnas alla sidor även utan internet.",
-"The Sun":
-  "Solen",
 "From the Sun to a torn star":
   "Från solen till en sönderriven stjärna",
 "Test Einstein with an eclipse, like in 1919. Then let a black hole tear a star apart, and find out when it glows.":
@@ -2039,5 +2037,531 @@
 "New plates, with new small errors.":
   "Nya plåtar, med nya små fel.",
 "Test Einstein, then watch a black hole tear a star apart.":
-  "Testa Einstein och se sedan ett svart hål slita sönder en stjärna."
+  "Testa Einstein och se sedan ett svart hål slita sönder en stjärna.",
+"All labs":
+  "Alla labb",
+"Our own black hole":
+  "Vårt eget svarta hål",
+"Follow real stars at the centre of our galaxy, weigh what they go around, and hear 350 black hole crashes.":
+  "Följ riktiga stjärnor i mitten av vår galax, väg det de kretsar kring och hör 350 krockar mellan svarta hål.",
+"Year":
+  "År",
+"One round takes":
+  "Ett varv tar",
+"From end to end":
+  "Från ände till ände",
+"In the middle there are":
+  "I mitten finns",
+"Radius of the ball":
+  "Klotets radie",
+"Einstein's gravity instead of Newton's":
+  "Einsteins gravitation i stället för Newtons",
+"In the picture the turning is drawn 50 times too big.":
+  "I bilden är vridningen ritad 50 gånger för stor.",
+"Two octaves higher, for small speakers":
+  "Två oktaver högre, för små högtalare",
+"Earlier crash":
+  "Tidigare krock",
+"Later crash":
+  "Senare krock",
+"Orbits:":
+  "Banor:",
+"GRAVITY, 2020":
+  "GRAVITY, 2020",
+"Gillessen and others, 2017":
+  "Gillessen med flera, 2017",
+". Crashes:":
+  ". Krockar:",
+"LIGO, Virgo and KAGRA":
+  "LIGO, Virgo och KAGRA",
+"Star":
+  "Stjärna",
+"1. The dancing stars":
+  "1. De dansande stjärnorna",
+"These are five real stars at the centre of our galaxy. They all go around something that you can't see. Astronomers have followed them since the 1990s. Move the year. When is the orange star, S2, closest to the middle?":
+  "Det här är fem riktiga stjärnor i mitten av vår galax. Alla kretsar kring något som du inte kan se. Astronomer har följt dem sedan 1990-talet. Flytta året. När är den orange stjärnan, S2, närmast mitten?",
+"The orbits are drawn as we see them on the sky, tilted. That is why the middle is not where you would expect it in each ellipse. S2 needs 16 years for one round. Find the year when it is closest to the invisible thing.":
+  "Banorna är ritade som vi ser dem på himlen, på sned. Därför ligger mitten inte där du väntar dig i varje ellips. S2 behöver 16 år för ett varv. Hitta året när den är närmast det osynliga.",
+"Orbital elements from the VLT, Keck and GRAVITY measurements, projected on the sky. Find the pericentre passage of S2. At that time the light of S2 was shifted to the red by an extra 200 km/s, by gravity and by its speed. In 2020 Reinhard Genzel and Andrea Ghez got half of the Nobel Prize for this work.":
+  "Banelement från mätningar med VLT, Keck och GRAVITY, projicerade på himlen. Hitta när S2 passerar pericentrum. Då var ljuset från S2 förskjutet mot rött med ytterligare 200 km/s, av gravitationen och av farten. 2020 fick Reinhard Genzel och Andrea Ghez halva Nobelpriset för det här arbetet.",
+"2. Weigh the invisible":
+  "2. Väg det osynliga",
+"How heavy is the thing in the middle? Two numbers are enough: how long one round takes, and how big the orbit is. Here you look straight down on it. Move the year to time one round, and make the line as long as the orbit.":
+  "Hur tungt är det som finns i mitten? Två tal räcker: hur lång tid ett varv tar och hur stor banan är. Här tittar du rakt ner på den. Flytta året för att ta tid på ett varv, och gör linjen lika lång som banan.",
+"Kepler's third law: M = a³/P². Take a in AU (the distance from the Earth to the Sun) and P in years, and M comes out in Suns. Here a is half the long way across. Measure S2, then try another star. Do they agree?":
+  "Keplers tredje lag: M = a³/P². Ta a i AU (avståndet från jorden till solen) och P i år, så får du M i solar. Här är a halva den långa vägen tvärs över. Mät S2 och prova sedan en annan stjärna. Stämmer de överens?",
+"M = 4π²a³/(GP²), in units of AU, years and Suns. The size in AU needs the distance to the centre, here 8,247 parsec: 1″ is 8,247 AU. Stars with different orbits give the same mass, so the mass lies inside all of the orbits.":
+  "M = 4π²a³/(GP²), i enheterna AU, år och solar. För storleken i AU behövs avståndet till mitten, här 8 247 parsec: 1″ är 8 247 AU. Stjärnor med olika banor ger samma massa, så massan ligger innanför alla banorna.",
+"3. Why a black hole?":
+  "3. Varför ett svart hål?",
+"4.3 million Suns, and nothing to see. Could it be a big ball of dark stars? Then it must fit in the middle without S2 flying into it. And in 2022 a photo showed a small bright ring there. Make the ball small enough for both.":
+  "4,3 miljoner solar, och inget syns. Kan det vara ett stort klot av mörka stjärnor? Då måste det få plats i mitten utan att S2 flyger in i det. Och 2022 visade ett foto en liten ljus ring där. Gör klotet litet nog för båda.",
+"S2 comes within 119 AU of the middle and flies on as if everything sat in one point. So the ball must be smaller than that. The ring in the photo from 2022 has a radius of 26 microarcseconds, which is about 0.21 AU. How small must the ball be?":
+  "S2 kommer så nära mitten som 119 AU och flyger vidare som om allt satt i en enda punkt. Klotet måste alltså vara mindre än så. Ringen i fotot från 2022 har en radie på 26 mikrobågsekunder, ungefär 0,21 AU. Hur litet måste klotet vara?",
+"S2 passes at 119 AU, about 1,400 times the size of the edge. The shadow should have a radius of √27 GM/c² = 0.22 AU, and the ring measured in 2022 fits. No ball of ordinary matter can hold itself up below 9/8 of the edge (Buchdahl), here 0.095 AU. Exotic ideas are still tested, but a black hole needs the fewest new ones.":
+  "S2 passerar på 119 AU, ungefär 1 400 gånger kantens storlek. Skuggan bör ha radien √27 GM/c² = 0,22 AU, och ringen som mättes 2022 passar. Inget klot av vanlig materia kan hålla sig uppe under 9/8 av kanten (Buchdahl), här 0,095 AU. Exotiska idéer prövas fortfarande, men ett svart hål kräver minst nytt.",
+"What can hold 4.3 million Suns in a ball that small?":
+  "Vad kan rymma 4,3 miljoner solar i ett så litet klot?",
+"One giant star":
+  "En enda jättestjärna",
+"A swarm of dark stars":
+  "En svärm av mörka stjärnor",
+"A black hole":
+  "Ett svart hål",
+"Right! A giant star would shine brighter than anything else in the sky there. Dark stars so close together would crash into each other and fall together. What is left is a black hole.":
+  "Rätt! En jättestjärna skulle lysa starkare än allt annat på himlen där. Mörka stjärnor så tätt ihop skulle krocka och falla samman. Det som blir kvar är ett svart hål.",
+"Not quite. A giant star would shine very brightly, and a swarm so tight would crash and fall together.":
+  "Inte riktigt. En jättestjärna skulle lysa mycket starkt, och en så tät svärm skulle krocka och falla samman.",
+"4. The orbit turns":
+  "4. Banan vrider sig",
+"Newton says: S2 comes back to the same path for ever. Einstein says: the whole orbit turns a little each round. Switch to Einstein's gravity and add more rounds.":
+  "Newton säger: S2 kommer tillbaka till samma bana för alltid. Einstein säger: hela banan vrider sig lite varje varv. Byt till Einsteins gravitation och lägg till fler varv.",
+"The closest point moves forward by about 12 arc minutes per round: a fifth of one degree. In 2020 astronomers measured it, and Einstein's number fits. The planet Mercury does the same around the Sun, but much less.":
+  "Den närmaste punkten flyttar sig framåt med ungefär 12 bågminuter per varv: en femtedels grad. 2020 mätte astronomer det, och Einsteins tal stämmer. Planeten Merkurius gör likadant runt solen, men mycket mindre.",
+"Δφ = 6πGM/(c²a(1 − e²)), about 12′ per round. GRAVITY measured 1.10 ± 0.19 times this value in 2020. A cloud of dark matter inside the orbit would turn it the other way, so the number also shows how little there is.":
+  "Δφ = 6πGM/(c²a(1 − e²)), ungefär 12′ per varv. GRAVITY mätte 1,10 ± 0,19 gånger det värdet 2020. Ett moln av mörk materia innanför banan skulle vrida den åt andra hållet, så talet visar också hur lite som finns där.",
+"12 arc minutes per round, 16 years per round. How long until the orbit has turned all the way around?":
+  "12 bågminuter per varv, 16 år per varv. Hur lång tid tar det innan banan har vridit sig ett helt varv?",
+"About 300 years":
+  "Ungefär 300 år",
+"About 3,000 years":
+  "Ungefär 3 000 år",
+"About 28,000 years":
+  "Ungefär 28 000 år",
+"Right! 360 degrees are 21,600 arc minutes. That is about 1,800 rounds, and each one takes 16 years.":
+  "Rätt! 360 grader är 21 600 bågminuter. Det är ungefär 1 800 varv, och vart och ett tar 16 år.",
+"Not quite. A full turn is 360 degrees, and each degree is 60 arc minutes. How many rounds is that?":
+  "Inte riktigt. Ett helt varv är 360 grader, och varje grad är 60 bågminuter. Hur många varv blir det?",
+"5. Every crash we have heard":
+  "5. Alla krockar vi har hört",
+"Far away, black holes crash into each other, and since 2015 we can hear it. Every dot is a real crash. In the blue ones, one or both were probably neutron stars. Press a dot to hear it. Then press “Play two” and find out: which one is heavier?":
+  "Långt borta krockar svarta hål med varandra, och sedan 2015 kan vi höra det. Varje prick är en riktig krock. I de blå var den ena eller båda troligen neutronstjärnor. Tryck på en prick för att höra den. Tryck sedan på ”Spela två” och ta reda på: vilken är tyngst?",
+"Each dot is a measured crash. Heavy holes are big, so they swing slowly and sound low. Light ones sound high. In the blue ones, the lighter object has less than 3 Suns, so it is probably a neutron star. The sounds are computed from the measured masses. Listen to two, and say which one is heavier.":
+  "Varje prick är en uppmätt krock. Tunga hål är stora, så de svänger långsamt och låter mörkt. Lätta låter ljust. I de blå har det lättare objektet mindre än 3 solar, så det är troligen en neutronstjärna. Ljuden är beräknade från de uppmätta massorna. Lyssna på två och säg vilken som är tyngst.",
+"The sounds follow the leading-order chirp up to the ringing of the final hole, for holes without spin, with the redshift included. That is simpler than the waves in the lab “Two black holes”. Blue: the lighter object is below 3 Suns. Two neutron stars stop at the last stable orbit, about where they touch. The masses are the middle values from the catalogue. Some have large errors, and nobody knows the exact place on the sky.":
+  "Ljuden följer chirpen i lägsta ordningen fram till det slutliga hålets ringning, för hål utan rotation, med rödförskjutningen inräknad. Det är enklare än vågorna i labbet ”Två svarta hål”. Blått: det lättare objektet är under 3 solar. Två neutronstjärnor slutar vid den sista stabila banan, ungefär där de rör vid varandra. Massorna är mittvärdena i katalogen. Några har stora fel, och ingen vet den exakta platsen på himlen.",
+"{0} AU":
+  "{0} AU",
+"0.1 arc seconds, a coin seen from 50 km":
+  "0,1 bågsekunder, ett mynt sett från 50 km",
+"the edge of a black hole":
+  "kanten på ett svart hål",
+"the ring in the photo of 2022":
+  "ringen i fotot från 2022",
+"from the Earth to the Sun":
+  "från jorden till solen",
+"from Neptune to the Sun":
+  "från Neptunus till solen",
+"S2 at its closest":
+  "S2 som närmast",
+"distance from the middle, in AU":
+  "avstånd från mitten, i AU",
+"the way of S2":
+  "S2:s väg",
+"The centre of our galaxy, as we see it on the sky":
+  "Mitten av vår galax, som vi ser den på himlen",
+"The orbit of {0}, seen straight from above":
+  "Banan för {0}, sedd rakt uppifrån",
+"Distance from the middle, in AU":
+  "Avstånd från mitten, i AU",
+"The ball in the middle, with 4.3 million Suns in it":
+  "Klotet i mitten, med 4,3 miljoner solar i",
+"Each mark on this ruler is ten times the one before":
+  "Varje streck på linjalen är tio gånger det förra",
+"The orbit of S2 with Einstein's gravity":
+  "S2:s bana med Einsteins gravitation",
+"The orbit of S2 with Newton's gravity":
+  "S2:s bana med Newtons gravitation",
+"How far the orbit has really turned":
+  "Hur mycket banan verkligen har vridit sig",
+"All {0} crashes with measured masses, in Suns":
+  "Alla {0} krockar med uppmätta massor, i solar",
+"Only listen!":
+  "Lyssna bara!",
+"The wave of {0}":
+  "Vågen från {0}",
+"First A, then B. Which one is heavier?":
+  "Först A, sedan B. Vilken är tyngst?",
+"Three in a row! You hear the mass of black holes. A was {0} with {1}, B was {2} with {3}.":
+  "Tre i rad! Du hör vad svarta hål väger. A var {0} med {1}, B var {2} med {3}.",
+"Right! The lower one is heavier. A was {0} with {1}, B was {2} with {3}.":
+  "Rätt! Den mörkare är tyngst. A var {0} med {1}, B var {2} med {3}.",
+"Not this time. The lower sound is the heavier one. A was {0} with {1}, B was {2} with {3}.":
+  "Inte den här gången. Det mörkare ljudet är det tyngre. A var {0} med {1}, B var {2} med {3}.",
+"Five stars on their orbits around an invisible point. S2, orange, has a long, narrow orbit. It is closest in the spring of 2018.":
+  "Fem stjärnor i sina banor runt en osynlig punkt. S2, orange, har en lång och smal bana. Den är närmast våren 2018.",
+"An ellipse with a star on it. The invisible thing is close to one end. A blue line can be made as long as the ellipse.":
+  "En ellips med en stjärna på. Det osynliga ligger nära ena änden. En blå linje kan göras lika lång som ellipsen.",
+"Graph: the distance of the star against the year. It falls and rises again once per round.":
+  "Graf: stjärnans avstånd mot året. Det sjunker och stiger igen en gång per varv.",
+"A brown ball. The way of S2 goes right through it.":
+  "Ett brunt klot. S2:s väg går rakt igenom det.",
+"A brown ball, small enough for S2 to fly around it.":
+  "Ett brunt klot, litet nog för att S2 ska flyga runt det.",
+"A very small ball, inside the bright ring from the photo.":
+  "Ett mycket litet klot, innanför den ljusa ringen från fotot.",
+"Ruler with five marks: the edge of a black hole 0.08, the ring 0.22, the Earth 1, Neptune 30 and S2 119 AU.":
+  "Linjal med fem streck: kanten på ett svart hål 0,08, ringen 0,22, jorden 1, Neptunus 30, och 119 AU för S2.",
+"The orbits do not close. Together they look like a flower.":
+  "Banorna sluter sig inte. Tillsammans ser de ut som en blomma.",
+"The orbit is always the same ellipse.":
+  "Banan är alltid samma ellips.",
+"Graph: with Einstein the orbit turns a fifth of a degree per round, with Newton not at all.":
+  "Graf: med Einstein vrider sig banan en femtedels grad per varv, med Newton inte alls.",
+"Map of all measured crashes: the year from left to right, the mass from bottom to top. Most have between 10 and 150 Suns.":
+  "Karta över alla uppmätta krockar: året från vänster till höger, massan nerifrån och upp. De flesta har mellan 10 och 150 solar.",
+"The wave of the chosen crash: it swings faster and faster, then fades.":
+  "Vågen från den valda krocken: den svänger snabbare och snabbare och tonar sedan bort.",
+"{0} years":
+  "{0} år",
+"Half of the long way: a = {0}":
+  "Halva den långa vägen: a = {0}",
+"a × a × a = {0} million":
+  "a × a × a = {0} miljoner",
+"Divide the first by the second.":
+  "Dela det första med det andra.",
+"Per round it turns by":
+  "Per varv vrider den sig",
+"Years that have passed":
+  "År som har gått",
+"Turned in all":
+  "Vridit sig totalt",
+"Right in a row: {0}":
+  "Rätt i rad: {0}",
+"{0}: {1} and {2}, {3} billion light years away.":
+  "{0}: {1} och {2}, {3} miljarder ljusår bort.",
+"A is heavier":
+  "A är tyngst",
+"B is heavier":
+  "B är tyngst",
+"Stop":
+  "Stoppa",
+"Let them move":
+  "Låt dem röra sig",
+"Play 36 rounds":
+  "Spela 36 varv",
+"Play two":
+  "Spela två",
+"First make the ball small enough: S2 must fly around it, and it must fit inside the ring of the photo.":
+  "Gör först klotet litet nog: S2 måste kunna flyga runt det, och det måste få plats i ringen från fotot.",
+"First switch to Einstein's gravity.":
+  "Byt först till Einsteins gravitation.",
+"Yes! In May 2018 S2 flew past at 7,700 km per second, 119 times as far away as the Earth is from the Sun. Many telescopes were watching.":
+  "Ja! I maj 2018 flög S2 förbi med 7 700 km i sekunden, 119 gånger så långt bort som jorden är från solen. Många teleskop tittade på.",
+"Yes, in the spring of 2002 it was closest too. Astronomers saw it turn around, and then they knew: something very heavy is there. When was the next time?":
+  "Ja, våren 2002 var den också närmast. Astronomer såg den vända, och då visste de: något mycket tungt finns där. När hände det nästa gång?",
+"Not yet. Watch the orange star and stop when it is next to the cross.":
+  "Inte än. Följ den orange stjärnan och stanna när den är bredvid korset.",
+"Not yet. One round is shorter. In the graph, look at the time from one lowest point to the next, or to the highest point and double it.":
+  "Inte än. Ett varv är kortare. Titta i grafen på tiden från en lägsta punkt till nästa, eller till den högsta punkten och dubbla den.",
+"Not yet. One round is longer. In the graph, look at the time from one lowest point to the next, or to the highest point and double it.":
+  "Inte än. Ett varv är längre. Titta i grafen på tiden från en lägsta punkt till nästa, eller till den högsta punkten och dubbla den.",
+"The time is right. But your line is too long. It should end at the edge of the orbit.":
+  "Tiden stämmer. Men din linje är för lång. Den ska sluta vid banans kant.",
+"The time is right. But your line is too short. It should reach the edge of the orbit.":
+  "Tiden stämmer. Men din linje är för kort. Den ska nå banans kant.",
+"You weighed it: {0}! Astronomers find 4.3 million. Try another star. Does it give the same?":
+  "Du har vägt det: {0}! Astronomer får 4,3 miljoner. Prova en annan stjärna. Ger den samma svar?",
+"The black hole in our own galaxy":
+  "Det svarta hålet i vår egen galax",
+"Follow real stars, weigh what they go around, and hear 350 crashes.":
+  "Följ riktiga stjärnor, väg det de kretsar kring och hör 350 krockar.",
+"year":
+  "år",
+"rounds":
+  "varv",
+"Lab book":
+  "Labbok",
+"Do your own black hole experiments, write them down, and send them to a friend in one link. A new challenge every Monday.":
+  "Gör egna experiment med svarta hål, skriv ner dem och skicka dem till en vän i en enda länk. En ny utmaning varje måndag.",
+"Challenge":
+  "Utmaning",
+"My experiment":
+  "Mitt experiment",
+"Saved":
+  "Sparat",
+"Challenge of the week":
+  "Veckans utmaning",
+"My question":
+  "Min fråga",
+"The lab I used":
+  "Labbet jag använde",
+"What I did":
+  "Vad jag gjorde",
+"I change":
+  "Jag ändrar",
+"I measure":
+  "Jag mäter",
+"Open the lab in a new tab":
+  "Öppna labbet i en ny flik",
+"One more row":
+  "En rad till",
+"Check my numbers":
+  "Kontrollera mina tal",
+"What I found":
+  "Vad jag kom fram till",
+"What I am not sure about":
+  "Vad jag inte är säker på",
+"Don't write your name. Everyone who has the link can read your experiment. It is not stored on any server.":
+  "Skriv inte ditt namn. Alla som har länken kan läsa ditt experiment. Det sparas inte på någon server.",
+"These experiments are only in this browser, on this device. Copy the link to keep one somewhere else.":
+  "De här experimenten finns bara i den här webbläsaren, på den här enheten. Kopiera länken för att spara ett någon annanstans.",
+"Before you send it":
+  "Innan du skickar det",
+"maxibahrami.github.io/black-hole":
+  "maxibahrami.github.io/black-hole",
+"Copy the link":
+  "Kopiera länken",
+"Save it":
+  "Spara det",
+"Challenges":
+  "Utmaningar",
+"The report":
+  "Rapporten",
+"Do your own experiment and send it to a friend. A new challenge every Monday.":
+  "Gör ett eget experiment och skicka det till en vän. En ny utmaning varje måndag.",
+"Graph with {0} points: {1} against {2}.":
+  "Graf med {0} punkter: {1} mot {2}.",
+"What is your question?":
+  "Vad är din fråga?",
+"Lab: {0}":
+  "Labb: {0}",
+"The other person":
+  "Den andra personen",
+"A rule that fits: y = {0} · x to the power of {1}. The numbers are {2}% from it, on average.":
+  "En regel som passar: y = {0} · x upphöjt till {1}. Talen ligger i genomsnitt {2}% från den.",
+"A rule that fits: y = {0} + {1} · x. The numbers are {2}% from it, on average.":
+  "En regel som passar: y = {0} + {1} · x. Talen ligger i genomsnitt {2}% från den.",
+"No simple rule fits these numbers. That is a result too.":
+  "Ingen enkel regel passar de här talen. Det är också ett resultat.",
+"You both measured {0} of the same places. You are {1}% apart, on average.":
+  "Ni har båda mätt på {0} av samma ställen. Ni skiljer er med {1}% i genomsnitt.",
+"That is a lot. Find out why!":
+  "Det är mycket. Ta reda på varför!",
+"Show only theirs":
+  "Visa bara den andras",
+"Repeat it myself":
+  "Gör om det själv",
+"You are repeating somebody's experiment. Their numbers are the blue circles.":
+  "Du gör om någon annans experiment. Deras tal är de blå cirklarna.",
+"Somebody sent you this experiment. Scientists check each other: try to get the same numbers.":
+  "Någon har skickat det här experimentet till dig. Forskare kontrollerar varandra: försök få samma tal.",
+"Row {0}":
+  "Rad {0}",
+"No question yet":
+  "Ingen fråga än",
+"{0} rows":
+  "{0} rader",
+"Delete":
+  "Ta bort",
+"Deleted.":
+  "Borttaget.",
+"Really delete?":
+  "Verkligen ta bort?",
+"Open":
+  "Öppna",
+"Nothing saved yet.":
+  "Inget sparat än.",
+"Your own draft is now in Saved.":
+  "Ditt eget utkast ligger nu i Sparat.",
+"Write your numbers in the table first.":
+  "Skriv först dina tal i tabellen.",
+"All your numbers fit what the lab shows. Well measured!":
+  "Alla dina tal stämmer med vad labbet visar. Bra mätt!",
+"I see nothing impossible. Now ask a friend to repeat it.":
+  "Jag ser inget omöjligt. Be nu en vän att göra om det.",
+"This week":
+  "Den här veckan",
+"The link is copied. The whole experiment is inside it.":
+  "Länken är kopierad. Hela experimentet finns i den.",
+"Copy this link:":
+  "Kopiera den här länken:",
+"Saved in this browser.":
+  "Sparat i den här webbläsaren.",
+"This browser does not let me save. Copy the link instead.":
+  "Den här webbläsaren låter mig inte spara. Kopiera länken i stället.",
+"This link is broken. Ask for it again.":
+  "Länken är trasig. Be om den igen.",
+"A clock near a black hole can't run faster than one far away.":
+  "En klocka nära ett svart hål kan inte gå fortare än en långt bort.",
+"Speed":
+  "Fart",
+"% of light":
+  "% av ljusets",
+"Nothing flies faster than light.":
+  "Inget flyger snabbare än ljuset.",
+"Distance from the Sun":
+  "Avstånd från solen",
+"radii of the Sun":
+  "solradier",
+"Closer than 1 radius is inside the Sun.":
+  "Närmare än 1 radie är inne i solen.",
+"How far the star moves":
+  "Hur mycket stjärnan flyttar sig",
+"Half of the long way":
+  "Halva den långa vägen",
+"Time for one round":
+  "Tid för ett varv",
+"Suns":
+  "solar",
+"A black hole can't spin faster than 1.":
+  "Ett svart hål kan inte rotera snabbare än 1.",
+"The last stable orbit is always between 1 and 9 M.":
+  "Den sista stabila banan ligger alltid mellan 1 och 9 M.",
+"Pitch":
+  "Tonhöjd",
+"Hz":
+  "Hz",
+"Something else":
+  "Något annat",
+"How slow does your clock run?":
+  "Hur långsamt går din klocka?",
+"Fly closer to the hole and stop at five places. Each time, write down “Distance / edge” and “Your clock runs at”.":
+  "Flyg närmare hålet och stanna på fem ställen. Skriv varje gång ner ”Avstånd / kant” och ”Din klocka går med”.",
+"Where does your clock run at half speed?":
+  "Var går din klocka med halv fart?",
+"At about 4 times the edge":
+  "På ungefär 4 gånger kanten",
+"At about 1.3 times the edge":
+  "På ungefär 1,3 gånger kanten",
+"Exactly at the edge":
+  "Precis vid kanten",
+"Right! You must go very close before time gets really slow. At the edge, a clock that stands still would stop.":
+  "Rätt! Du måste mycket nära innan tiden går riktigt långsamt. Vid kanten skulle en klocka som står still stanna.",
+"Not quite. Measure one more place, much closer to the edge.":
+  "Inte riktigt. Mät på ett ställe till, mycket närmare kanten.",
+"How far does the Sun bend light?":
+  "Hur mycket böjer solen ljuset?",
+"Put the star at five distances from the Sun. Each time, write down the distance and how far the star moves.":
+  "Sätt stjärnan på fem avstånd från solen. Skriv varje gång ner avståndet och hur mycket stjärnan flyttar sig.",
+"You go twice as far from the Sun. What happens to the shift?":
+  "Du går dubbelt så långt från solen. Vad händer med förskjutningen?",
+"It is half as big":
+  "Den blir hälften så stor",
+"It is a quarter as big":
+  "Den blir en fjärdedel så stor",
+"It stays the same":
+  "Den förblir densamma",
+"Right! Twice as far, half as much. Light far from the Sun still bends, only less.":
+  "Rätt! Dubbelt så långt, hälften så mycket. Ljus långt från solen böjs också, bara mindre.",
+"Not quite. Compare your values at 2 and at 4 radii.":
+  "Inte riktigt. Jämför dina värden vid 2 och vid 4 radier.",
+"A clock made of orbits":
+  "En klocka av banor",
+"Measure the three stars S2, S55 and S38. For each one, write down half of the long way (a) and the time for one round.":
+  "Mät de tre stjärnorna S2, S55 och S38. Skriv för var och en ner halva den långa vägen (a) och tiden för ett varv.",
+"Another star has an orbit four times as big. How much longer does one round take?":
+  "En annan stjärna har en bana som är fyra gånger så stor. Hur mycket längre tid tar ett varv?",
+"4 times as long":
+  "4 gånger så lång tid",
+"8 times as long":
+  "8 gånger så lång tid",
+"16 times as long":
+  "16 gånger så lång tid",
+"Right! Four times as big means 4 × 4 × 4 = 64, and the square root of 64 is 8. That is Kepler's third law.":
+  "Rätt! Fyra gånger så stor betyder 4 × 4 × 4 = 64, och kvadratroten ur 64 är 8. Det är Keplers tredje lag.",
+"Not quite. A bigger orbit is longer, and the star also flies slower there.":
+  "Inte riktigt. En större bana är längre, och stjärnan flyger dessutom långsammare där.",
+"How much mass becomes waves?":
+  "Hur mycket massa blir vågor?",
+"Take two equal holes without spin, and wait until they have crashed. Write down the mass of one hole and “Turned into waves”. Try five masses.":
+  "Ta två lika tunga hål utan rotation och vänta tills de har krockat. Skriv ner massan för ett av hålen och ”Blev till vågor”. Prova fem massor.",
+"Two holes of 50 Suns each crash. How much becomes waves?":
+  "Två hål på 50 solar vardera krockar. Hur mycket blir vågor?",
+"About 5 Suns":
+  "Ungefär 5 solar",
+"About 15 Suns":
+  "Ungefär 15 solar",
+"About 50 Suns":
+  "Ungefär 50 solar",
+"Right! About one twentieth of all the mass becomes pure waves, whatever the size.":
+  "Rätt! Ungefär en tjugondel av all massa blir rena vågor, oavsett storlek.",
+"Not quite. Divide “Turned into waves” by the mass of both holes together. What do you get each time?":
+  "Inte riktigt. Dela ”Blev till vågor” med båda hålens massa tillsammans. Vad får du varje gång?",
+"Does spin make a crash stronger?":
+  "Gör rotation en krock starkare?",
+"Take two holes of 30 Suns each. Give both the same spin, at five values from −0.8 to 0.8. After each crash, write down “Turned into waves”.":
+  "Ta två hål på 30 solar vardera. Ge båda samma rotation, med fem värden från −0,8 till 0,8. Skriv ner ”Blev till vågor” efter varje krock.",
+"When do the holes send out the most waves?":
+  "När sänder hålen ut mest vågor?",
+"When they spin the same way as the orbit":
+  "När de roterar åt samma håll som banan",
+"When they spin against the orbit":
+  "När de roterar mot banan",
+"When they do not spin":
+  "När de inte roterar",
+"Right! With that spin the holes can circle closer and longer before they join, so they send out more.":
+  "Rätt! Med den rotationen kan hålen kretsa närmare och längre innan de går ihop, så de sänder ut mer.",
+"Not quite. Look at your values with positive spin. That is the same way as the orbit.":
+  "Inte riktigt. Titta på dina värden med positiv rotation. Det är åt samma håll som banan.",
+"How big must the telescope be?":
+  "Hur stort måste teleskopet vara?",
+"Change the size of the telescope five times. Write down its size and the smallest thing it can show.":
+  "Ändra teleskopets storlek fem gånger. Skriv ner storleken och det minsta det kan visa.",
+"The ring of M87 is 42 µas wide. Can a telescope of 3,000 km show it?":
+  "Ringen runt M87 är 42 µas bred. Kan ett teleskop på 3 000 km visa den?",
+"Yes, easily":
+  "Ja, lätt",
+"No, it is too small":
+  "Nej, det är för litet",
+"The size does not matter":
+  "Storleken spelar ingen roll",
+"Right! It would only see things bigger than about 89 µas. That is why astronomers joined telescopes all around the world.":
+  "Rätt! Det skulle bara se saker som är större än ungefär 89 µas. Därför kopplade astronomer ihop teleskop runt hela världen.",
+"Not quite. What is the smallest thing a telescope of 3,000 km can show?":
+  "Inte riktigt. Vad är det minsta som ett teleskop på 3 000 km kan visa?",
+"Where is the last safe orbit?":
+  "Var ligger den sista säkra banan?",
+"Change the spin of the hole five times. Write down the spin and the first number at “Last stable orbit”.":
+  "Ändra hålets rotation fem gånger. Skriv ner rotationen och det första talet vid ”Sista stabila banan”.",
+"What does spin do to the last safe orbit?":
+  "Vad gör rotationen med den sista säkra banan?",
+"It moves closer to the hole":
+  "Den flyttar sig närmare hålet",
+"It moves away from the hole":
+  "Den flyttar sig bort från hålet",
+"Nothing":
+  "Ingenting",
+"Right! The hole drags space around, and that helps gas that goes the same way. It can circle much closer, get hotter and shine brighter.":
+  "Rätt! Hålet drar med sig rummet, och det hjälper gas som går åt samma håll. Den kan kretsa mycket närmare, bli hetare och lysa starkare.",
+"Not quite. Compare your value without spin with the one at the highest spin.":
+  "Inte riktigt. Jämför ditt värde utan rotation med det vid den högsta rotationen.",
+"Which black hole is the kindest?":
+  "Vilket svart hål är snällast?",
+"Choose each of the three holes, and stay at 2 times the edge. Write down the mass of the hole and “Stretch, head to feet”. You can write big numbers like 2.4×10⁶ or 2.4e6.":
+  "Välj vart och ett av de tre hålen och stanna på 2 gånger kanten. Skriv ner hålets massa och ”Töjning, huvud till fot”. Du kan skriva stora tal som 2,4×10⁶ eller 2,4e6.",
+"Near which hole would you feel the stretch least?":
+  "Vid vilket hål skulle du känna töjningen minst?",
+"The one in our galaxy":
+  "Det i vår galax",
+"The giant one, M87":
+  "Det jättelika, M87",
+"Right! The heaviest hole is the kindest. It is so big that your head and your feet are pulled almost the same.":
+  "Rätt! Det tyngsta hålet är snällast. Det är så stort att ditt huvud och dina fötter dras nästan lika mycket.",
+"Not quite. Look at the smallest value in your table.":
+  "Inte riktigt. Titta på det minsta värdet i din tabell.",
+"Row {0} can't be right. {1}":
+  "Rad {0} kan inte stämma. {1}",
+"Row {0} can't be right. This number can't be below zero.":
+  "Rad {0} kan inte stämma. Det här talet kan inte vara under noll.",
+"With one or two numbers every rule fits. Measure at least {0} times.":
+  "Med ett eller två tal passar vilken regel som helst. Mät minst {0} gånger.",
+"{0} numbers are a start. Five or more are better.":
+  "{0} tal är en början. Fem eller fler är bättre.",
+"Row {0} does not fit what the lab shows. Read it again.":
+  "Rad {0} stämmer inte med vad labbet visar. Läs av den igen.",
+"Rows {0} do not fit what the lab shows. Read them again.":
+  "Raderna {0} stämmer inte med vad labbet visar. Läs av dem igen.",
+"Row {0} is far from the rule of the others. Measure it again. If it stays, you have found something!":
+  "Rad {0} ligger långt från de andras regel. Mät den igen. Om den står sig har du hittat något!",
+"You measured {0} more than once and got different values. Which one is right?":
+  "Du har mätt {0} mer än en gång och fått olika värden. Vilket är rätt?",
+"Write your question. Without a question, nobody knows what the numbers mean.":
+  "Skriv din fråga. Utan en fråga vet ingen vad talen betyder.",
+"Write what you found.":
+  "Skriv vad du kom fram till.",
+"Write one thing you are not sure about. Real scientists always do.":
+  "Skriv en sak du inte är säker på. Riktiga forskare gör alltid det.",
+"Close it":
+  "Stäng"
 };

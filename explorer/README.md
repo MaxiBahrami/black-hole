@@ -68,6 +68,31 @@ The fifth page has six steps:
 
 The star is real gas physics, with its own gravity and pressure. The tests compare it with the known answers.
 
+## Our own black hole
+
+The sixth page has five steps:
+
+1. Follow five real stars at the centre of our galaxy from 1995 to 2030, and find when S2 is closest
+2. Measure its orbit and its time, and weigh what it goes around: about 4.3 million Suns
+3. Make a ball with that mass small enough, and find out why it must be a black hole
+4. See the orbit turn, as Einstein says: about 12 arc minutes per round (drawn 50 times too big)
+5. Hear 350 measured crashes, and learn to hear which one is heavier
+
+The orbits are from GRAVITY 2020 and Gillessen and others 2017. The crashes are from gwosc.org. `node tools/crashes.js file.json` makes a new list.
+
+## The lab book
+
+The seventh page is for your own research:
+
+- **Eight challenges**, a new one every Monday. You measure in a lab, write the numbers down, and the page tells you if a number does not fit
+- **My experiment**: your own question, what you did, your numbers, what you found, and what you are not sure about
+- **One link carries the whole experiment.** No account and no server: everything is inside the link
+- **Repeat it myself**: a friend measures the same places, and the page compares the two
+- **A report on one page** with table, graph and the simplest rule that fits, to print or save as PDF
+- It warns when a number can't be right, for example faster than light
+
+Experiments are saved only in your own browser.
+
 ## The real recording
 
 Another page holds the real recording of the first black hole crash ever measured (14 September 2015). In five steps you go from pure noise to the answer:
@@ -153,6 +178,18 @@ The eclipse, the plates of 1919 and the torn star:
 node tests/sun.test.js
 ```
 
+The lab book, its links and its challenges:
+
+```bash
+node tests/lab.test.js
+```
+
+The stars at the centre of our galaxy, and the list of crashes:
+
+```bash
+node tests/galaxy.test.js
+```
+
 The speed on slow devices, and the copy for days without internet:
 
 ```bash
@@ -166,7 +203,8 @@ The tests compare the code with results that are known exactly: light circles, l
 ## What is simplified
 
 - The gas disk is thin, and its clouds are an artist's texture. Its speed, colour shift and brightness shift are computed.
-- The stars are invented.
+- The stars are invented, except the five at the centre of our galaxy.
+- **The sounds of the 350 crashes** use the simplest formula, for holes without spin. The page with two black holes has the better one.
 - **The photo:** the bending of light is exact for a hole without spin. How brightly the gas glows at each distance is a simple choice of ours, the same for both holes. With it, the rings are about 39 and 54 microarcseconds wide. The Event Horizon Telescope measured 42 ± 3 and 51.8 ± 2.3, so both are a little more than one error away. The blur and the noise are simple too: the real telescope combines pairs of dishes, which is much harder.
 - With spin or charge the journey stops at the inner horizon, because nobody knows what is really there.
 - **Two holes:** a perfect answer needs a supercomputer. The spiral uses the post-Newtonian formula TaylorT4. The last moments, the crash and the last hole use IMRPhenomD, a formula fitted to supercomputer results. The wave is only its main tone. The weaker overtones are left out: about 1 to 7% of the energy for similar holes, and more than 10% for very unequal ones.

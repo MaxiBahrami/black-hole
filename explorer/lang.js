@@ -35,6 +35,10 @@ addEventListener("keydown", e => { if (e.metaKey || e.ctrlKey || e.altKey) retur
 document.addEventListener("pointerdown", e => { if (!box.hidden && !box.contains(e.target) && !open.contains(e.target)) show(false); });
 try { if (sessionStorage.getItem("bh-focus")) { sessionStorage.removeItem("bh-focus"); BH.focusLang = () => open.focus({ preventScroll: true }); } } catch {}
 
+/* the menu with all pages closes when you click beside it or press Escape */
+const pages = document.querySelector("#pages"); if (pages) { const book = pages.querySelector('a[href="lab.html"]'); book.addEventListener("click", () => { const page = location.pathname.split("/").pop() || "index.html", h = BH.remember && page === "index.html" ? BH.remember() : ""; try { if (page !== "lab.html") sessionStorage.setItem("bh-from", JSON.stringify([page, (h || "").replace(/^#/, "")])); } catch {} });
+  document.addEventListener("pointerdown", e => { if (!pages.contains(e.target)) pages.open = false; }); pages.addEventListener("keydown", e => { if (e.key === "Escape" && pages.open) { pages.open = false; pages.firstElementChild.focus(); e.stopPropagation(); } }); }
+
 /* a slider with its value beside it: the browser gives the name to the value, so the slider needs its own */
 for (const f of document.querySelectorAll(".field")) { const i = f.querySelector("input"), o = f.querySelector("output"), n = f.querySelector("span[id]"); if (!i || !o) continue; if (n) i.setAttribute("aria-labelledby", n.id); else i.setAttribute("aria-label", f.firstChild.data.trim()); i.setAttribute("aria-describedby", o.id); }
 

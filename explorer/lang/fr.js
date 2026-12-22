@@ -1766,8 +1766,6 @@
   "{0} images par seconde, {1} % de la taille réelle",
 "After the first visit, all pages also open without internet.":
   "Après la première visite, toutes les pages s'ouvrent aussi sans internet.",
-"The Sun":
-  "Le Soleil",
 "From the Sun to a torn star":
   "Du Soleil à une étoile déchirée",
 "Test Einstein with an eclipse, like in 1919. Then let a black hole tear a star apart, and find out when it glows.":
@@ -2039,5 +2037,531 @@
 "New plates, with new small errors.":
   "De nouvelles plaques, avec de nouvelles petites erreurs.",
 "Test Einstein, then watch a black hole tear a star apart.":
-  "Teste Einstein, puis regarde un trou noir déchirer une étoile."
+  "Teste Einstein, puis regarde un trou noir déchirer une étoile.",
+"All labs":
+  "Tous les labos",
+"Our own black hole":
+  "Notre propre trou noir",
+"Follow real stars at the centre of our galaxy, weigh what they go around, and hear 350 black hole crashes.":
+  "Suis de vraies étoiles au centre de notre galaxie, pèse ce autour de quoi elles tournent et écoute 350 collisions de trous noirs.",
+"Year":
+  "Année",
+"One round takes":
+  "Un tour dure",
+"From end to end":
+  "D'un bout à l'autre",
+"In the middle there are":
+  "Au centre, il y a",
+"Radius of the ball":
+  "Rayon de la boule",
+"Einstein's gravity instead of Newton's":
+  "La gravité d'Einstein au lieu de celle de Newton",
+"In the picture the turning is drawn 50 times too big.":
+  "Sur l'image, la rotation est dessinée 50 fois trop grande.",
+"Two octaves higher, for small speakers":
+  "Deux octaves plus haut, pour les petits haut-parleurs",
+"Earlier crash":
+  "Collision précédente",
+"Later crash":
+  "Collision suivante",
+"Orbits:":
+  "Orbites :",
+"GRAVITY, 2020":
+  "GRAVITY, 2020",
+"Gillessen and others, 2017":
+  "Gillessen et d'autres, 2017",
+". Crashes:":
+  ". Collisions :",
+"LIGO, Virgo and KAGRA":
+  "LIGO, Virgo et KAGRA",
+"Star":
+  "Étoile",
+"1. The dancing stars":
+  "1. Les étoiles qui dansent",
+"These are five real stars at the centre of our galaxy. They all go around something that you can't see. Astronomers have followed them since the 1990s. Move the year. When is the orange star, S2, closest to the middle?":
+  "Voici cinq vraies étoiles au centre de notre galaxie. Elles tournent toutes autour de quelque chose que tu ne peux pas voir. Les astronomes les suivent depuis les années 1990. Change l'année. Quand l'étoile orange, S2, est-elle la plus proche du centre ?",
+"The orbits are drawn as we see them on the sky, tilted. That is why the middle is not where you would expect it in each ellipse. S2 needs 16 years for one round. Find the year when it is closest to the invisible thing.":
+  "Les orbites sont dessinées comme on les voit dans le ciel, inclinées. C'est pourquoi le centre n'est pas là où tu l'attends dans chaque ellipse. S2 met 16 ans pour faire un tour. Trouve l'année où elle est la plus proche de la chose invisible.",
+"Orbital elements from the VLT, Keck and GRAVITY measurements, projected on the sky. Find the pericentre passage of S2. At that time the light of S2 was shifted to the red by an extra 200 km/s, by gravity and by its speed. In 2020 Reinhard Genzel and Andrea Ghez got half of the Nobel Prize for this work.":
+  "Éléments orbitaux tirés des mesures du VLT, de Keck et de GRAVITY, projetés sur le ciel. Trouve le passage de S2 au péricentre. À ce moment, la lumière de S2 était décalée vers le rouge de 200 km/s de plus, par la gravité et par sa vitesse. En 2020, Reinhard Genzel et Andrea Ghez ont reçu la moitié du prix Nobel pour ce travail.",
+"2. Weigh the invisible":
+  "2. Pèse l'invisible",
+"How heavy is the thing in the middle? Two numbers are enough: how long one round takes, and how big the orbit is. Here you look straight down on it. Move the year to time one round, and make the line as long as the orbit.":
+  "Combien pèse la chose au centre ? Deux nombres suffisent : la durée d'un tour et la taille de l'orbite. Ici, tu la regardes juste d'en haut. Change l'année pour chronométrer un tour, et rends la ligne aussi longue que l'orbite.",
+"Kepler's third law: M = a³/P². Take a in AU (the distance from the Earth to the Sun) and P in years, and M comes out in Suns. Here a is half the long way across. Measure S2, then try another star. Do they agree?":
+  "Troisième loi de Kepler : M = a³/P². Prends a en UA (la distance de la Terre au Soleil) et P en années, et tu obtiens M en Soleils. Ici, a est la moitié de la grande longueur. Mesure S2, puis essaie une autre étoile. Sont-elles d'accord ?",
+"M = 4π²a³/(GP²), in units of AU, years and Suns. The size in AU needs the distance to the centre, here 8,247 parsec: 1″ is 8,247 AU. Stars with different orbits give the same mass, so the mass lies inside all of the orbits.":
+  "M = 4π²a³/(GP²), en UA, en années et en Soleils. Pour la taille en UA, il faut la distance du centre, ici 8 247 parsecs : 1″ vaut 8 247 UA. Des étoiles aux orbites différentes donnent la même masse, donc la masse est à l'intérieur de toutes les orbites.",
+"3. Why a black hole?":
+  "3. Pourquoi un trou noir ?",
+"4.3 million Suns, and nothing to see. Could it be a big ball of dark stars? Then it must fit in the middle without S2 flying into it. And in 2022 a photo showed a small bright ring there. Make the ball small enough for both.":
+  "4,3 millions de Soleils, et rien à voir. Est-ce une grosse boule d'étoiles sombres ? Alors elle doit tenir au centre sans que S2 entre dedans. Et en 2022, une photo a montré un petit anneau brillant à cet endroit. Rends la boule assez petite pour les deux.",
+"S2 comes within 119 AU of the middle and flies on as if everything sat in one point. So the ball must be smaller than that. The ring in the photo from 2022 has a radius of 26 microarcseconds, which is about 0.21 AU. How small must the ball be?":
+  "S2 passe à 119 UA du centre et continue comme si tout était en un seul point. La boule doit donc être plus petite que ça. L'anneau de la photo de 2022 a un rayon de 26 microsecondes d'arc, soit environ 0,21 UA. Quelle taille la boule peut-elle avoir au maximum ?",
+"S2 passes at 119 AU, about 1,400 times the size of the edge. The shadow should have a radius of √27 GM/c² = 0.22 AU, and the ring measured in 2022 fits. No ball of ordinary matter can hold itself up below 9/8 of the edge (Buchdahl), here 0.095 AU. Exotic ideas are still tested, but a black hole needs the fewest new ones.":
+  "S2 passe à 119 UA, environ 1 400 fois la taille du bord. L'ombre devrait avoir un rayon de √27 GM/c² = 0,22 UA, et l'anneau mesuré en 2022 correspond. Aucune boule de matière ordinaire ne peut se soutenir en dessous de 9/8 du bord (Buchdahl), ici 0,095 UA. On teste encore des idées exotiques, mais un trou noir est ce qui demande le moins d'idées nouvelles.",
+"What can hold 4.3 million Suns in a ball that small?":
+  "Qu'est-ce qui peut contenir 4,3 millions de Soleils dans une si petite boule ?",
+"One giant star":
+  "Une seule étoile géante",
+"A swarm of dark stars":
+  "Un essaim d'étoiles sombres",
+"A black hole":
+  "Un trou noir",
+"Right! A giant star would shine brighter than anything else in the sky there. Dark stars so close together would crash into each other and fall together. What is left is a black hole.":
+  "Exact ! Une étoile géante brillerait plus que tout le reste du ciel à cet endroit. Des étoiles sombres aussi serrées se heurteraient et tomberaient les unes sur les autres. Il ne reste qu'un trou noir.",
+"Not quite. A giant star would shine very brightly, and a swarm so tight would crash and fall together.":
+  "Pas tout à fait. Une étoile géante brillerait très fort, et un essaim aussi serré se heurterait et s'effondrerait.",
+"4. The orbit turns":
+  "4. L'orbite tourne",
+"Newton says: S2 comes back to the same path for ever. Einstein says: the whole orbit turns a little each round. Switch to Einstein's gravity and add more rounds.":
+  "Newton dit : S2 revient toujours sur le même chemin. Einstein dit : toute l'orbite tourne un peu à chaque tour. Passe à la gravité d'Einstein et ajoute des tours.",
+"The closest point moves forward by about 12 arc minutes per round: a fifth of one degree. In 2020 astronomers measured it, and Einstein's number fits. The planet Mercury does the same around the Sun, but much less.":
+  "Le point le plus proche avance d'environ 12 minutes d'arc par tour : un cinquième de degré. En 2020, des astronomes l'ont mesuré, et le nombre d'Einstein est bon. La planète Mercure fait pareil autour du Soleil, mais beaucoup moins.",
+"Δφ = 6πGM/(c²a(1 − e²)), about 12′ per round. GRAVITY measured 1.10 ± 0.19 times this value in 2020. A cloud of dark matter inside the orbit would turn it the other way, so the number also shows how little there is.":
+  "Δφ = 6πGM/(c²a(1 − e²)), environ 12′ par tour. GRAVITY a mesuré 1,10 ± 0,19 fois cette valeur en 2020. Un nuage de matière noire à l'intérieur de l'orbite la ferait tourner dans l'autre sens, donc le nombre montre aussi qu'il y en a très peu.",
+"12 arc minutes per round, 16 years per round. How long until the orbit has turned all the way around?":
+  "12 minutes d'arc par tour, 16 ans par tour. Combien de temps faut-il pour que l'orbite ait tourné complètement ?",
+"About 300 years":
+  "Environ 300 ans",
+"About 3,000 years":
+  "Environ 3 000 ans",
+"About 28,000 years":
+  "Environ 28 000 ans",
+"Right! 360 degrees are 21,600 arc minutes. That is about 1,800 rounds, and each one takes 16 years.":
+  "Exact ! 360 degrés font 21 600 minutes d'arc. C'est environ 1 800 tours, et chacun dure 16 ans.",
+"Not quite. A full turn is 360 degrees, and each degree is 60 arc minutes. How many rounds is that?":
+  "Pas tout à fait. Un tour complet fait 360 degrés, et chaque degré fait 60 minutes d'arc. Combien de tours est-ce ?",
+"5. Every crash we have heard":
+  "5. Toutes les collisions entendues",
+"Far away, black holes crash into each other, and since 2015 we can hear it. Every dot is a real crash. In the blue ones, one or both were probably neutron stars. Press a dot to hear it. Then press “Play two” and find out: which one is heavier?":
+  "Très loin, des trous noirs se heurtent, et depuis 2015 on peut l'entendre. Chaque point est une vraie collision. Dans les bleues, l'un des deux ou les deux étaient sans doute des étoiles à neutrons. Appuie sur un point pour l'écouter. Puis appuie sur « Écouter deux » et trouve la plus lourde.",
+"Each dot is a measured crash. Heavy holes are big, so they swing slowly and sound low. Light ones sound high. In the blue ones, the lighter object has less than 3 Suns, so it is probably a neutron star. The sounds are computed from the measured masses. Listen to two, and say which one is heavier.":
+  "Chaque point est une collision mesurée. Les trous lourds sont grands, donc ils oscillent lentement et sonnent grave. Les légers sonnent aigu. Dans les bleues, l'objet le plus léger a moins de 3 Soleils : c'est sans doute une étoile à neutrons. Les sons sont calculés à partir des masses mesurées. Écoutes-en deux et dis laquelle est la plus lourde.",
+"The sounds follow the leading-order chirp up to the ringing of the final hole, for holes without spin, with the redshift included. That is simpler than the waves in the lab “Two black holes”. Blue: the lighter object is below 3 Suns. Two neutron stars stop at the last stable orbit, about where they touch. The masses are the middle values from the catalogue. Some have large errors, and nobody knows the exact place on the sky.":
+  "Les sons suivent le chirp au premier ordre jusqu'à la vibration du trou final, pour des trous sans rotation, avec le décalage vers le rouge. C'est plus simple que les ondes du labo « Deux trous noirs ». Bleu : l'objet le plus léger est sous 3 Soleils. Deux étoiles à neutrons s'arrêtent à la dernière orbite stable, à peu près là où elles se touchent. Les masses sont les valeurs centrales du catalogue. Certaines ont de grandes erreurs, et personne ne connaît la place exacte dans le ciel.",
+"{0} AU":
+  "{0} UA",
+"0.1 arc seconds, a coin seen from 50 km":
+  "0,1 seconde d'arc, une pièce vue à 50 km",
+"the edge of a black hole":
+  "le bord d'un trou noir",
+"the ring in the photo of 2022":
+  "l'anneau de la photo de 2022",
+"from the Earth to the Sun":
+  "de la Terre au Soleil",
+"from Neptune to the Sun":
+  "de Neptune au Soleil",
+"S2 at its closest":
+  "S2 au plus près",
+"distance from the middle, in AU":
+  "distance du centre, en UA",
+"the way of S2":
+  "le chemin de S2",
+"The centre of our galaxy, as we see it on the sky":
+  "Le centre de notre galaxie, comme on le voit dans le ciel",
+"The orbit of {0}, seen straight from above":
+  "L'orbite de {0}, vue juste d'en haut",
+"Distance from the middle, in AU":
+  "Distance du centre, en UA",
+"The ball in the middle, with 4.3 million Suns in it":
+  "La boule au centre, avec 4,3 millions de Soleils dedans",
+"Each mark on this ruler is ten times the one before":
+  "Chaque marque de cette règle vaut dix fois la précédente",
+"The orbit of S2 with Einstein's gravity":
+  "L'orbite de S2 avec la gravité d'Einstein",
+"The orbit of S2 with Newton's gravity":
+  "L'orbite de S2 avec la gravité de Newton",
+"How far the orbit has really turned":
+  "De combien l'orbite a vraiment tourné",
+"All {0} crashes with measured masses, in Suns":
+  "Les {0} collisions aux masses mesurées, en Soleils",
+"Only listen!":
+  "Écoute seulement !",
+"The wave of {0}":
+  "L'onde de {0}",
+"First A, then B. Which one is heavier?":
+  "D'abord A, puis B. Laquelle est la plus lourde ?",
+"Three in a row! You hear the mass of black holes. A was {0} with {1}, B was {2} with {3}.":
+  "Trois de suite ! Tu entends la masse des trous noirs. A était {0} avec {1}, B était {2} avec {3}.",
+"Right! The lower one is heavier. A was {0} with {1}, B was {2} with {3}.":
+  "Exact ! La plus grave est la plus lourde. A était {0} avec {1}, B était {2} avec {3}.",
+"Not this time. The lower sound is the heavier one. A was {0} with {1}, B was {2} with {3}.":
+  "Pas cette fois. Le son le plus grave est le plus lourd. A était {0} avec {1}, B était {2} avec {3}.",
+"Five stars on their orbits around an invisible point. S2, orange, has a long, narrow orbit. It is closest in the spring of 2018.":
+  "Cinq étoiles sur leurs orbites autour d'un point invisible. S2, en orange, a une orbite longue et étroite. Elle est au plus près au printemps 2018.",
+"An ellipse with a star on it. The invisible thing is close to one end. A blue line can be made as long as the ellipse.":
+  "Une ellipse avec une étoile dessus. La chose invisible est près d'un bout. On peut rendre une ligne bleue aussi longue que l'ellipse.",
+"Graph: the distance of the star against the year. It falls and rises again once per round.":
+  "Graphique : la distance de l'étoile selon l'année. Elle baisse et remonte une fois par tour.",
+"A brown ball. The way of S2 goes right through it.":
+  "Une boule brune. Le chemin de S2 la traverse.",
+"A brown ball, small enough for S2 to fly around it.":
+  "Une boule brune, assez petite pour que S2 en fasse le tour.",
+"A very small ball, inside the bright ring from the photo.":
+  "Une très petite boule, à l'intérieur de l'anneau brillant de la photo.",
+"Ruler with five marks: the edge of a black hole 0.08, the ring 0.22, the Earth 1, Neptune 30 and S2 119 AU.":
+  "Règle avec cinq marques : le bord d'un trou noir 0,08, l'anneau 0,22, la Terre 1, Neptune 30, et 119 UA pour S2.",
+"The orbits do not close. Together they look like a flower.":
+  "Les orbites ne se ferment pas. Ensemble, elles ressemblent à une fleur.",
+"The orbit is always the same ellipse.":
+  "L'orbite est toujours la même ellipse.",
+"Graph: with Einstein the orbit turns a fifth of a degree per round, with Newton not at all.":
+  "Graphique : avec Einstein, l'orbite tourne d'un cinquième de degré par tour, avec Newton pas du tout.",
+"Map of all measured crashes: the year from left to right, the mass from bottom to top. Most have between 10 and 150 Suns.":
+  "Carte de toutes les collisions mesurées : l'année de gauche à droite, la masse de bas en haut. La plupart ont entre 10 et 150 Soleils.",
+"The wave of the chosen crash: it swings faster and faster, then fades.":
+  "L'onde de la collision choisie : elle oscille de plus en plus vite, puis s'éteint.",
+"{0} years":
+  "{0} ans",
+"Half of the long way: a = {0}":
+  "La moitié de la grande longueur : a = {0}",
+"a × a × a = {0} million":
+  "a × a × a = {0} millions",
+"Divide the first by the second.":
+  "Divise le premier par le second.",
+"Per round it turns by":
+  "Par tour, elle tourne de",
+"Years that have passed":
+  "Années écoulées",
+"Turned in all":
+  "Rotation totale",
+"Right in a row: {0}":
+  "Bonnes réponses de suite : {0}",
+"{0}: {1} and {2}, {3} billion light years away.":
+  "{0} : {1} et {2}, à {3} milliards d'années-lumière.",
+"A is heavier":
+  "A est la plus lourde",
+"B is heavier":
+  "B est la plus lourde",
+"Stop":
+  "Arrêter",
+"Let them move":
+  "Fais-les bouger",
+"Play 36 rounds":
+  "Jouer 36 tours",
+"Play two":
+  "Écouter deux",
+"First make the ball small enough: S2 must fly around it, and it must fit inside the ring of the photo.":
+  "Rends d'abord la boule assez petite : S2 doit pouvoir en faire le tour, et elle doit tenir dans l'anneau de la photo.",
+"First switch to Einstein's gravity.":
+  "Passe d'abord à la gravité d'Einstein.",
+"Yes! In May 2018 S2 flew past at 7,700 km per second, 119 times as far away as the Earth is from the Sun. Many telescopes were watching.":
+  "Oui ! En mai 2018, S2 est passée à 7 700 km par seconde, 119 fois plus loin que la Terre ne l'est du Soleil. Beaucoup de télescopes regardaient.",
+"Yes, in the spring of 2002 it was closest too. Astronomers saw it turn around, and then they knew: something very heavy is there. When was the next time?":
+  "Oui, au printemps 2002 elle était aussi au plus près. Les astronomes l'ont vue faire demi-tour, et ils ont su : quelque chose de très lourd est là. Quand était la fois suivante ?",
+"Not yet. Watch the orange star and stop when it is next to the cross.":
+  "Pas encore. Suis l'étoile orange et arrête-toi quand elle est à côté de la croix.",
+"Not yet. One round is shorter. In the graph, look at the time from one lowest point to the next, or to the highest point and double it.":
+  "Pas encore. Un tour est plus court. Sur le graphique, regarde le temps d'un point le plus bas au suivant, ou jusqu'au plus haut et double-le.",
+"Not yet. One round is longer. In the graph, look at the time from one lowest point to the next, or to the highest point and double it.":
+  "Pas encore. Un tour est plus long. Sur le graphique, regarde le temps d'un point le plus bas au suivant, ou jusqu'au plus haut et double-le.",
+"The time is right. But your line is too long. It should end at the edge of the orbit.":
+  "Le temps est bon. Mais ta ligne est trop longue. Elle doit s'arrêter au bord de l'orbite.",
+"The time is right. But your line is too short. It should reach the edge of the orbit.":
+  "Le temps est bon. Mais ta ligne est trop courte. Elle doit atteindre le bord de l'orbite.",
+"You weighed it: {0}! Astronomers find 4.3 million. Try another star. Does it give the same?":
+  "Tu l'as pesé : {0} ! Les astronomes trouvent 4,3 millions. Essaie une autre étoile. Donne-t-elle le même résultat ?",
+"The black hole in our own galaxy":
+  "Le trou noir de notre propre galaxie",
+"Follow real stars, weigh what they go around, and hear 350 crashes.":
+  "Suis de vraies étoiles, pèse ce autour de quoi elles tournent et écoute 350 collisions.",
+"year":
+  "année",
+"rounds":
+  "tours",
+"Lab book":
+  "Cahier de labo",
+"Do your own black hole experiments, write them down, and send them to a friend in one link. A new challenge every Monday.":
+  "Fais tes propres expériences sur les trous noirs, note-les et envoie-les à un ami en un seul lien. Un nouveau défi chaque lundi.",
+"Challenge":
+  "Défi",
+"My experiment":
+  "Mon expérience",
+"Saved":
+  "Gardées",
+"Challenge of the week":
+  "Le défi de la semaine",
+"My question":
+  "Ma question",
+"The lab I used":
+  "Le labo que j'ai utilisé",
+"What I did":
+  "Ce que j'ai fait",
+"I change":
+  "Je change",
+"I measure":
+  "Je mesure",
+"Open the lab in a new tab":
+  "Ouvrir le labo dans un nouvel onglet",
+"One more row":
+  "Une ligne de plus",
+"Check my numbers":
+  "Vérifier mes nombres",
+"What I found":
+  "Ce que j'ai trouvé",
+"What I am not sure about":
+  "Ce dont je ne suis pas sûr",
+"Don't write your name. Everyone who has the link can read your experiment. It is not stored on any server.":
+  "N'écris pas ton nom. Tous ceux qui ont le lien peuvent lire ton expérience. Elle n'est gardée sur aucun serveur.",
+"These experiments are only in this browser, on this device. Copy the link to keep one somewhere else.":
+  "Ces expériences sont seulement dans ce navigateur, sur cet appareil. Copie le lien pour en garder une ailleurs.",
+"Before you send it":
+  "Avant de l'envoyer",
+"maxibahrami.github.io/black-hole":
+  "maxibahrami.github.io/black-hole",
+"Copy the link":
+  "Copier le lien",
+"Save it":
+  "La garder",
+"Challenges":
+  "Défis",
+"The report":
+  "Le rapport",
+"Do your own experiment and send it to a friend. A new challenge every Monday.":
+  "Fais ta propre expérience et envoie-la à un ami. Un nouveau défi chaque lundi.",
+"Graph with {0} points: {1} against {2}.":
+  "Graphique avec {0} points : {1} selon {2}.",
+"What is your question?":
+  "Quelle est ta question ?",
+"Lab: {0}":
+  "Labo : {0}",
+"The other person":
+  "L'autre personne",
+"A rule that fits: y = {0} · x to the power of {1}. The numbers are {2}% from it, on average.":
+  "Une règle qui convient : y = {0} · x puissance {1}. Les nombres en sont à {2}%, en moyenne.",
+"A rule that fits: y = {0} + {1} · x. The numbers are {2}% from it, on average.":
+  "Une règle qui convient : y = {0} + {1} · x. Les nombres en sont à {2}%, en moyenne.",
+"No simple rule fits these numbers. That is a result too.":
+  "Aucune règle simple ne convient à ces nombres. C'est aussi un résultat.",
+"You both measured {0} of the same places. You are {1}% apart, on average.":
+  "Vous avez tous les deux mesuré {0} endroits identiques. Vous êtes à {1}% l'un de l'autre, en moyenne.",
+"That is a lot. Find out why!":
+  "C'est beaucoup. Trouve pourquoi !",
+"Show only theirs":
+  "Montrer seulement l'autre",
+"Repeat it myself":
+  "La refaire moi-même",
+"You are repeating somebody's experiment. Their numbers are the blue circles.":
+  "Tu refais l'expérience de quelqu'un. Ses nombres sont les cercles bleus.",
+"Somebody sent you this experiment. Scientists check each other: try to get the same numbers.":
+  "Quelqu'un t'a envoyé cette expérience. Les scientifiques se vérifient entre eux : essaie d'obtenir les mêmes nombres.",
+"Row {0}":
+  "Ligne {0}",
+"No question yet":
+  "Pas encore de question",
+"{0} rows":
+  "{0} lignes",
+"Delete":
+  "Supprimer",
+"Deleted.":
+  "Supprimée.",
+"Really delete?":
+  "Vraiment supprimer ?",
+"Open":
+  "Ouvrir",
+"Nothing saved yet.":
+  "Rien de gardé pour l'instant.",
+"Your own draft is now in Saved.":
+  "Ton propre brouillon est maintenant dans Gardées.",
+"Write your numbers in the table first.":
+  "Écris d'abord tes nombres dans le tableau.",
+"All your numbers fit what the lab shows. Well measured!":
+  "Tous tes nombres correspondent à ce que montre le labo. Bien mesuré !",
+"I see nothing impossible. Now ask a friend to repeat it.":
+  "Je ne vois rien d'impossible. Demande maintenant à un ami de la refaire.",
+"This week":
+  "Cette semaine",
+"The link is copied. The whole experiment is inside it.":
+  "Le lien est copié. Toute l'expérience est dedans.",
+"Copy this link:":
+  "Copie ce lien :",
+"Saved in this browser.":
+  "Gardée dans ce navigateur.",
+"This browser does not let me save. Copy the link instead.":
+  "Ce navigateur ne me laisse pas enregistrer. Copie plutôt le lien.",
+"This link is broken. Ask for it again.":
+  "Ce lien est cassé. Redemande-le.",
+"A clock near a black hole can't run faster than one far away.":
+  "Une horloge près d'un trou noir ne peut pas aller plus vite qu'une horloge lointaine.",
+"Speed":
+  "Vitesse",
+"% of light":
+  "% de la lumière",
+"Nothing flies faster than light.":
+  "Rien ne vole plus vite que la lumière.",
+"Distance from the Sun":
+  "Distance du Soleil",
+"radii of the Sun":
+  "rayons du Soleil",
+"Closer than 1 radius is inside the Sun.":
+  "À moins de 1 rayon, on est dans le Soleil.",
+"How far the star moves":
+  "De combien l'étoile bouge",
+"Half of the long way":
+  "Moitié de la grande longueur",
+"Time for one round":
+  "Durée d'un tour",
+"Suns":
+  "Soleils",
+"A black hole can't spin faster than 1.":
+  "Un trou noir ne peut pas tourner plus vite que 1.",
+"The last stable orbit is always between 1 and 9 M.":
+  "La dernière orbite stable est toujours entre 1 et 9 M.",
+"Pitch":
+  "Hauteur du son",
+"Hz":
+  "Hz",
+"Something else":
+  "Autre chose",
+"How slow does your clock run?":
+  "À quel point ton horloge ralentit-elle ?",
+"Fly closer to the hole and stop at five places. Each time, write down “Distance / edge” and “Your clock runs at”.":
+  "Approche-toi du trou et arrête-toi à cinq endroits. Chaque fois, note « Distance / bord » et « Ton horloge va à ».",
+"Where does your clock run at half speed?":
+  "Où ton horloge va-t-elle à la moitié de sa vitesse ?",
+"At about 4 times the edge":
+  "À environ 4 fois le bord",
+"At about 1.3 times the edge":
+  "À environ 1,3 fois le bord",
+"Exactly at the edge":
+  "Exactement au bord",
+"Right! You must go very close before time gets really slow. At the edge, a clock that stands still would stop.":
+  "Exact ! Il faut aller très près avant que le temps ralentisse vraiment. Au bord, une horloge immobile s'arrêterait.",
+"Not quite. Measure one more place, much closer to the edge.":
+  "Pas tout à fait. Mesure à un endroit de plus, beaucoup plus près du bord.",
+"How far does the Sun bend light?":
+  "De combien le Soleil courbe-t-il la lumière ?",
+"Put the star at five distances from the Sun. Each time, write down the distance and how far the star moves.":
+  "Place l'étoile à cinq distances du Soleil. Chaque fois, note la distance et de combien l'étoile bouge.",
+"You go twice as far from the Sun. What happens to the shift?":
+  "Tu vas deux fois plus loin du Soleil. Que devient le décalage ?",
+"It is half as big":
+  "Il est deux fois plus petit",
+"It is a quarter as big":
+  "Il est quatre fois plus petit",
+"It stays the same":
+  "Il reste le même",
+"Right! Twice as far, half as much. Light far from the Sun still bends, only less.":
+  "Exact ! Deux fois plus loin, deux fois moins. La lumière loin du Soleil se courbe encore, mais moins.",
+"Not quite. Compare your values at 2 and at 4 radii.":
+  "Pas tout à fait. Compare tes valeurs à 2 et à 4 rayons.",
+"A clock made of orbits":
+  "Une horloge faite d'orbites",
+"Measure the three stars S2, S55 and S38. For each one, write down half of the long way (a) and the time for one round.":
+  "Mesure les trois étoiles S2, S55 et S38. Pour chacune, note la moitié de la grande longueur (a) et la durée d'un tour.",
+"Another star has an orbit four times as big. How much longer does one round take?":
+  "Une autre étoile a une orbite quatre fois plus grande. Combien de fois plus long est un tour ?",
+"4 times as long":
+  "4 fois plus long",
+"8 times as long":
+  "8 fois plus long",
+"16 times as long":
+  "16 fois plus long",
+"Right! Four times as big means 4 × 4 × 4 = 64, and the square root of 64 is 8. That is Kepler's third law.":
+  "Exact ! Quatre fois plus grande, cela fait 4 × 4 × 4 = 64, et la racine carrée de 64 est 8. C'est la troisième loi de Kepler.",
+"Not quite. A bigger orbit is longer, and the star also flies slower there.":
+  "Pas tout à fait. Une orbite plus grande est plus longue, et l'étoile y vole aussi plus lentement.",
+"How much mass becomes waves?":
+  "Combien de masse devient des ondes ?",
+"Take two equal holes without spin, and wait until they have crashed. Write down the mass of one hole and “Turned into waves”. Try five masses.":
+  "Prends deux trous égaux sans rotation et attends la collision. Note la masse d'un seul trou et « Changé en ondes ». Essaie cinq masses.",
+"Two holes of 50 Suns each crash. How much becomes waves?":
+  "Deux trous de 50 Soleils chacun se heurtent. Combien devient des ondes ?",
+"About 5 Suns":
+  "Environ 5 Soleils",
+"About 15 Suns":
+  "Environ 15 Soleils",
+"About 50 Suns":
+  "Environ 50 Soleils",
+"Right! About one twentieth of all the mass becomes pure waves, whatever the size.":
+  "Exact ! Environ un vingtième de toute la masse devient de pures ondes, quelle que soit la taille.",
+"Not quite. Divide “Turned into waves” by the mass of both holes together. What do you get each time?":
+  "Pas tout à fait. Divise « Changé en ondes » par la masse des deux trous ensemble. Qu'obtiens-tu chaque fois ?",
+"Does spin make a crash stronger?":
+  "La rotation rend-elle une collision plus forte ?",
+"Take two holes of 30 Suns each. Give both the same spin, at five values from −0.8 to 0.8. After each crash, write down “Turned into waves”.":
+  "Prends deux trous de 30 Soleils chacun. Donne la même rotation aux deux, avec cinq valeurs de −0,8 à 0,8. Après chaque collision, note « Changé en ondes ».",
+"When do the holes send out the most waves?":
+  "Quand les trous envoient-ils le plus d'ondes ?",
+"When they spin the same way as the orbit":
+  "Quand ils tournent dans le même sens que l'orbite",
+"When they spin against the orbit":
+  "Quand ils tournent contre l'orbite",
+"When they do not spin":
+  "Quand ils ne tournent pas",
+"Right! With that spin the holes can circle closer and longer before they join, so they send out more.":
+  "Exact ! Avec cette rotation, les trous peuvent tourner plus près et plus longtemps avant de se joindre, donc ils en envoient plus.",
+"Not quite. Look at your values with positive spin. That is the same way as the orbit.":
+  "Pas tout à fait. Regarde tes valeurs avec une rotation positive. C'est le même sens que l'orbite.",
+"How big must the telescope be?":
+  "Quelle taille le télescope doit-il avoir ?",
+"Change the size of the telescope five times. Write down its size and the smallest thing it can show.":
+  "Change la taille du télescope cinq fois. Note sa taille et la plus petite chose qu'il peut montrer.",
+"The ring of M87 is 42 µas wide. Can a telescope of 3,000 km show it?":
+  "L'anneau de M87 est large de 42 µas. Un télescope de 3 000 km peut-il le montrer ?",
+"Yes, easily":
+  "Oui, facilement",
+"No, it is too small":
+  "Non, il est trop petit",
+"The size does not matter":
+  "La taille ne compte pas",
+"Right! It would only see things bigger than about 89 µas. That is why astronomers joined telescopes all around the world.":
+  "Exact ! Il ne verrait que des choses de plus d'environ 89 µas. C'est pourquoi les astronomes ont relié des télescopes du monde entier.",
+"Not quite. What is the smallest thing a telescope of 3,000 km can show?":
+  "Pas tout à fait. Quelle est la plus petite chose qu'un télescope de 3 000 km peut montrer ?",
+"Where is the last safe orbit?":
+  "Où est la dernière orbite sûre ?",
+"Change the spin of the hole five times. Write down the spin and the first number at “Last stable orbit”.":
+  "Change la rotation du trou cinq fois. Note la rotation et le premier nombre de « Dernière orbite stable ».",
+"What does spin do to the last safe orbit?":
+  "Que fait la rotation à la dernière orbite sûre ?",
+"It moves closer to the hole":
+  "Elle se rapproche du trou",
+"It moves away from the hole":
+  "Elle s'éloigne du trou",
+"Nothing":
+  "Rien",
+"Right! The hole drags space around, and that helps gas that goes the same way. It can circle much closer, get hotter and shine brighter.":
+  "Exact ! Le trou entraîne l'espace, et cela aide le gaz qui va dans le même sens. Il peut tourner beaucoup plus près, devenir plus chaud et briller plus.",
+"Not quite. Compare your value without spin with the one at the highest spin.":
+  "Pas tout à fait. Compare ta valeur sans rotation avec celle à la plus forte rotation.",
+"Which black hole is the kindest?":
+  "Quel trou noir est le plus gentil ?",
+"Choose each of the three holes, and stay at 2 times the edge. Write down the mass of the hole and “Stretch, head to feet”. You can write big numbers like 2.4×10⁶ or 2.4e6.":
+  "Choisis chacun des trois trous et reste à 2 fois le bord. Note la masse du trou et « Étirement, tête-pieds ». Tu peux écrire les grands nombres comme 2,4×10⁶ ou 2,4e6.",
+"Near which hole would you feel the stretch least?":
+  "Près de quel trou sentirais-tu le moins l'étirement ?",
+"The one in our galaxy":
+  "Celui de notre galaxie",
+"The giant one, M87":
+  "Le géant, M87",
+"Right! The heaviest hole is the kindest. It is so big that your head and your feet are pulled almost the same.":
+  "Exact ! Le trou le plus lourd est le plus gentil. Il est si grand que ta tête et tes pieds sont tirés presque pareil.",
+"Not quite. Look at the smallest value in your table.":
+  "Pas tout à fait. Regarde la plus petite valeur de ton tableau.",
+"Row {0} can't be right. {1}":
+  "La ligne {0} ne peut pas être juste. {1}",
+"Row {0} can't be right. This number can't be below zero.":
+  "La ligne {0} ne peut pas être juste. Ce nombre ne peut pas être sous zéro.",
+"With one or two numbers every rule fits. Measure at least {0} times.":
+  "Avec un ou deux nombres, toutes les règles conviennent. Mesure au moins {0} fois.",
+"{0} numbers are a start. Five or more are better.":
+  "{0} nombres, c'est un début. Cinq ou plus, c'est mieux.",
+"Row {0} does not fit what the lab shows. Read it again.":
+  "La ligne {0} ne correspond pas à ce que montre le labo. Relis-la.",
+"Rows {0} do not fit what the lab shows. Read them again.":
+  "Les lignes {0} ne correspondent pas à ce que montre le labo. Relis-les.",
+"Row {0} is far from the rule of the others. Measure it again. If it stays, you have found something!":
+  "La ligne {0} est loin de la règle des autres. Mesure-la encore. Si elle reste, tu as trouvé quelque chose !",
+"You measured {0} more than once and got different values. Which one is right?":
+  "Tu as mesuré {0} plusieurs fois et obtenu des valeurs différentes. Laquelle est juste ?",
+"Write your question. Without a question, nobody knows what the numbers mean.":
+  "Écris ta question. Sans question, personne ne sait ce que veulent dire les nombres.",
+"Write what you found.":
+  "Écris ce que tu as trouvé.",
+"Write one thing you are not sure about. Real scientists always do.":
+  "Écris une chose dont tu n'es pas sûr. Les vrais scientifiques le font toujours.",
+"Close it":
+  "Fermer"
 };

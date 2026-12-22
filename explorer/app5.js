@@ -1,7 +1,7 @@
 /* The eclipse and the torn star: six steps, from starlight beside the Sun to a star that falls in whole. The physics is in sun.js. */
 (function () {
 "use strict";
-const F = BH.sun, tr = BH.tr, dec = BH.dec, $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)], HOT = "#ffb45e", BLUE = "#6fb1ff", INK = "#f3ede4", SOFT = "#b9b0a4", MILLION = 1e9 / F.R, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const { INK, SOFT, HOT, BLUE, L, R, T, B, crisp, axes, dot, line, glow } = BH.draw, F = BH.sun, tr = BH.tr, dec = BH.dec, $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)], MILLION = 1e9 / F.R, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const STEPS = [
   { title: "1. The Sun goes dark", text: [
     "In a total eclipse the Moon covers the Sun, and you can see stars beside it in the middle of the day. Switch gravity on and watch the stars.",
@@ -40,12 +40,6 @@ const plate = () => S.stars && S.stars.seed === S.seed ? S.stars : S.stars = Obj
 const heavy = () => 10 ** S.heavy, spread = [...Array(900)].map((_, i) => { const r = 1.05 + 16 * Math.sqrt((i * .7548776662 + .3) % 1), a = 2 * Math.PI * ((i * .5698402910 + .1) % 1); return [r * Math.cos(a), r * Math.sin(a), .3 + .7 * ((i * .381966) % 1) ** 3]; });
 
 /* ---------- drawing ---------- */
-const crisp = c => { const r = c.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2), w = Math.round(r.width), h = Math.round(r.height); if (c.width !== w * d || c.height !== h * d) { c.width = w * d; c.height = h * d; } const g = c.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); g.font = "12px " + getComputedStyle(document.body).fontFamily; g.lineCap = g.lineJoin = "round"; return { g, w, h }; };
-const L = 56, R = 16, T = 12, B = 34;
-function axes(q, xs, ys, X, Y, name) { const { g, w, h } = q; g.strokeStyle = "#ffffff1f"; g.fillStyle = SOFT; g.lineWidth = 1; g.textAlign = "center"; for (const [v, s] of xs) { g.beginPath(); g.moveTo(X(v), T); g.lineTo(X(v), h - B); g.stroke(); g.fillText(s, Math.min(X(v), w - 24), h - B + 14); } g.fillText(name, (L + w - R) / 2, h - 5); g.textAlign = "right"; for (const [v, s] of ys) { g.beginPath(); g.moveTo(L, Y(v)); g.lineTo(w - R, Y(v)); g.stroke(); g.fillText(s, L - 7, Y(v) + 4); } g.textAlign = "left"; }
-const dot = (g, x, y, c, r = 5.5) => { g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = c; g.fill(); g.strokeStyle = "#0d0c0f"; g.lineWidth = 2; g.stroke(); };
-const line = (g, c, pts, wide = 2, dash = []) => { g.strokeStyle = c; g.lineWidth = wide; g.setLineDash(dash); g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); g.setLineDash([]); };
-function glow(g, x, y, r, a = 1) { const q = g.createRadialGradient(x, y, 0, x, y, r * 4); q.addColorStop(0, `rgba(255,250,240,${a})`); q.addColorStop(.22, `rgba(255,240,215,${a * .8})`); q.addColorStop(.4, `rgba(180,200,255,${a * .18})`); q.addColorStop(1, "rgba(180,200,255,0)"); g.fillStyle = q; g.beginPath(); g.arc(x, y, r * 4, 0, 7); g.fill(); }
 function dark(g, x, y, r) { const q = g.createRadialGradient(x, y, r * .97, x, y, r * 3.1); for (const [s, a] of [[0, .95], [.05, .5], [.16, .22], [.4, .07], [1, 0]]) q.addColorStop(s, `rgba(235,240,255,${a})`); g.fillStyle = q; g.beginPath(); g.arc(x, y, r * 3.1, 0, 7); g.fill();
   g.save(); g.translate(x, y); g.globalCompositeOperation = "lighter"; for (let i = 0; i < 26; i++) { const a = i * 2.39996, l = r * (1.5 + .9 * ((i * .618) % 1)), w = .05 + .07 * ((i * .377) % 1), k = g.createRadialGradient(0, 0, r, 0, 0, l); k.addColorStop(0, "rgba(235,240,255,.14)"); k.addColorStop(1, "rgba(235,240,255,0)"); g.fillStyle = k; g.beginPath(); g.moveTo(r * .9 * Math.cos(a - w), r * .9 * Math.sin(a - w)); g.lineTo(l * Math.cos(a), l * Math.sin(a)); g.lineTo(r * .9 * Math.cos(a + w), r * .9 * Math.sin(a + w)); g.fill(); } g.restore();
   g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = "#050507"; g.fill(); }
@@ -126,6 +120,6 @@ let held = false; const measure = e => { if (!lens || S.step !== 2) return; cons
 $("#two").addEventListener("pointerdown", e => { if (S.step !== 2) return; held = true; $("#two").setPointerCapture(e.pointerId); measure(e); }); $("#two").addEventListener("pointermove", e => { if (held) measure(e); }); for (const n of ["pointerup", "pointercancel"]) $("#two").addEventListener(n, () => held = false);
 BH.describe = () => { $("#answer").hidden = false; $("#answer").textContent = ""; setTimeout(() => $("#answer").textContent = seen().map(t => tr(t)).join(" "), 60); };
 BH.remember = () => { try { sessionStorage.setItem("bh-sun", JSON.stringify(KEPT.map(k => S[k]))); } catch {} return ""; };
-try { const kept = JSON.parse(sessionStorage.getItem("bh-sun")); sessionStorage.removeItem("bh-sun"); if (kept) { KEPT.forEach((k, i) => S[k] = kept[i]); S.pull = S.gravity ? 1 : 0; } } catch {}
+try { const kept = JSON.parse(sessionStorage.getItem("bh-sun")); sessionStorage.removeItem("bh-sun"); if (kept) { KEPT.forEach((k, i) => S[k] = kept[i]); S.pull = S.gravity ? 1 : 0; } else { const n = +(location.hash.match(/^#step=(\d)$/) || [])[1]; if (n >= 1 && n <= STEPS.length) S.step = n - 1; } } catch {}
 addEventListener("resize", () => draw()); say(""); paint(); if (BH.focusLang) BH.focusLang(); Object.assign(BH, { go, check, choose, start });
 })();

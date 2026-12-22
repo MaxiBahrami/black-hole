@@ -92,6 +92,6 @@ $("#one").addEventListener("pointerdown", e => { if (S.step !== 1) return; held 
 $("#one").addEventListener("keydown", e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d || S.step !== 1) return; S.ruler = Math.min(Math.max(S.ruler + d * (e.shiftKey ? 5 : .5), 10), 90); later(); e.preventDefault(); });
 BH.describe = () => { $("#answer").hidden = false; $("#answer").textContent = ""; setTimeout(() => $("#answer").textContent = seen().map(t => tr(t)).join(" "), 60); };
 const KEPT = ["level", "step", "size", "ruler", "list", "times", "shut", "swap", "answer", "seed"]; BH.remember = () => { try { sessionStorage.setItem("bh-photo", JSON.stringify(KEPT.map(k => S[k]))); } catch {} return ""; };
-let kept = null; try { kept = JSON.parse(sessionStorage.getItem("bh-photo")); sessionStorage.removeItem("bh-photo"); } catch {} if (kept) KEPT.forEach((k, i) => S[k] = kept[i]);
+let kept = null; try { kept = JSON.parse(sessionStorage.getItem("bh-photo")); sessionStorage.removeItem("bh-photo"); } catch {} if (kept) KEPT.forEach((k, i) => S[k] = kept[i]); else { const n = +(location.hash.match(/^#step=(\d)$/) || [])[1]; if (n >= 1 && n <= STEPS.length) S.step = n - 1; }
 addEventListener("resize", () => draw()); say(""); paint(); if (BH.focusLang) BH.focusLang(); Object.assign(BH, { go, check, film });
 })();

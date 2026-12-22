@@ -16,6 +16,12 @@ measure the ring, and weigh the black hole.
 **[Go from the Sun to a torn star](https://maxibahrami.github.io/black-hole/explorer/sun.html)**: test Einstein with an eclipse like in 1919,
 then let a black hole tear a star apart.
 
+**[Weigh our own black hole](https://maxibahrami.github.io/black-hole/explorer/galaxy.html)**: follow real stars at the centre of our galaxy,
+find 4.3 million Suns in the dark, and hear 350 real crashes.
+
+**[Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html)**: a new challenge every Monday. Measure, write it down,
+and send your whole experiment to a friend in one link.
+
 **[For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html)**: a ready lesson of 45 minutes with worksheets and answers,
 in English and Swedish.
 

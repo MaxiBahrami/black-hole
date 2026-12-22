@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our own black hole</title>
+<meta name="description" content="Follow real stars at the centre of our galaxy, weigh what they go around, and hear 350 black hole crashes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
+</head>
+<body class="data photo sun galaxy">
+<header>
+  <h1>Our own black hole</h1>
+  <div class="seg" id="levels" role="group" aria-label="Level"></div>
+  <span class="grow"></span>
+  <details id="pages"><summary>All labs</summary><nav aria-label="All labs"><a href="index.html">One black hole</a><a href="merger.html">Two black holes</a><a href="signal.html">Real recording</a><a href="photo.html">Photo</a><a href="sun.html">The Sun and a torn star</a><a href="galaxy.html" aria-current="page">Our own black hole</a><a href="lab.html">Lab book</a><a href="teachers.html">For teachers</a></nav></details>
+</header>
+<section id="left" class="panel" aria-label="Steps">
+  <nav class="tabs" id="steps" role="tablist" aria-label="Steps"></nav>
+  <div class="body">
+    <h2 id="title"></h2>
+    <p class="plain" id="text"></p>
+    <div data-step="1 2" class="stack">
+      <label class="field">Year<output id="yearValue"></output><input id="year" type="range" min="1995" max="2030" step="0.02"></label>
+    </div>
+    <div data-step="2" class="stack">
+      <div class="row" id="stars" role="group" aria-label="Star"></div>
+      <label class="field">One round takes<output id="roundValue"></output><input id="round" type="range" min="8" max="24" step="0.1"></label>
+      <label class="field">From end to end<output id="wideValue"></output><input id="wide" type="range" min="1000" max="3000" step="10"></label>
+      <ol id="sums"></ol>
+      <div class="score"><span>In the middle there are</span><output id="weight"></output></div>
+    </div>
+    <div data-step="3" class="stack">
+      <label class="field">Radius of the ball<output id="ballValue"></output><input id="ball" type="range" min="-1.3" max="3" step="0.01"></label>
+    </div>
+    <div data-step="4" class="stack">
+      <label class="field">Rounds<output id="roundsValue"></output><input id="rounds" type="range" min="1" max="36" step="1"></label>
+      <div class="checks"><label><input type="checkbox" id="einstein"> Einstein's gravity instead of Newton's</label></div>
+      <dl id="turned"></dl>
+      <p class="hint">In the picture the turning is drawn 50 times too big.</p>
+    </div>
+    <div data-step="5" class="stack">
+      <div class="checks"><label><input type="checkbox" id="high" checked> Two octaves higher, for small speakers</label></div>
+      <p class="plain" id="crash"></p>
+      <div class="row"><button id="earlier">Earlier crash</button><button id="later">Later crash</button></div>
+    </div>
+    <p class="ask" id="ask"></p>
+    <div class="answers" id="answers"></div>
+    <p class="plain" id="answer" role="status"></p>
+    <div class="row"><button id="check">Check my answer</button><button id="next" class="main">Next step</button></div>
+  </div>
+</section>
+<main id="charts">
+  <figure class="panel"><figcaption id="cap1"></figcaption><canvas id="one" role="img"></canvas></figure>
+  <figure class="panel" id="second"><figcaption id="cap2"></figcaption><canvas id="two" role="img"></canvas></figure>
+</main>
+<section id="bar" aria-label="Controls"><button id="act" class="main"></button></section>
+<p id="credit">Orbits: <a href="https://arxiv.org/abs/2004.07187">GRAVITY, 2020</a>, <a href="https://arxiv.org/abs/1611.09144">Gillessen and others, 2017</a>. Crashes: <a href="https://gwosc.org">LIGO, Virgo and KAGRA</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<div id="fail" hidden></div>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="draw.js"></script><script src="data/crashes.js"></script><script src="galaxy.js"></script><script src="app6.js"></script>
+</body>
+</html>

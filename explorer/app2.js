@@ -27,7 +27,7 @@ const TEXT = {
 const S = BH.two = { level: 0, p: { m1: 34.6, m2: 30, s1: -.04, s2: -.04 }, mpc: 470, event: 0, sol: null, earth: null, t: 0, rate: 2 ** 6.25, slow: 1, paused: false, R: 30, th: 1.12, ph: -.6, goal: null, tab: "crash", dirty: true, told: {}, target: null, fps: 0 };
 
 /* ---------- the pair ---------- */
-function solve(restart) {
+function solve(restart) { if (S.sol && S.paused && S.t >= S.sol.tEnd) S.paused = false;
   const at = S.sol ? S.t / Math.abs(S.sol.tStart) : -1; S.sol = M.solve(S.p, 12); S.earth = M.earth(S.sol, S.mpc); view.story(S.sol); S.pic = null; S.t = restart || at >= 0 ? S.sol.tStart : at * Math.abs(S.sol.tStart); if (restart) { S.told = {}; S.paused = false; } if (S.target) score(); paint(); }
 function choose(i) { const e = EVENTS[i]; S.event = i; S.p = { m1: e.m1, m2: e.m2, s1: e.chi, s2: e.chi }; S.mpc = e.mpc; solve(true); }
 const place = () => P.place(S.R, S.th, S.ph, { a: 0 }), HOLE = { M: 1, a: 0, q: 0 };
@@ -115,5 +115,6 @@ BH.describe = () => { const s = S.sol, o = s.at(S.t), u = P.units(s.m), low = S.
   else say(low ? "You look from above. Two black disks circle each other, {0} km apart, {1} rounds each second. Orange and blue waves run outwards like a spiral." : "You look from the side. Two black disks circle each other, {0} km apart, {1} rounds each second. Each one bends the starlight behind it.", num(o.gap * u.metres / 1000), num(o.w / TAU / u.seconds)); };
 BH.remember = () => { try { sessionStorage.setItem("bh-two", JSON.stringify([S.level, S.event, S.tab, S.p, S.mpc])); } catch {} return ""; };
 let kept = null; try { kept = JSON.parse(sessionStorage.getItem("bh-two")); sessionStorage.removeItem("bh-two"); } catch {}
-resize(); choose(0); if (kept) { S.level = kept[0]; if (kept[2] !== "mystery") { S.event = kept[1]; S.p = kept[3]; S.mpc = kept[4]; solve(true); } } tab(kept ? kept[2] : "crash"); if (BH.focusLang) BH.focusLang(); Object.assign(BH, { choose, mystery, tab, samples, frame2: frame, view2: view, solve, score }); requestAnimationFrame(t => { last = t; tick(t); });
+const asked = new URLSearchParams(location.hash.slice(1)), given = (k, a, b, d) => asked.has(k) && isFinite(asked.get(k)) ? clamp(+asked.get(k), a, b) : d;
+resize(); choose(0); if (!kept && asked.has("m1")) { S.p = { m1: given("m1", 3, 120, 30), m2: given("m2", 2.6, 120, 30), s1: given("s1", -.9, .9, 0), s2: given("s2", -.9, .9, 0) }; S.event = -1; solve(true); } if (kept) { S.level = kept[0]; if (kept[2] !== "mystery") { S.event = kept[1]; S.p = kept[3]; S.mpc = kept[4]; solve(true); } } tab(kept ? kept[2] : "crash"); if (BH.focusLang) BH.focusLang(); Object.assign(BH, { choose, mystery, tab, samples, frame2: frame, view2: view, solve, score }); requestAnimationFrame(t => { last = t; tick(t); });
 })();

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lab book</title>
+<meta name="description" content="Do your own black hole experiments, write them down, and send them to a friend in one link. A new challenge every Monday.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
+</head>
+<body class="data photo sun book">
+<header>
+  <h1>Lab book</h1>
+  <span class="grow"></span>
+  <details id="pages"><summary>All labs</summary><nav aria-label="All labs"><a href="index.html">One black hole</a><a href="merger.html">Two black holes</a><a href="signal.html">Real recording</a><a href="photo.html">Photo</a><a href="sun.html">The Sun and a torn star</a><a href="galaxy.html">Our own black hole</a><a href="lab.html" aria-current="page">Lab book</a><a href="teachers.html">For teachers</a></nav></details>
+</header>
+<section id="left" class="panel" aria-label="Lab book">
+  <nav class="tabs" id="steps" role="tablist" aria-label="Lab book"><button role="tab" data-tab="task">Challenge</button><button role="tab" data-tab="own">My experiment</button><button role="tab" data-tab="kept">Saved</button></nav>
+  <div class="body">
+    <div data-for="task" class="stack">
+      <h2>Challenge of the week</h2>
+      <div class="row" id="tasks" role="group" aria-label="Challenges"></div>
+      <h3 id="title"></h3><p class="plain" id="text"></p>
+    </div>
+    <div data-for="own" class="stack">
+      <h2>My experiment</h2>
+      <label class="field wide">My question<input id="q" type="text" maxlength="140"></label>
+      <label class="field wide">The lab I used<select id="lab"></select></label>
+      <label class="field wide">What I did<textarea id="how" rows="3" maxlength="500"></textarea></label>
+      <div class="two-up"><label class="field wide">I change<select id="x"></select></label><label class="field wide">I measure<select id="y"></select></label></div>
+    </div>
+    <div data-for="task own" class="stack">
+      <div class="row"><button id="open" class="main">Open the lab in a new tab</button></div>
+      <table id="rows"><thead><tr><th scope="col" id="xName"></th><th scope="col" id="yName"></th></tr></thead><tbody></tbody></table>
+      <div class="row"><button id="more">One more row</button><button id="look">Check my numbers</button></div>
+      <p class="plain" id="answer" role="status"></p>
+    </div>
+    <div data-for="task" class="stack"><p class="ask" id="ask"></p><div class="answers" id="answers"></div><p class="plain" id="verdict" role="status"></p></div>
+    <div data-for="task own" class="stack">
+      <label class="field wide">What I found<textarea id="saw" rows="3" maxlength="500"></textarea></label>
+      <label class="field wide">What I am not sure about<textarea id="doubt" rows="2" maxlength="300"></textarea></label>
+      <p class="hint">Don't write your name. Everyone who has the link can read your experiment. It is not stored on any server.</p>
+      <div class="row"><button id="clear">Start again, empty</button></div>
+    </div>
+    <div data-for="kept" class="stack">
+      <h2>Saved</h2>
+      <p class="plain">These experiments are only in this browser, on this device. Copy the link to keep one somewhere else.</p>
+      <div id="list"></div>
+    </div>
+  </div>
+</section>
+<main id="charts"><article id="sheet" aria-label="The report">
+  <p id="sent" class="noprint" hidden></p>
+  <h2 id="rQ"></h2><p class="small" id="rWhere"></p>
+  <h3>What I did</h3><p id="rHow"></p>
+  <div id="rData"><table id="rRows"></table><canvas id="one" role="img"></canvas></div>
+  <p id="rRule"></p>
+  <h3>What I found</h3><p id="rSaw"></p>
+  <h3>What I am not sure about</h3><p id="rDoubt"></p>
+  <div id="rAdvice" class="noprint"><h3>Before you send it</h3><ul></ul></div>
+  <p class="small">maxibahrami.github.io/black-hole</p>
+</article></main>
+<section id="bar" aria-label="Controls"><button id="share" class="main">Copy the link</button><button id="keep">Save it</button><button id="print">Print or save as PDF</button><button id="csv">Save data (CSV)</button></section>
+<p id="note" role="status"></p>
+<div id="fail" hidden></div>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="physics.js"></script><script src="phenom.js"></script><script src="merge.js"></script><script src="lab.js"></script><script src="app7.js"></script>
+</body>
+</html>
