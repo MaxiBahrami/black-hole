@@ -35,7 +35,7 @@ These paths are not drawn by hand. They come from the code in this project.
 For light near a black hole that does not spin, Einstein's theory gives
 this equation:
 
-$$\frac{d^2u}{d\varphi^2} = \frac{3}{2}\,u^2 - u$$
+$$\frac{d^2u}{d\varphi^2} = \frac{3}{2} u^2 - u$$
 
 - `u` is 1 / distance to the black hole. A big `u` means very close.
 - `φ` is the angle the light has travelled around the black hole.
