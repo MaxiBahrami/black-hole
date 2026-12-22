@@ -9,13 +9,16 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="view" tabindex="0" aria-label="Live view of the black hole. Drag to look around, scroll to move."></canvas>
+<canvas id="view" tabindex="0" aria-label="Live view of the black hole. Drag to look around, scroll to move. Press I to hear it in words." role="img"></canvas>
 
 <header>
   <h1>Black Hole Explorer</h1>
   <div class="seg" id="levels" role="group" aria-label="Level"></div>
   <span class="grow"></span>
+  <button id="tours" class="quiet">Tours</button>
   <a href="merger.html">Two black holes</a>
+  <a href="signal.html">Real recording</a>
+  <a href="photo.html">Photo</a>
   <button id="shot" class="quiet">Save picture</button>
   <button id="link" class="quiet">Copy link</button>
   <button id="hide" class="quiet">Hide panels</button>
@@ -36,7 +39,7 @@
       <label><input type="checkbox" id="grid"> Coloured grid instead of stars</label>
       <label><input type="checkbox" id="colour" checked> Colour and brightness change with speed</label>
     </div>
-    <p class="hint">Drag to look around. Scroll, or W and S, to move closer or away. A and D go around, Q and E go up and down.</p>
+    <p class="hint">Drag to look around. Scroll, or W and S, to move closer or away. A and D go around, Q and E go up and down. Shift with the arrow keys turns your head.</p>
   </div>
   <div class="body" data-body="ideas" hidden>
     <div id="ideas" class="chips"></div>
@@ -50,18 +53,18 @@
   <div class="body" data-body="lab" hidden>
     <div class="seg" id="kinds" role="group" aria-label="What to throw"><button data-kind="light">Light</button><button data-kind="matter">Matter</button></div>
     <label class="field" id="speedField">Speed, share of light speed<output id="speedValue"></output><input id="speed" type="range" min="0" max="0.99" step="0.005" value="0.4"></label>
-    <div class="row"><button id="throw" class="main">Throw where I look</button><button id="fan">Fan of light</button><button id="clear">Clear</button></div>
+    <div class="row"><button id="throw" class="main">Throw where I look</button><button id="fan">Fan of light</button><button id="clear">Clear</button><button id="mirror" hidden>Go to the other side</button></div>
     <p class="hint" id="labHint">Or drag on the map: start where you press, aim where you drag. A simple click drops matter from rest.</p>
     <div id="runs"></div>
     <div class="row"><button id="csv">Save data (CSV)</button></div>
     <div class="seg small" id="charts" role="group" aria-label="Graph"></div>
-    <figure><canvas id="chart" height="190"></canvas><figcaption id="chartNote"></figcaption></figure>
+    <figure><canvas id="chart" height="190" tabindex="0" role="img" aria-label="Graph. Use the left and right arrow keys to read values." aria-describedby="chartNote"></canvas><figcaption id="chartNote"></figcaption></figure>
   </div>
   <div class="body" data-body="learn" hidden><div id="missions"></div></div>
 </section>
 
 <section id="right" class="panel" aria-label="Instruments">
-  <canvas id="map" aria-label="Map from above"></canvas>
+  <canvas id="map" role="img" aria-label="Map from above"></canvas>
   <div class="row mapzoom"><span id="mapName">Map from above</span><button id="mapOut" aria-label="Show more on the map">−</button><button id="mapIn" aria-label="Show less on the map">+</button></div>
   <dl id="dials"></dl>
 </section>
@@ -76,8 +79,12 @@
   <label class="rate"><span id="rateText"></span><input id="rate" type="range" min="-2" max="6" step="0.25" value="2" aria-label="Speed of time"></label>
 </section>
 
+<section id="tour" class="panel" aria-label="Guided tour" hidden></section>
+<section id="task" class="panel" aria-label="Tasks" hidden></section>
+<section id="result" aria-label="Results" hidden></section>
+<section id="welcome" class="panel" role="dialog" aria-label="Welcome" hidden><h2>Travel to a black hole</h2><p>Take a guided tour, about 5 minutes, or fly on your own.</p><div class="list"></div><div class="row"><button id="free">Explore on my own</button><a href="teachers.html">For teachers</a></div></section>
 <div id="card" class="panel" role="dialog" aria-modal="false" hidden><h2></h2><p></p><div class="row"></div></div>
 <div id="fail" hidden></div>
-<script src="physics.js"></script><script src="render.js"></script><script src="content.js"></script><script src="app.js"></script>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="physics.js"></script><script src="render.js"></script><script src="content.js"></script><script src="app.js"></script><script src="tours.js"></script><script src="tour.js"></script><script src="tasks.js"></script><script src="class.js"></script>
 </body>
 </html>

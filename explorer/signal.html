@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Find a real black hole crash</title>
+<meta name="description" content="The real LIGO recording of 14 September 2015. Clean the noise, find the crash, hear it, and weigh the black holes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 16q3-7 6 0t6 0q2-13 4 0t4 0q1-16 3 0h5' fill='none' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="data">
+<header>
+  <h1>The real recording</h1>
+  <div class="seg" id="levels" role="group" aria-label="Level"></div>
+  <span class="grow"></span>
+  <a href="index.html">One black hole</a>
+  <a href="merger.html">Two black holes</a>
+  <a href="photo.html">Photo</a>
+</header>
+<section id="left" class="panel" aria-label="Steps">
+  <nav class="tabs" id="steps" role="tablist" aria-label="Steps"></nav>
+  <div class="body">
+    <h2 id="title"></h2>
+    <p class="plain" id="text"></p>
+    <div data-step="2" class="stack">
+      <label class="field">Cut everything lower than<output id="lowValue"></output><input id="low" type="range" min="10" max="100" step="1"></label>
+      <label class="field">Cut everything higher than<output id="highValue"></output><input id="high" type="range" min="120" max="1000" step="10"></label>
+    </div>
+    <div data-step="3" class="checks"><label><input type="checkbox" id="white"> Make every tone equally loud</label></div>
+    <div data-step="4" class="stack">
+      <label class="field">Move Hanford earlier<output id="shiftValue"></output><input id="shift" type="range" min="-12" max="12" step="0.1"></label>
+      <div class="checks"><label><input type="checkbox" id="flip"> Turn Hanford upside down</label></div>
+      <div class="score"><span>How alike they are</span><output id="alike"></output></div>
+    </div>
+    <div data-step="5" class="stack">
+      <label class="field">First hole<output id="m1Value"></output><input id="m1" type="range" min="5" max="80" step="0.5"></label>
+      <label class="field">Second hole<output id="m2Value"></output><input id="m2" type="range" min="5" max="80" step="0.5"></label>
+      <div class="score"><span>Signal, compared with noise</span><output id="net"></output></div>
+    </div>
+    <p class="plain" id="answer" role="status"></p>
+    <div class="row"><button id="check">Check my answer</button><button id="next" class="main">Next step</button></div>
+  </div>
+</section>
+<main id="charts">
+  <figure class="panel"><figcaption id="cap1"></figcaption><canvas id="one" role="img"></canvas></figure>
+  <figure class="panel"><figcaption id="cap2"></figcaption><canvas id="two" role="img"></canvas></figure>
+</main>
+<section id="bar" aria-label="Sound"><button id="hear" class="main">Play the recording</button><button id="hearMine">Play the computed wave</button><label class="against"><input type="checkbox" id="up"> 400 Hz higher</label></section>
+<p id="credit">Data: <a href="https://gwosc.org/eventapi/html/GWTC-1-confident/GW150914/v3/">Gravitational Wave Open Science Center</a>, LIGO and Virgo, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<div id="fail" hidden></div>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="physics.js"></script><script src="phenom.js"></script><script src="merge.js"></script><script src="signal.js"></script><script src="data/gw150914.js"></script><script src="app3.js"></script>
+</body>
+</html>

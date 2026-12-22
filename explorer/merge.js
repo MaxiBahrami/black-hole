@@ -1,21 +1,14 @@
 /* Two black holes: how they spiral in, crash and ring. Units of the total mass (G = c = M = 1).
    Far apart:  post-Newtonian formula "TaylorT4", 3.5 order, with aligned spins.
-   The crash:  "backwards one body" formula (McWilliams 2019), joined without a jump.
-   What is left: fits to supercomputer simulations (Barausse and others 2009, 2012; Berti and others 2006). */
+   The crash:  the published formula "IMRPhenomD" (see phenom.js), joined without a jump.
+   What is left: fits to supercomputer simulations, from the same paper; its ringing from Berti and others 2006. */
 (function (root) {
 "use strict";
-const BH = root.BH = root.BH || {}, P = BH.physics || require("./physics.js"), M = BH.merge = {}, PI = Math.PI;
+const BH = root.BH = root.BH || {}, P = BH.physics || require("./physics.js"), W = BH.phenom || require("./phenom.js"), M = BH.merge = {}, PI = Math.PI;
 
 /* p = {m1, m2, s1, s2}: masses in Suns, spins from -1 to 1 along the orbit. m1 is the heavier one here. */
 M.sort = p => p.m1 >= p.m2 ? p : { ...p, m1: p.m2, m2: p.m1, s1: p.s2, s2: p.s1 };
-M.remnant = q0 => {
-  const { m1, m2, s1, s2 } = M.sort(q0), m = m1 + m2, eta = m1 * m2 / (m * m), q = m2 / m1, w = 1 + q * q;
-  const l = 2 * Math.sqrt(3) - 3.5171 * eta + 2.5763 * eta * eta - .1229 / (w * w) * (s1 + s2 * q * q) ** 2 + (.4537 * eta - 2.8904 + 2) / w * (s1 + s2 * q * q);
-  const spin = Math.max(-.98, Math.min(.98, (s1 + s2 * q * q + l * q) / (1 + q) ** 2)), a = (s1 + s2 * q * q) / (1 + q) ** 2;
-  const k = { M: 1, a: Math.abs(a), q: 0 }, dir = a < 0 ? -1 : 1, Ei = P.circular(P.isco(k, dir), k, dir).E;
-  const lost = (1 - Ei) * eta + 4 * eta * eta * (4 * .04827 + 16 * .01707 * a * (a + 1) + Ei - 1), mass = 1 - lost, j = Math.abs(spin);
-  const f = (spin < 0 ? .2951 + .0785 * (1 - j) ** 1.17 : 1.5251 - 1.1568 * (1 - j) ** .1292) / mass, Q = .7 + 1.4187 * (1 - j) ** -.499;   // tone and damping of the ringing
-  return { eta, spin, mass, lost, tone: f, damp: 2 * Q / f, chirp: m * eta ** .6 }; };
+M.remnant = q0 => { const p = M.sort(q0), m = p.m1 + p.m2, { eta, spin, lost, tone, damp } = W(p); return { eta, spin, mass: 1 - lost, lost, tone, damp, chirp: m * eta ** .6 }; };
 
 /* how fast the orbit speeds up: v = (orbit rate)^(1/3) */
 M.rate = (v, eta, b, s) => { const v2 = v * v, v3 = v2 * v;
@@ -24,33 +17,41 @@ M.rate = (v, eta, b, s) => { const v2 = v * v, v3 = v2 * v;
     + PI * (-4415 / 4032 + 358675 / 6048 * eta + 91495 / 1512 * eta * eta) * v3 * v3 * v;
   return 32 / 5 * eta * v ** 9 * Math.max(c, .1); };
 M.apart = (v, eta) => { const x = v * v; return 1 / x * (1 - (1 - eta / 3) * x + (19 / 4 * eta + eta * eta / 9) * x * x); };
+/* the last moments, from the tones back to a wave in time: orbit rate and strength from -600 to 120 */
+M.crash = (p, wr, tau) => { const H = W(p), n = 8192, step = .5, re = new Float64Array(n), im = new Float64Array(n), arrive = f => (H.phase(f * 1.0005) - H.phase(f * .9995)) / (f * .002 * PI);
+  for (let k = 1; k < n / 2; k++) { const f = k / n / step, z = H.size(f) / n / step; if (!z) continue; const u = Math.min(Math.max((arrive(f) + 2600) / 1200, 0), 1), a = z * u * u * (3 - 2 * u), q = H.phase(f); re[k] = a * Math.cos(q); im[k] = -a * Math.sin(q); }   // the slow start is faded out
+  BH.fft(re, im, true); const loud = i => { i = (i + n) % n; return Math.hypot(re[i], im[i]); }; let top = -100; for (let i = -100; i < 60; i++) if (loud(i) > loud(top)) top = i;
+  const y0 = loud(top - 1), y1 = loud(top), y2 = loud(top + 1), peak = top + (y0 - y2) / 2 / (y0 - 2 * y1 + y2), from = -600, N = 1441, w = new Float64Array(N), amp = new Float64Array(N), mix = (g, x) => { const i = Math.floor(x); return g(i) + (g(i + 1) - g(i)) * (x - i); };
+  const rate = i => { const a = (i - 1 + n) % n, b = (i + 1 + n) % n; return Math.atan2(im[b] * re[a] - re[b] * im[a], re[a] * re[b] + im[a] * im[b]) / (4 * step); };
+  let last = 0; for (let i = 0; i < N; i++) { const t = from + i * step, x = peak + t / step, u = Math.min(Math.max((t - 15) / 20, 0), 1), s = u * u * (3 - 2 * u); last = w[i] = Math.max(last, Math.min(mix(rate, x) * (1 - s) + wr * s, wr)); amp[i] = t <= 35 ? mix(loud, x) : amp[i - 1] * Math.exp(-step / tau); }   // at the end: the pure tone of the last hole
+  return { from, step, w, amp }; };
 /* the whole story. Time 0 is the loudest moment. start: distance where the table begins, or longest time */
 M.solve = (p0, start = 12, longest = 4e7) => {
   const p = M.sort(p0), R = M.remnant(p), { eta } = R, m = p.m1 + p.m2, x1 = p.m1 / m, x2 = p.m2 / m;
   const b = (113 / 12 * x1 * x1 + 25 / 4 * eta) * p.s1 + (113 / 12 * x2 * x2 + 25 / 4 * eta) * p.s2, ss = 474 / 48 * eta * p.s1 * p.s2;
-  const k = { M: 1, a: Math.abs(R.spin), q: 0 }, dir = R.spin < 0 ? -1 : 1, wr = R.tone / 2, tau = R.damp, wp = wr * (.73 - .32 * eta);   // wp: orbit rate at the loudest moment, from simulations
-  const w0 = Math.min(1 / (P.isco(k, dir) ** 1.5 + dir * k.a) / R.mass, .6 * wp), v0 = Math.cbrt(w0), dw0 = 3 * v0 * v0 * M.rate(v0, eta, b, ss);
-  // the crash: rate^4 follows a tanh, with the value and slope of the spiral at the joint and the tone of the last hole at the end
-  const D = wr ** 4 - w0 ** 4, B = D / Math.max(2 - 4 * w0 ** 3 * dw0 * tau / D, .05), when = w => tau * Math.atanh(Math.max(-1 + 1e-9, 1 - (wr ** 4 - w ** 4) / B)), tc = -when(wp), t0 = tc + when(w0);
-  const late = t => Math.sqrt(Math.sqrt(Math.max(wr ** 4 - B * (1 - Math.tanh((t - tc) / tau)), 0)));
-  // strength h22 (r/M): first post-Newtonian terms, bent so that the peak has the height seen in simulations
-  const lead = 8 * Math.sqrt(PI / 5) * eta, top = eta * (1.453 + .5 * eta), c1 = -107 / 42 + 55 / 42 * eta, xp = wp ** (2 / 3), f1 = top / lead / xp - 1 - c1 * xp, f2 = -1 - 2 * c1 * xp, l3 = (f2 - 3 * f1) / xp ** 3, k2 = (f1 - l3 * xp ** 3) / xp ** 2;
-  const strength = (t, w) => { if (t >= 0) return top * Math.cosh(1.87 * t / tau) ** -.535; const x = w ** (2 / 3); return lead * x * (1 + c1 * x + k2 * x * x + l3 * x ** 3); };
+  const k = { M: 1, a: Math.abs(R.spin), q: 0 }, dir = R.spin < 0 ? -1 : 1, wr = R.tone / 2, tau = R.damp, C = M.crash(p, wr, tau), t0 = C.from, cell = t => { const q = Math.min(Math.max((t - t0) / C.step, 0), C.w.length - 1.000001), i = Math.floor(q); return [i, q - i]; };
+  const late = t => { const [i, u] = cell(t); return C.w[i] + (C.w[i + 1] - C.w[i]) * u; }, w0 = C.w[0], v0 = Math.cbrt(w0), wp = late(0);
+  // strength h22 (r/M) before the joint: the post-Newtonian start, bent so that height and slope fit at the joint
+  const lead = 8 * Math.sqrt(PI / 5) * eta, c1 = -107 / 42 + 55 / 42 * eta, x0 = w0 ** (2 / 3), xb = late(t0 + 60) ** (2 / 3), need = (x, a) => (a / lead / x - 1 - c1 * x) / (x * x), n0 = need(x0, C.amp[0]), l3 = (need(xb, C.amp[Math.round(60 / C.step)]) - n0) / (xb - x0), k2 = n0 - l3 * x0;
+  const strength = w => { const x = w ** (2 / 3); return lead * x * (1 + c1 * x + k2 * x * x + l3 * x ** 3); };
+  // the orbit is followed until the last stable circle of the new hole; from there they plunge
+  const wj = Math.max(Math.min(1 / (P.isco(k, dir) ** 1.5 + dir * k.a) / R.mass, .6 * wp), w0 * 1.02); let tj = t0; while (late(tj) < wj) tj += C.step / 2;
   const tab = []; let t = t0, v = v0, f = 0, d = M.apart(v, eta);          // back in time from the joint
   while (tab.length < 60000) { tab.push([t, v, f]); if (d > start || t < -longest) break; const h = -.004 * v / M.rate(v, eta, b, ss), g = u => M.rate(u, eta, b, ss), a = g(v), c = g(v + h * a / 2), e = g(v + h * c / 2), q = g(v + h * e), vm = v + h * c / 2, n = v + h / 6 * (a + 2 * c + 2 * e + q);
     f += h / 6 * (v ** 3 + 4 * vm ** 3 + n ** 3); v = n; t += h; d = M.apart(v, eta); }
-  tab.reverse(); const tEnd = Math.max(12 * tau, 80), N = Math.ceil((tEnd - t0) / .25), tail = [0]; for (let i = 0; i < N; i++) { const s = t0 + i * .25; tail.push(tail[i] + .25 / 6 * (late(s) + 4 * late(s + .125) + late(s + .25))); }
-  const d0 = M.apart(v0, eta), dd0 = (M.apart(v0 * 1.001, eta) - d0) / (.001 * v0) * M.rate(v0, eta, b, ss), fall = -t0 + 14;
+  tab.reverse(); const tEnd = Math.max(12 * tau, 80), turn = [0]; for (let i = 0; i + 1 < C.w.length; i++) turn.push(turn[i] + (C.w[i] + C.w[i + 1]) / 2 * C.step);
+  const near = t => M.apart(Math.cbrt(late(t)), eta), d0 = near(tj), dd0 = (d0 - near(tj - 2)) / 2, fall = 14 - tj;
   const at0 = s => { let a, w, phase, gap, vv;
     if (s <= t0) { let i = 0, j = tab.length - 1; if (s <= tab[0][0]) { vv = tab[0][1]; phase = tab[0][2] + (s - tab[0][0]) * vv ** 3; } else { while (j - i > 1) { const c = (i + j) >> 1; tab[c][0] <= s ? i = c : j = c; } const [ta, va, fa] = tab[i], [tb, vb, fb] = tab[j], h = tb - ta, u = (s - ta) / h, wa = va ** 3, wb = vb ** 3; vv = va + (vb - va) * u;
-        phase = fa * (1 + 2 * u) * (1 - u) ** 2 + h * wa * u * (1 - u) ** 2 + fb * u * u * (3 - 2 * u) + h * wb * u * u * (u - 1); } w = vv ** 3; a = strength(s, w); gap = M.apart(vv, eta); }
-    else { w = late(s); a = strength(s, w); const q = Math.min((s - t0) / .25, N - 1e-6), i = Math.floor(q); phase = tail[i] + (tail[i + 1] - tail[i]) * (q - i) + Math.max(0, s - t0 - N * .25) * w; const u = Math.min((s - t0) / fall, 1); gap = Math.max(0, d0 * (1 - u) ** 2 * (1 + 2 * u) + dd0 * fall * u * (1 - u) ** 2); }
+        phase = fa * (1 + 2 * u) * (1 - u) ** 2 + h * wa * u * (1 - u) ** 2 + fb * u * u * (3 - 2 * u) + h * wb * u * u * (u - 1); } w = vv ** 3; a = strength(w); gap = M.apart(vv, eta); }
+    else { const [i, u] = cell(s), over = Math.max(0, s - t0 - (C.w.length - 1) * C.step); w = late(s); a = (C.amp[i] + (C.amp[i + 1] - C.amp[i]) * u) * Math.exp(-over / tau); phase = turn[i] + (C.w[i] * u + (C.w[i + 1] - C.w[i]) * u * u / 2) * C.step + over * w;
+      if (s <= tj) gap = near(s); else { const q = Math.min((s - tj) / fall, 1); gap = Math.max(0, d0 * (1 - q) ** 2 * (1 + 2 * q) + dd0 * fall * q * (1 - q) ** 2); } }
     return { w, amp: a, phase, gap }; };
   const f0 = at0(0).phase, at = s => { const o = at0(s); o.phase -= f0; return o; };
   let sum = 0; const heat = [[tab[0][0], 0]], power = s => { const o = at(s); return (2 * o.w) ** 2 * o.amp ** 2 / (8 * PI); };
   for (const r of tab.slice(1)) { const s0 = heat[heat.length - 1][0], s = r[0]; sum += (s - s0) * power((s + s0) / 2); heat.push([s, sum]); } for (let s = t0; s < tEnd; s += .5) { sum += .5 * power(s + .25); heat.push([s + .5, sum]); }
   const lostBy = s => { if (s >= heat[heat.length - 1][0]) return R.lost; let i = 0, j = heat.length - 1; if (s <= heat[0][0]) return 0; while (j - i > 1) { const c = (i + j) >> 1; heat[c][0] <= s ? i = c : j = c; } return R.lost * (heat[i][1] / sum); };
-  return { ...R, p, m, x1, x2, at, power, lostBy, tStart: tab[0][0], tEnd, tJoin: t0, tTouch: t0 + fall, computedLoss: sum }; };
+  return { ...R, p, m, x1, x2, at, power, lostBy, tStart: tab[0][0], tEnd, tMeet: t0, tJoin: tj, tTouch: tj + fall, computedLoss: sum }; };
 
 /* ---------- on Earth ---------- */
 M.redshift = mpc => { const H = 67.7, Om = .311, c = 299792.458; let z = 0, chi = 0; const dz = .0005; while (z < 20 && chi * (1 + z) < mpc) { chi += dz * c / H / Math.sqrt(Om * (1 + z + dz / 2) ** 3 + 1 - Om); z += dz; } return z; };

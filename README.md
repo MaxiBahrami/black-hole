@@ -7,6 +7,19 @@ about it, live in your browser. For school, college and master's students.
 **[Watch two black holes crash](https://maxibahrami.github.io/black-hole/explorer/merger.html)**: see and hear the
 gravitational waves, compare with crashes that LIGO measured, and solve a mystery signal.
 
+**[Find a real crash](https://maxibahrami.github.io/black-hole/explorer/signal.html)**: the real LIGO recording from 2015.
+Clean the noise, find the wave, and hear it.
+
+**[Take a photo of a black hole](https://maxibahrami.github.io/black-hole/explorer/photo.html)**: build a telescope as big as the Earth,
+measure the ring, and weigh the black hole.
+
+**[For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html)**: a ready lesson of 45 minutes with worksheets and answers,
+in English and Swedish.
+
+**[Notebook 1: falling](notebooks/1_falling.ipynb)**: the physics in simple Python. Run it in your browser and change it.
+
+The Explorer has guided tours, and speaks English, Swedish and French.
+
 It grew out of the Python program below.
 
 A black hole, computed from Einstein's theory of gravity in one Python file.

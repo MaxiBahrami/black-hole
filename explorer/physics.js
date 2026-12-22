@@ -136,6 +136,22 @@ P.newtonStep = (s, h) => {
   return s.map((v, i) => v + h / 6 * (a[i] + 2 * b[i] + 2 * c[i] + d[i]));
 };
 
+/* ---------- the wormhole ---------- */
+/* Ellis: ds2 = -dt2 + dl2 + (l2 + b2) dO2. l is the place along the tunnel, negative on the other side.
+   Nothing pulls, so the speed v never changes. A path stays in one plane: n is where it starts, m is the way it turns. */
+P.tunnel = {
+  launch(l, n, dir, v, b) {                      // dir: three numbers in flat axes, n: unit vector from the centre
+    const m0 = Math.hypot(...dir) || 1, d = dir.map(c => c / m0), out = d[0] * n[0] + d[1] * n[1] + d[2] * n[2], side = d.map((c, i) => c - out * n[i]), q = Math.hypot(...side);
+    return { s: [0, l, out * v, 0], n, m: q > 1e-9 ? side.map(c => c / q) : [0, 0, 0], L: Math.sqrt(l * l + b * b) * q * v, v, b }; },
+  step(o, h) {                                   // s = [t, l, speed along l, angle]
+    const { L, b } = o, f = s => { const R2 = s[1] * s[1] + b * b; return [1, s[2], L * L * s[1] / (R2 * R2), L / R2]; }, add = (q, c) => o.s.map((v, i) => v + q[i] * c);
+    const k1 = f(o.s), k2 = f(add(k1, h / 2)), k3 = f(add(k2, h / 2)), k4 = f(add(k3, h)); return o.s.map((v, i) => v + h / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i])); },
+  place(o, s = o.s) { const R = Math.sqrt(s[1] * s[1] + o.b * o.b), c = Math.cos(s[3]), q = Math.sin(s[3]); return o.n.map((v, i) => R * (c * v + q * o.m[i])); },
+  /* total turning of light aimed at a distance from the middle: closer than b it goes through, wider it misses. An exact elliptic integral */
+  turn(aim, b) { const m = Math.min(aim, b) / Math.max(aim, b); let x = 1, y = Math.sqrt(1 - m * m); if (!y) return Infinity; for (let i = 0; i < 30; i++) [x, y] = [(x + y) / 2, Math.sqrt(x * y)]; const K = Math.PI / 2 / x; return aim < b ? 2 * m * K : 2 * K - Math.PI; },
+  speed(o, s = o.s) { return Math.sqrt(s[2] ** 2 + o.L ** 2 / (s[1] ** 2 + o.b ** 2)); }
+};
+
 /* ---------- real units ---------- */
 const G = 6.6743e-11, C = 299792458, SUN = 1.98847e30;
 P.units = suns => { const m = G * SUN * suns / (C * C); return {

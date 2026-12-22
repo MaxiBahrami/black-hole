@@ -1,0 +1,8 @@
+// Is every text translated, and does every translation hold the same numbers, symbols and {gaps} as the English?
+const texts = require("./texts.js"); globalThis.window = globalThis; require("../lang/sv.js"); require("../lang/fr.js"); let bad = 0; const no = (...a) => { bad++; console.log("FAIL", ...a); };
+const english = s => s.replace(/(\d),(?=\d{3}\b)/g, "$1"), other = s => s.replace(/(\d)[ \u00a0](?=\d{3}\b)/g, "$1").replace(/(\d),(?=\d)/g, "$1."), nums = s => (s.match(/\d+(\.\d+)?/g) || []).map(Number).sort((a, b) => a - b).join(" "), gaps = s => (s.match(/\{\d\}/g) || []).sort().join(), signs = s => (s.match(/[√πρ∂₊₋²³⁴⁶τωΔθℳ∫⊗ηΦΩ|=<]/g) || []).sort().join("");
+const SAME = /^(At r = \{0\} M)$/;   // an example inside a comment
+for (const lang of ["sv", "fr"]) { const W = BH_WORDS[lang]; let n = 0; for (const { text } of texts) { if (SAME.test(text)) continue; const t = W[text]; if (!t) { no(lang, "missing:", text); continue; } n++;
+    if (nums(english(text)) !== nums(other(t))) no(lang, "numbers:", nums(english(text)), "|", nums(other(t)), "|", t.slice(0, 90)); if (gaps(text) !== gaps(t)) no(lang, "gaps:", t); if (signs(text) !== signs(t)) no(lang, "signs:", signs(text), "|", signs(t), "|", t.slice(0, 80)); if (/\d\.\d/.test(t) && t !== "CC BY 4.0") no(lang, "decimal point:", t.slice(0, 90)); if (lang === "sv" && /[“«]/.test(t)) no(lang, "quotes:", t); }
+  for (const k of Object.keys(W)) if (!texts.some(q => q.text === k)) no(lang, "not used any more:", k); console.log(`ok   ${lang}: ${n} texts`); }
+console.log(bad ? `\n${bad} FAILED` : "\nall language checks passed"); process.exit(bad ? 1 : 0);

@@ -1,0 +1,1755 @@
+/* French. Left: the English text, exactly as it is in the program. Right: the translation. {0} and {1} are numbers that the program puts in. */
+(window.BH_WORDS = window.BH_WORDS || {}).fr = {
+
+/* index.html */
+"Black Hole Explorer":
+  "Explorer un trou noir",
+"Travel to a black hole, fall in, and test ideas about it. Real physics, live in your browser.":
+  "Voyage vers un trou noir, tombe dedans et teste des idées. De la vraie physique, en direct dans ton navigateur.",
+"Tours":
+  "Visites",
+"Two black holes":
+  "Deux trous noirs",
+"Real recording":
+  "Vrai enregistrement",
+"Save picture":
+  "Enregistrer l'image",
+"Copy link":
+  "Copier le lien",
+"Hide panels":
+  "Masquer",
+"Travel":
+  "Voyage",
+"Ideas":
+  "Idées",
+"Lab":
+  "Labo",
+"Missions":
+  "Missions",
+"Which black hole":
+  "Quel trou noir",
+"Brightness":
+  "Luminosité",
+"Show the special places":
+  "Montrer les endroits spéciaux",
+"Glowing gas":
+  "Gaz brillant",
+"Coloured grid instead of stars":
+  "Grille colorée au lieu des étoiles",
+"Colour and brightness change with speed":
+  "La vitesse change la couleur et l'éclat",
+"Drag to look around. Scroll, or W and S, to move closer or away. A and D go around, Q and E go up and down. Shift with the arrow keys turns your head.":
+  "Fais glisser pour regarder autour de toi. Fais défiler, ou appuie sur W et S, pour t'approcher ou t'éloigner. A et D tournent autour, Q et E montent et descendent. Majuscule avec les flèches tourne la tête.",
+"Heat of the gas":
+  "Température du gaz",
+"Size of the gas disk":
+  "Taille du disque de gaz",
+"Light":
+  "Lumière",
+"Matter":
+  "Matière",
+"Speed, share of light speed":
+  "Vitesse, part de celle de la lumière",
+"Throw where I look":
+  "Lancer là où je regarde",
+"Fan of light":
+  "Éventail de lumière",
+"Clear":
+  "Effacer",
+"Or drag on the map: start where you press, aim where you drag. A simple click drops matter from rest.":
+  "Ou fais glisser sur la carte : pars de l'endroit où tu appuies et vise en glissant. Un simple clic lâche de la matière au repos.",
+"Save data (CSV)":
+  "Enregistrer les données (CSV)",
+"Map from above":
+  "Carte vue d'en haut",
+"Hover":
+  "Sur place",
+"Orbit":
+  "Orbiter",
+"Fall":
+  "Tomber",
+"against the spin":
+  "contre la rotation",
+"Pause":
+  "Pause",
+"Travel to a black hole":
+  "Voyage vers un trou noir",
+"Take a guided tour, about 5 minutes, or fly on your own.":
+  "Suis une visite guidée d'environ 5 minutes, ou vole tout seul.",
+"Explore on my own":
+  "Explorer librement",
+"Live view of the black hole. Drag to look around, scroll to move. Press I to hear it in words.":
+  "Vue en direct du trou noir. Fais glisser pour regarder autour de toi, fais défiler pour te déplacer. Appuie sur I pour l'entendre en mots.",
+"Level":
+  "Niveau",
+"Controls":
+  "Commandes",
+"What to throw":
+  "Ce que tu lances",
+"Graph":
+  "Graphique",
+"Graph. Use the left and right arrow keys to read values.":
+  "Graphique. Utilise les flèches gauche et droite pour lire les valeurs.",
+"Instruments":
+  "Instruments",
+"Show more on the map":
+  "Montrer plus sur la carte",
+"Show less on the map":
+  "Montrer moins sur la carte",
+"Flight":
+  "Vol",
+"Pause time":
+  "Mettre le temps en pause",
+"Speed of time":
+  "Vitesse du temps",
+"Guided tour":
+  "Visite guidée",
+"Welcome":
+  "Bienvenue",
+
+/* merger.html */
+"Two black holes crash":
+  "Deux trous noirs entrent en collision",
+"Watch and hear two black holes crash. Change them, load real events, and solve a mystery signal.":
+  "Regarde et écoute la collision de deux trous noirs. Change-les, charge de vrais événements et résous un signal mystère.",
+"One black hole":
+  "Un trou noir",
+"Crash":
+  "Collision",
+"Wave":
+  "Onde",
+"Mystery":
+  "Mystère",
+"First hole":
+  "Premier trou",
+"Second hole":
+  "Deuxième trou",
+"Spin of the first":
+  "Rotation du premier",
+"Spin of the second":
+  "Rotation du deuxième",
+"Distance from Earth":
+  "Distance de la Terre",
+"Show the gravitational waves":
+  "Montrer les ondes gravitationnelles",
+"Play the real sound":
+  "Écouter le vrai son",
+"Play it higher":
+  "L'écouter plus aigu",
+"Use headphones. The real sound is very low, and short.":
+  "Mets un casque. Le vrai son est très grave et court.",
+"A ring of dots when the wave passes. The stretch is drawn about a hundred billion billion times too big.":
+  "Un anneau de points au passage de l'onde. L'étirement est dessiné environ cent milliards de milliards de fois trop grand.",
+"Match":
+  "Accord",
+"Check my answer":
+  "Vérifier ma réponse",
+"New signal":
+  "Nouveau signal",
+"These signals are invented.":
+  "Ces signaux sont inventés.",
+"Now try a real one":
+  "Essaie maintenant un vrai",
+"Start again":
+  "Recommencer",
+"Live view of two black holes. Drag to go around them, scroll to move closer or away. Press I to hear it in words.":
+  "Vue en direct de deux trous noirs. Fais glisser pour tourner autour, fais défiler pour t'approcher ou t'éloigner. Appuie sur I pour l'entendre en mots.",
+"A ring of dots stretched by the wave":
+  "Un anneau de points étiré par l'onde",
+"The wave that reaches Earth":
+  "L'onde qui arrive sur Terre",
+"The wave that reaches Earth. Use the left and right arrow keys to move in time.":
+  "L'onde qui arrive sur Terre. Utilise les flèches gauche et droite pour te déplacer dans le temps.",
+"Time":
+  "Temps",
+
+/* signal.html */
+"Find a real black hole crash":
+  "Trouve une vraie collision de trous noirs",
+"The real LIGO recording of 14 September 2015. Clean the noise, find the crash, hear it, and weigh the black holes.":
+  "Le vrai enregistrement de LIGO du 14 septembre 2015. Enlève le bruit, trouve la collision, écoute-la et pèse les trous noirs.",
+"The real recording":
+  "Le vrai enregistrement",
+"Cut everything lower than":
+  "Couper tout ce qui est plus bas que",
+"Cut everything higher than":
+  "Couper tout ce qui est plus haut que",
+"Make every tone equally loud":
+  "Rendre tous les tons aussi forts",
+"Move Hanford earlier":
+  "Avancer Hanford de",
+"Turn Hanford upside down":
+  "Retourner Hanford",
+"How alike they are":
+  "Leur ressemblance",
+"Signal, compared with noise":
+  "Signal comparé au bruit",
+"Next step":
+  "Étape suivante",
+"Play the recording":
+  "Écouter l'enregistrement",
+"Play the computed wave":
+  "Écouter l'onde calculée",
+"400 Hz higher":
+  "400 Hz plus haut",
+"Data:":
+  "Données :",
+"Gravitational Wave Open Science Center":
+  "Gravitational Wave Open Science Center",
+", LIGO and Virgo,":
+  ", LIGO et Virgo,",
+"CC BY 4.0":
+  "CC BY 4.0",
+"Steps":
+  "Étapes",
+"Sound":
+  "Son",
+
+/* content.js */
+"School":
+  "École",
+"College":
+  "Licence",
+"Master's":
+  "Master",
+"No spin":
+  "Sans rotation",
+"Schwarzschild, 1916":
+  "Schwarzschild, 1916",
+"Exact solution, tested":
+  "Solution exacte, testée",
+"The simplest black hole: a round hole in space that nothing can leave. Not even light.":
+  "Le trou noir le plus simple : un trou rond dans l'espace que rien ne peut quitter. Pas même la lumière.",
+"The exact solution of Einstein's equation around a mass that does not turn. Horizon at r = 2GM/c². Light can circle at 3, matter can orbit safely down to 6.":
+  "La solution exacte de l'équation d'Einstein autour d'une masse qui ne tourne pas. L'horizon est à r = 2GM/c². La lumière peut tourner à 3, et la matière peut orbiter sans danger jusqu'à 6.",
+"Vacuum, static, spherical. Drawn in ingoing Kerr–Schild form, g = η + H l⊗l with H = 2M/r, so nothing blows up at the horizon. The only true singularity is r = 0, and inside it lies in your future, not at a place.":
+  "Vide, statique, sphérique. Dessiné sous la forme de Kerr–Schild entrante, g = η + H l⊗l avec H = 2M/r, donc rien ne diverge à l'horizon. La seule vraie singularité est r = 0, et à l'intérieur elle est dans ton futur, pas à un endroit.",
+"Spinning":
+  "En rotation",
+"Kerr, 1963":
+  "Kerr, 1963",
+"Exact solution, fits observations":
+  "Solution exacte, en accord avec les observations",
+"Real black holes spin. They drag space around with them, so close by you have to turn too, whatever your rocket does.":
+  "Les vrais trous noirs tournent. Ils entraînent l'espace avec eux : tout près, tu dois tourner aussi, quoi que fasse ta fusée.",
+"Spin squeezes the horizon and pulls the last stable orbit inwards, so falling gas gives off more energy: up to 42% of its mass, against 0.7% for the fusion in the Sun.":
+  "La rotation resserre l'horizon et rapproche la dernière orbite stable, donc le gaz qui tombe libère plus d'énergie : jusqu'à 42 % de sa masse, contre 0,7 % pour la fusion dans le Soleil.",
+"Stationary, axisymmetric, a = J/M. Between the horizon and the ergosphere ∂ₜ is spacelike, so E = −pₜ can be negative: the Penrose process. The singularity is a ring.":
+  "Stationnaire, à symétrie axiale, a = J/M. Entre l'horizon et l'ergosphère, ∂ₜ est de genre espace, donc E = −pₜ peut être négatif : c'est le processus de Penrose. La singularité est un anneau.",
+"Electric charge":
+  "Charge électrique",
+"Reissner and Nordström, 1916–18":
+  "Reissner et Nordström, 1916–18",
+"Exact solution, not expected in nature":
+  "Solution exacte, pas attendue dans la nature",
+"What if a black hole was charged like a balloon you rub on your hair? The hole gets smaller, and inside gravity starts to push back.":
+  "Et si un trou noir était chargé comme un ballon frotté sur tes cheveux ? Le trou devient plus petit, et à l'intérieur la gravité commence à repousser.",
+"Charge weakens the pull close in: H = 2M/r − Q²/r². There are now two horizons. Real holes lose their charge fast, because they pull in the opposite kind.":
+  "La charge affaiblit l'attraction de près : H = 2M/r − Q²/r². Il y a maintenant deux horizons. Les vrais trous perdent vite leur charge, car ils attirent la charge opposée.",
+"f = 1 − 2M/r + Q²/r², with an inner Cauchy horizon at r₋ = M − √(M²−Q²). It is thought to be unstable (mass inflation), so the journey stops there. Probes here carry no charge.":
+  "f = 1 − 2M/r + Q²/r², avec un horizon de Cauchy intérieur à r₋ = M − √(M²−Q²). On pense qu'il est instable (inflation de masse), donc le voyage s'arrête là. Ici, ce que tu lances n'a pas de charge.",
+"Newton's gravity":
+  "Gravité de Newton",
+"Newton, 1687":
+  "Newton, 1687",
+"Wrong here, good for planets":
+  "Fausse ici, bonne pour les planètes",
+"The old idea: gravity pulls on things, but light goes straight and all clocks agree. See how much is missing.":
+  "L'ancienne idée : la gravité attire les objets, mais la lumière va tout droit et toutes les horloges sont d'accord. Regarde tout ce qui manque.",
+"Matter falls with a = GM/r². Light is drawn straight and nothing changes colour. The black ball marks r = 2GM/c², where Newton's escape speed reaches the speed of light.":
+  "La matière tombe avec a = GM/r². La lumière est dessinée tout droit et rien ne change de couleur. La boule noire marque r = 2GM/c², où la vitesse de libération de Newton atteint celle de la lumière.",
+"Flat spacetime, universal time, Φ = −M/r for matter only. Newton's own light corpuscles would bend by 2M/b, half of Einstein's value; here light does not bend at all.":
+  "Espace-temps plat, temps universel, Φ = −M/r pour la matière seulement. Les corpuscules de lumière de Newton seraient déviés de 2M/b, la moitié de la valeur d'Einstein. Ici, la lumière n'est pas déviée du tout.",
+"Wormhole":
+  "Trou de ver",
+"Ellis, 1973 · Morris and Thorne, 1988":
+  "Ellis, 1973 · Morris et Thorne, 1988",
+"Allowed by the maths, never seen":
+  "Permis par les maths, jamais vu",
+"A tunnel to another place. That ball in front of you is not an object. It is a window to a different sky. Fly through it!":
+  "Un tunnel vers un autre endroit. Cette boule devant toi n'est pas un objet. C'est une fenêtre sur un autre ciel. Traverse-la !",
+"No horizon and no crushing centre. To hold the throat open you need matter with negative energy, and nobody has found enough of it.":
+  "Pas d'horizon et pas de centre qui écrase. Pour garder le tunnel ouvert, il faut de la matière à énergie négative, et personne n'en a trouvé assez.",
+"ds² = −dt² + dl² + (l² + b²)dΩ². The throat breaks the null energy condition. This one has zero tidal potential (gₜₜ = −1), so clocks agree and nothing pulls you; you coast.":
+  "ds² = −dt² + dl² + (l² + b²)dΩ². La gorge viole la condition d'énergie nulle. Ici le potentiel de marée est nul (gₜₜ = −1), donc les horloges sont d'accord et rien ne t'attire. Tu avances sur ton élan.",
+"No horizon":
+  "Sans horizon",
+"Penrose's question, 1969":
+  "La question de Penrose, 1969",
+"Probably forbidden, not proven":
+  "Sans doute interdit, pas prouvé",
+"What if the centre was not hidden? Then we could look right at the place where physics breaks. Most scientists think nature never lets this happen.":
+  "Et si le centre n'était pas caché ? On pourrait alors regarder l'endroit où la physique se casse. La plupart des scientifiques pensent que la nature ne le permet jamais.",
+"Put in more charge than Q = M and the horizon disappears. Close to the centre gravity pushes, so a thrown stone comes back out.":
+  "Mets plus de charge que Q = M et l'horizon disparaît. Près du centre, la gravité repousse, donc une pierre lancée ressort.",
+"Superextremal Reissner–Nordström, a naked singularity that weak cosmic censorship is conjectured to forbid. Two light circles exist while Q² < 9/8 M².":
+  "Reissner–Nordström superextrémal, une singularité nue que la censure cosmique faible est supposée interdire. Il y a deux cercles de lumière tant que Q² < 9/8 M².",
+"Wall of fire":
+  "Mur de feu",
+"Almheiri, Marolf, Polchinski and Sully, 2012":
+  "Almheiri, Marolf, Polchinski et Sully, 2012",
+"Speculation, under debate":
+  "Spéculation, en débat",
+"Einstein says you feel nothing when you cross the edge. Some scientists think you would burn up there. Fall in and compare.":
+  "Einstein dit que tu ne sens rien en passant le bord. Certains scientifiques pensent que tu y brûlerais. Tombe dedans et compare.",
+"Quantum theory says information cannot be lost. One way to save it is that the horizon of an old hole is full of high-energy particles.":
+  "La théorie quantique dit que l'information ne peut pas se perdre. Une façon de la sauver : l'horizon d'un vieux trou serait plein de particules de haute énergie.",
+"Monogamy of entanglement: late Hawking radiation cannot be entangled both with early radiation and with the interior. Drop the smooth horizon and you get a firewall. Outside, this looks exactly like the hole with no spin.":
+  "Monogamie de l'intrication : le rayonnement de Hawking tardif ne peut pas être intriqué à la fois avec le rayonnement précoce et avec l'intérieur. Abandonne l'horizon lisse et tu obtiens un mur de feu. Vu du dehors, c'est exactement le trou sans rotation.",
+"Spin":
+  "Rotation",
+"Charge":
+  "Charge",
+"Throat size":
+  "Taille de la gorge",
+"Small, 10 Suns":
+  "Petit, 10 Soleils",
+"Centre of our galaxy, 4.3 million Suns":
+  "Centre de notre galaxie, 4,3 millions de Soleils",
+"M87, 6.5 billion Suns":
+  "M87, 6,5 milliards de Soleils",
+"Far away":
+  "Très loin",
+"Safe. See the whole thing.":
+  "Sans danger. Tout voir d'un coup.",
+"Above the glowing gas":
+  "Au-dessus du gaz brillant",
+"Hot gas going round at up to half the speed of light.":
+  "Du gaz chaud qui tourne jusqu'à la moitié de la vitesse de la lumière.",
+"Over the top":
+  "Juste au-dessus",
+"Look straight down at the hole.":
+  "Regarde le trou d'en haut.",
+"Last safe orbit":
+  "Dernière orbite sûre",
+"Closer than this, nothing can orbit for long.":
+  "Plus près, rien ne peut orbiter longtemps.",
+"Where light goes in circles":
+  "Où la lumière tourne en rond",
+"Look sideways: you could see the back of your own head.":
+  "Regarde sur le côté : tu pourrais voir l'arrière de ta tête.",
+"Where space is dragged":
+  "Où l'espace est entraîné",
+"Nobody can stand still here.":
+  "Ici, personne ne peut rester immobile.",
+"Just above the edge":
+  "Juste au-dessus du bord",
+"The whole sky shrinks to a bright circle above you.":
+  "Tout le ciel se réduit à un cercle brillant au-dessus de toi.",
+"You are falling freely. You feel no weight at all.":
+  "Tu tombes librement. Tu ne sens plus aucun poids.",
+"Free fall: no force on you, so an accelerometer reads zero.":
+  "Chute libre : aucune force sur toi, donc un accéléromètre indique zéro.",
+"Timelike geodesic from rest. E = −uₜ is constant all the way.":
+  "Géodésique de genre temps, partie du repos. E = −uₜ est constant tout le long.",
+"You passed the last safe orbit.":
+  "Tu as passé la dernière orbite sûre.",
+"Inside this radius no circular orbit is stable.":
+  "À l'intérieur de ce rayon, aucune orbite circulaire n'est stable.",
+"d²V/dr² changed sign: no stable circular geodesics from here.":
+  "d²V/dr² a changé de signe : plus de géodésiques circulaires stables à partir d'ici.",
+"Here light itself can run in circles.":
+  "Ici, la lumière elle-même peut tourner en rond.",
+"The photon orbit. Light aimed sideways here goes around.":
+  "L'orbite des photons. La lumière envoyée sur le côté fait le tour.",
+"The unstable null orbit that sets the size of the shadow.":
+  "L'orbite nulle instable qui fixe la taille de l'ombre.",
+"You just crossed the edge. Did you feel anything? No. But you can never go back.":
+  "Tu viens de passer le bord. As-tu senti quelque chose ? Non. Mais tu ne pourras jamais revenir.",
+"You crossed the horizon. Locally nothing changed, but every possible path now leads inwards.":
+  "Tu as passé l'horizon. Localement rien n'a changé, mais maintenant tous les chemins possibles mènent vers l'intérieur.",
+"r is now timelike: dr/dτ < 0 for every future-directed worldline. The singularity is a moment, not a place.":
+  "r est maintenant de genre temps : dr/dτ < 0 pour toute ligne d'univers dirigée vers le futur. La singularité est un moment, pas un endroit.",
+"Your feet are pulled much harder than your head. This is called spaghettification.":
+  "Tes pieds sont tirés bien plus fort que ta tête. On appelle ça la spaghettification.",
+"Tides grow as 1/r³: stretched lengthwise, squeezed from the sides.":
+  "Les marées augmentent comme 1/r³ : étiré en longueur, serré sur les côtés.",
+"Riemann components: +2M/r³ radial, −M/r³ across, in the freely falling frame.":
+  "Composantes de Riemann : +2M/r³ radiale, −M/r³ en travers, dans le référentiel en chute libre.",
+"The centre":
+  "Le centre",
+"This is where our knowledge ends. Einstein's equation gives “infinity” here, which means we need a new idea. Maybe yours.":
+  "C'est ici que s'arrête notre savoir. L'équation d'Einstein donne « l'infini », ce qui veut dire qu'il nous faut une nouvelle idée. Peut-être la tienne.",
+"Density and tides go to infinity in Einstein's theory. A theory of quantum gravity should replace this moment, and we don't have one yet.":
+  "La densité et les marées tendent vers l'infini dans la théorie d'Einstein. Une théorie de la gravité quantique devrait remplacer ce moment, et nous n'en avons pas encore.",
+"Curvature RₐᵦᵧᵟRᵃᵇᵞᵟ = 48M²/r⁶ diverges in finite proper time. Classical general relativity is incomplete here.":
+  "La courbure RₐᵦᵧᵟRᵃᵇᵞᵟ = 48M²/r⁶ diverge en un temps propre fini. La relativité générale classique est incomplète ici.",
+"The inner horizon":
+  "L'horizon intérieur",
+"There is a second edge inside this hole. The maths says a tunnel to another universe. Most scientists think it is destroyed before you get there. Nobody knows.":
+  "Il y a un deuxième bord dans ce trou. Les maths disent : un tunnel vers un autre univers. La plupart des scientifiques pensent qu'il est détruit avant ton arrivée. Personne ne sait.",
+"Here all the light that ever falls in catches up with you at once. The exact solution goes on, but it is probably not what nature does.":
+  "Ici, toute la lumière qui tombera un jour te rattrape d'un seul coup. La solution exacte continue, mais la nature fait sans doute autre chose.",
+"The Cauchy horizon: infinite blueshift of infalling radiation leads to mass inflation. Beyond it, the future is not determined by initial data, so this simulation stops.":
+  "L'horizon de Cauchy : le décalage vers le bleu infini du rayonnement entrant mène à l'inflation de masse. Au-delà, le futur n'est pas déterminé par les données initiales, donc la simulation s'arrête.",
+"The wall of fire":
+  "Le mur de feu",
+"If this idea is right, you burn up right at the edge. If Einstein is right, you would not even notice it. Try “No spin” to see the difference.":
+  "Si cette idée est juste, tu brûles exactement au bord. Si Einstein a raison, tu ne le remarquerais même pas. Essaie « Sans rotation » pour voir la différence.",
+"The firewall idea says the horizon of an old black hole is violent. It conflicts with Einstein's rule that free fall always feels the same.":
+  "L'idée du mur de feu dit que l'horizon d'un vieux trou noir est violent. Elle contredit la règle d'Einstein : la chute libre se ressent toujours de la même façon.",
+"AMPS: unitarity, effective field theory outside and a smooth horizon cannot all hold. Which one fails is still open.":
+  "AMPS : l'unitarité, la théorie effective des champs à l'extérieur et un horizon lisse ne peuvent pas être vrais tous ensemble. Lequel est faux ? La question reste ouverte.",
+"You reached r = 2":
+  "Tu as atteint r = 2",
+"Newton has no point of no return here. With a strong enough rocket you could just fly out again. That is the big difference.":
+  "Chez Newton, il n'y a pas de point de non-retour ici. Avec une fusée assez puissante, tu pourrais simplement ressortir. C'est la grande différence.",
+"In Newton's gravity escape speed is only for coasting. With an engine you can leave from anywhere.":
+  "Dans la gravité de Newton, la vitesse de libération ne compte que si tu avances sans moteur. Avec un moteur, tu peux partir de n'importe où.",
+"Michell's “dark star” (1784) needs vₑ = c, but has no causal horizon: powered escape stays possible.":
+  "« L'étoile noire » de Michell (1784) demande vₑ = c, mais elle n'a pas d'horizon causal : avec un moteur, on peut toujours fuir.",
+"Slow your clock to half speed":
+  "Ralentis ton horloge de moitié",
+"Fly closer and watch “Your clock runs at”.":
+  "Approche-toi et regarde « Ton horloge va à ».",
+"Clocks run slower deep in gravity. On Earth it is tiny, but GPS has to correct for it every day.":
+  "Les horloges vont plus lentement au fond de la gravité. Sur Terre l'effet est minuscule, mais le GPS doit le corriger chaque jour.",
+"Get light caught":
+  "Fais capturer de la lumière",
+"Open Lab, choose Light, and throw it at the hole.":
+  "Ouvre Labo, choisis Lumière et lance-la vers le trou.",
+"Light that comes too close never gets out. That is why the hole is black.":
+  "La lumière qui passe trop près ne ressort jamais. C'est pour ça que le trou est noir.",
+"Make light turn back":
+  "Fais faire demi-tour à la lumière",
+"Aim just beside the hole. The light has to turn more than 90° and still get away.":
+  "Vise juste à côté du trou. La lumière doit tourner de plus de 90° et s'échapper quand même.",
+"Gravity bends light. Nearly every bright line around the hole is light that turned like this.":
+  "La gravité courbe la lumière. Presque chaque ligne brillante autour du trou est de la lumière qui a tourné ainsi.",
+"Fall through the edge":
+  "Tombe à travers le bord",
+"Press Fall and wait.":
+  "Appuie sur Tomber et attends.",
+"Someone watching you from far away never sees you cross. You fade and turn red instead. Both are right.":
+  "Quelqu'un qui te regarde de très loin ne te voit jamais passer. Tu pâlis et tu deviens rouge. Les deux ont raison.",
+"Find the exact limit for light":
+  "Trouve la limite exacte pour la lumière",
+"With “No spin”, throw light that escapes with b less than 1% above the limit. Read b in the table.":
+  "Avec « Sans rotation », lance de la lumière qui s'échappe avec b à moins de 1 % au-dessus de la limite. Lis b dans le tableau.",
+"The limit is b = √27 = 5.196 GM/c². The Event Horizon Telescope measured this shadow for M87.":
+  "La limite est b = √27 = 5,196 GM/c². L'Event Horizon Telescope a mesuré cette ombre pour M87.",
+"Fly two rounds at the last safe orbit":
+  "Fais deux tours sur la dernière orbite sûre",
+"Go to “Last safe orbit”, press Orbit, and finish two rounds.":
+  "Va à « Dernière orbite sûre », appuie sur Orbiter et fais deux tours complets.",
+"With no spin it is at r = 6. Matter that gets here has already given off 5.7% of its mass as energy.":
+  "Sans rotation, elle est à r = 6. La matière qui arrive ici a déjà libéré 5,7 % de sa masse en énergie.",
+"See gravity push":
+  "Vois la gravité repousser",
+"Choose “No horizon” and drop matter near the centre.":
+  "Choisis « Sans horizon » et lâche de la matière près du centre.",
+"The energy of the electric field makes the pull change sign close in. The stone comes back.":
+  "L'énergie du champ électrique fait changer le signe de l'attraction tout près. La pierre revient.",
+"Get dragged by space":
+  "Laisse l'espace t'entraîner",
+"Spin above 0.5. Hover inside the ergosphere without falling in.":
+  "Rotation supérieure à 0,5. Reste sur place dans l'ergosphère sans tomber.",
+"Even with no angular momentum you turn at ω = −gₜᵩ/gᵩᵩ. Gravity Probe B measured this effect around Earth.":
+  "Même sans moment cinétique, tu tournes à ω = −gₜᵩ/gᵩᵩ. Gravity Probe B a mesuré cet effet autour de la Terre.",
+"Throw something with negative energy":
+  "Lance un objet d'énergie négative",
+"Hover inside the ergosphere, look against the spin and throw matter fast.":
+  "Reste sur place dans l'ergosphère, regarde contre la rotation et lance de la matière très vite.",
+"A particle with E < 0 makes the hole lose mass and spin. Up to 29% of a hole's mass can be taken out this way.":
+  "Une particule avec E < 0 fait perdre au trou de la masse et de la rotation. On peut extraire ainsi jusqu'à 29 % de la masse d'un trou.",
+"Orbit against the spin":
+  "Orbite contre la rotation",
+"Spin above 0.8. Find the last stable orbit against the spin and fly one round within 5% of it.":
+  "Rotation supérieure à 0,8. Trouve la dernière orbite stable contre la rotation et fais un tour à moins de 5 % d'elle.",
+"For a = 0.9 it is at 8.72, against 2.32 with the spin. This gap is how spin is measured from X-ray iron lines.":
+  "Pour a = 0,9 elle est à 8,72, contre 2,32 dans le sens de la rotation. Cet écart sert à mesurer la rotation avec les raies du fer en rayons X.",
+
+/* tours.js */
+"School tour":
+  "Visite école",
+"What is a black hole, and what happens if you fall in?":
+  "Qu'est-ce qu'un trou noir, et que se passe-t-il si on tombe dedans ?",
+"There it is":
+  "Le voilà",
+"This is a black hole. It is as heavy as 4.3 million Suns. A real one like this sits in the middle of our own galaxy.":
+  "Voici un trou noir. Il est aussi lourd que 4,3 millions de Soleils. Un vrai comme celui-ci se trouve au milieu de notre galaxie.",
+"Why is the middle black?":
+  "Pourquoi le milieu est-il noir ?",
+"It is made of black stone":
+  "Il est fait de pierre noire",
+"Light that goes in never comes out":
+  "La lumière qui entre ne ressort jamais",
+"Somebody turned off the light":
+  "Quelqu'un a éteint la lumière",
+"The pull is so strong that even light can't get out. No light reaches your eyes, so you see black.":
+  "L'attraction est si forte que même la lumière ne peut pas sortir. Aucune lumière n'arrive à tes yeux, donc tu vois du noir.",
+"The glowing gas":
+  "Le gaz brillant",
+"Hot gas races around the hole. The fastest gas moves at half the speed of light. Look: one side is much brighter than the other.":
+  "Du gaz chaud fonce autour du trou. Le plus rapide va à la moitié de la vitesse de la lumière. Regarde : un côté est bien plus brillant que l'autre.",
+"Why is one side brighter?":
+  "Pourquoi un côté est-il plus brillant ?",
+"The gas there flies towards you":
+  "Le gaz y vole vers toi",
+"The gas there is closer to the Sun":
+  "Le gaz y est plus près du Soleil",
+"There is a lamp behind it":
+  "Il y a une lampe derrière",
+"Light from something that rushes towards you gets stronger. On the other side the gas flies away from you, so it looks dark.":
+  "La lumière d'une chose qui fonce vers toi devient plus forte. De l'autre côté, le gaz s'éloigne de toi, donc il paraît sombre.",
+"Light takes a curve":
+  "La lumière prend un virage",
+"You see gas above the hole and below it. But the gas is really a flat ring, like the ring of Saturn! The hole bends the light on its way to you.":
+  "Tu vois du gaz au-dessus du trou et en dessous. Mais le gaz est en fait un anneau plat, comme celui de Saturne ! Le trou courbe la lumière en route vers toi.",
+"Where is the gas in the bright arch above the hole?":
+  "Où est le gaz de l'arc brillant au-dessus du trou ?",
+"Floating above the hole":
+  "Il flotte au-dessus du trou",
+"Between you and the hole":
+  "Entre toi et le trou",
+"Behind the hole":
+  "Derrière le trou",
+"Its light starts behind the hole, goes up, and gets bent over the top to your eyes. You can see behind a black hole!":
+  "Sa lumière part de derrière le trou, monte, et se courbe par-dessus jusqu'à tes yeux. Tu peux voir derrière un trou noir !",
+"Slow time":
+  "Le temps lent",
+"Now you are very close, and your rocket holds you still. Everything feels normal. But your clock runs at only half speed.":
+  "Tu es maintenant tout près, et ta fusée te tient sur place. Tout semble normal. Mais ton horloge va deux fois moins vite.",
+"You wait here for 1 year. How much time passes at home?":
+  "Tu attends ici 1 an. Combien de temps passe à la maison ?",
+"Half a year":
+  "Six mois",
+"1 year":
+  "1 an",
+"2 years":
+  "2 ans",
+"Strong gravity slows time. Your friends at home would be 2 years older, and you only 1. It happens on Earth too, but there it is tiny.":
+  "Une forte gravité ralentit le temps. Tes amis à la maison auraient 2 ans de plus, et toi seulement 1. Ça arrive aussi sur Terre, mais l'effet y est minuscule.",
+"The last safe circle":
+  "Le dernier cercle sûr",
+"You go around the hole without any engine, like the Moon around the Earth. One round takes 33 minutes on the clocks at home. This is the last safe circle.":
+  "Tu tournes autour du trou sans moteur, comme la Lune autour de la Terre. Un tour prend 33 minutes sur les horloges de la maison. C'est le dernier cercle sûr.",
+"What happens if you go a little closer?":
+  "Que se passe-t-il si tu t'approches un peu plus ?",
+"You get pushed away":
+  "Tu es repoussé",
+"You soon fall in":
+  "Tu tombes bientôt dedans",
+"You stop moving":
+  "Tu t'arrêtes",
+"Closer than this, one tiny push is enough and you spiral in. That is why the gas has a hole in the middle.":
+  "Plus près, une toute petite poussée suffit et tu tombes en spirale. C'est pour ça que le gaz a un trou au milieu.",
+"Let go":
+  "Lâche tout",
+"Engine off! You fall towards the hole, faster and faster. The black circle grows. That is the edge: whoever crosses it can never come back.":
+  "Moteur coupé ! Tu tombes vers le trou, de plus en plus vite. Le cercle noir grandit. C'est le bord : celui qui le passe ne peut jamais revenir.",
+"What do you feel when you cross the edge?":
+  "Que sens-tu en passant le bord ?",
+"A big bang":
+  "Un grand boum",
+"A wall":
+  "Un mur",
+"Nothing special":
+  "Rien de spécial",
+"In a hole this big you would not notice it. There is no wall and no sign. You just can't turn around any more.":
+  "Dans un trou aussi grand, tu ne le remarquerais pas. Il n'y a ni mur ni panneau. Tu ne peux simplement plus faire demi-tour.",
+"Inside":
+  "À l'intérieur",
+"You are inside! Look back: you still see the stars, because their light falls in with you. Every way leads to the centre now. You have about one minute.":
+  "Tu es à l'intérieur ! Regarde en arrière : tu vois encore les étoiles, car leur lumière tombe avec toi. Tous les chemins mènent maintenant au centre. Il te reste environ une minute.",
+"You start the strongest rocket in the world. Can you get out?":
+  "Tu allumes la fusée la plus puissante du monde. Peux-tu sortir ?",
+"No, never":
+  "Non, jamais",
+"Yes, if it is strong enough":
+  "Oui, si elle est assez puissante",
+"Yes, but slowly":
+  "Oui, mais lentement",
+"Inside, the centre is not a place in front of you. It is your future, like tomorrow. You can't steer away from tomorrow.":
+  "Ici, le centre n'est pas un endroit devant toi. C'est ton futur, comme demain. Tu ne peux pas éviter demain.",
+"And if there was a tunnel?":
+  "Et s'il y avait un tunnel ?",
+"This is a wormhole: a tunnel to another place. That ball is a window to a different sky. The maths allows it.":
+  "Voici un trou de ver : un tunnel vers un autre endroit. Cette boule est une fenêtre sur un autre ciel. Les maths le permettent.",
+"Has anyone ever seen a real one?":
+  "Quelqu'un en a-t-il déjà vu un vrai ?",
+"Yes, many":
+  "Oui, beaucoup",
+"Yes, one":
+  "Oui, un",
+"Nobody has found one. It is an idea, but a beautiful one. Now watch: we fly through!":
+  "Personne n'en a trouvé. C'est une idée, mais une belle idée. Regarde maintenant : on le traverse !",
+"College tour":
+  "Visite licence",
+"The numbers: size, shadow, time, orbits and tides.":
+  "Les chiffres : taille, ombre, temps, orbites et marées.",
+"How big is it?":
+  "Quelle est sa taille ?",
+"The edge, called the horizon, lies at r = 2GM/c². For 4.3 million Suns that is 12.7 million km, about 18 times the size of the Sun.":
+  "Le bord, appelé horizon, est à r = 2GM/c². Pour 4,3 millions de Soleils, cela fait 12,7 millions de km, environ 18 fois la taille du Soleil.",
+"Another hole has twice the mass. How large is its radius?":
+  "Un autre trou a une masse deux fois plus grande. Quel est son rayon ?",
+"The same":
+  "Le même",
+"2 times larger":
+  "2 fois plus grand",
+"8 times larger":
+  "8 fois plus grand",
+"The radius grows in step with the mass. So the biggest black holes have so much room inside that, on average, they are less dense than water.":
+  "Le rayon grandit au même rythme que la masse. Les plus grands trous noirs ont donc tant de place à l'intérieur qu'ils sont en moyenne moins denses que l'eau.",
+"The shadow is bigger than the hole":
+  "L'ombre est plus grande que le trou",
+"Light can circle at r = 3 GM/c². Light aimed less than about 5.2 GM/c² beside the centre is lost. So the dark disk looks 2.6 times wider than the horizon.":
+  "La lumière peut tourner à r = 3 GM/c². Si on la vise à moins d'environ 5,2 GM/c² à côté du centre, elle est perdue. Le disque sombre paraît donc 2,6 fois plus large que l'horizon.",
+"You aim a laser 5 GM/c² beside the centre. What happens to the light?":
+  "Tu vises avec un laser à 5 GM/c² à côté du centre. Que devient la lumière ?",
+"It is caught":
+  "Elle est capturée",
+"It bends and escapes":
+  "Elle est déviée et s'échappe",
+"It goes straight":
+  "Elle va tout droit",
+"The limit is √27 = 5.196 GM/c². At 5 it spirals in, although it was aimed well outside the edge. The Event Horizon Telescope measured this shadow for M87.":
+  "La limite est √27 = 5,196 GM/c². À 5, elle tombe en spirale, même visée bien en dehors du bord. L'Event Horizon Telescope a mesuré cette ombre pour M87.",
+"Half the speed of light":
+  "La moitié de la vitesse de la lumière",
+"The gas at the inner rim, r = 6 GM/c², moves at 50% of the speed of light. Coming towards you it looks bluer and brighter, going away redder and darker.":
+  "Le gaz du bord intérieur, à r = 6 GM/c², va à 50 % de la vitesse de la lumière. Quand il vient vers toi, il paraît plus bleu et plus brillant. Quand il s'éloigne, plus rouge et plus sombre.",
+"What makes the bright side so much brighter?":
+  "Qu'est-ce qui rend le côté brillant tellement plus brillant ?",
+"It is closer to us":
+  "Il est plus près de nous",
+"The Doppler effect":
+  "L'effet Doppler",
+"More gas is there":
+  "Il y a plus de gaz",
+"The gas is the same all around. Its speed squeezes the light waves and points the light forward, so the side that comes towards you wins.":
+  "Le gaz est le même partout. Sa vitesse resserre les ondes de lumière et dirige la lumière vers l'avant, donc le côté qui vient vers toi gagne.",
+"Clocks":
+  "Les horloges",
+"For somebody who hovers, time runs at √(1 − 2GM/rc²) of a far clock. You are at r = 3 GM/c², so your clock runs at 58%.":
+  "Pour quelqu'un qui reste sur place, le temps passe à √(1 − 2GM/rc²) fois le rythme d'une horloge lointaine. Tu es à r = 3 GM/c², donc ton horloge va à 58 %.",
+"At which r would a hovering clock stand still?":
+  "À quel r une horloge tenue sur place s'arrêterait-elle ?",
+"r = 2 GM/c²":
+  "r = 2 GM/c²",
+"r = 3 GM/c²":
+  "r = 3 GM/c²",
+"At r = 2 the root becomes 0. No rocket can hover there, not even with endless power. That is what the horizon means.":
+  "À r = 2, la racine devient 0. Aucune fusée ne peut y rester sur place, même avec une puissance infinie. C'est le sens du mot horizon.",
+"The last stable orbit":
+  "La dernière orbite stable",
+"Newton allows an orbit at any distance. Einstein does not: inside r = 6 GM/c² no orbit is stable. Gas that spirals down to here has already given off 5.7% of its mass as energy.":
+  "Newton permet une orbite à n'importe quelle distance. Einstein, non : à l'intérieur de r = 6 GM/c², aucune orbite n'est stable. Le gaz qui descend jusqu'ici a déjà libéré 5,7 % de sa masse en énergie.",
+"Fusion in the Sun turns 0.7% of the mass into energy. How does the gas compare?":
+  "La fusion dans le Soleil change 0,7 % de la masse en énergie. Et le gaz, en comparaison ?",
+"About 8 times better":
+  "Environ 8 fois mieux",
+"About the same":
+  "À peu près pareil",
+"Much worse":
+  "Bien pire",
+"5.7% against 0.7%. Falling into a black hole is one of the best power sources in nature. That is why quasars outshine whole galaxies.":
+  "5,7 % contre 0,7 %. Tomber vers un trou noir est l'une des meilleures sources d'énergie de la nature. C'est pour ça que les quasars brillent plus que des galaxies entières.",
+"Now it spins":
+  "Maintenant il tourne",
+"Real black holes spin. With 90% of the greatest spin, the last stable orbit moves in to 2.32 GM/c². The gas gets closer and gives off 15.6% of its mass.":
+  "Les vrais trous noirs tournent. À 90 % de la rotation maximale, la dernière orbite stable descend à 2,32 GM/c². Le gaz s'approche plus et libère 15,6 % de sa masse.",
+"Why can the gas orbit closer now?":
+  "Pourquoi le gaz peut-il maintenant orbiter plus près ?",
+"The hole pulls weaker":
+  "Le trou attire moins fort",
+"Space itself is dragged along":
+  "L'espace lui-même est entraîné",
+"The gas is lighter":
+  "Le gaz est plus léger",
+"A spinning hole drags space around with it, and that helps gas that moves the same way. Against the spin, the last orbit is far out, at 8.72.":
+  "Un trou qui tourne entraîne l'espace autour de lui, et cela aide le gaz qui va dans le même sens. Contre la rotation, la dernière orbite est loin, à 8,72.",
+"Will it tear you apart?":
+  "Va-t-il te déchirer ?",
+"Your feet are pulled harder than your head. At the edge of this big hole that is only 0.0001 g. At the edge of a hole of 10 Suns it is about 19 million g.":
+  "Tes pieds sont tirés plus fort que ta tête. Au bord de ce grand trou, ce n'est que 0,0001 g. Au bord d'un trou de 10 Soleils, c'est environ 19 millions de g.",
+"Which hole could you enter alive?":
+  "Dans quel trou pourrais-tu entrer vivant ?",
+"The small one":
+  "Le petit",
+"The big one":
+  "Le grand",
+"Neither":
+  "Aucun des deux",
+"The stretch at the edge gets weaker with the square of the mass. In the big hole you would only be torn apart much later, close to the centre.":
+  "L'étirement au bord diminue avec le carré de la masse. Dans le grand trou, tu ne serais déchiré que bien plus tard, près du centre.",
+"Two true stories":
+  "Deux histoires vraies",
+"You fall. On your own watch you cross the edge after a short time. A friend far away sees you get slower, redder and darker near the edge.":
+  "Tu tombes. Sur ta montre, tu passes le bord après un court moment. Un ami très loin te voit devenir plus lent, plus rouge et plus sombre près du bord.",
+"Does the friend ever see you cross?":
+  "Ton ami te voit-il un jour passer ?",
+"Yes, a little later":
+  "Oui, un peu plus tard",
+"Yes, at once":
+  "Oui, tout de suite",
+"Your light needs longer and longer to climb out. Your last picture before the edge never arrives completely. You are both right: time is not the same for everybody.":
+  "Ta lumière met de plus en plus de temps à remonter. Ta dernière image avant le bord n'arrive jamais complètement. Vous avez raison tous les deux : le temps n'est pas le même pour tous.",
+"Master's tour":
+  "Visite master",
+"The equations behind the picture, from coordinates to energy conditions.":
+  "Les équations derrière l'image, des coordonnées aux conditions d'énergie.",
+"Coordinates that survive the horizon":
+  "Des coordonnées qui survivent à l'horizon",
+"This picture is computed in ingoing Kerr–Schild coordinates. l is an ingoing null vector, and nothing in g blows up at r = 2M. Units: G = c = 1.":
+  "Cette image est calculée en coordonnées de Kerr–Schild entrantes. l est un vecteur nul entrant, et rien dans g ne diverge à r = 2M. Unités : G = c = 1.",
+"What is singular at r = 2M?":
+  "Qu'est-ce qui est singulier à r = 2M ?",
+"The curvature":
+  "La courbure",
+"Only Schwarzschild's coordinates":
+  "Seulement les coordonnées de Schwarzschild",
+"The determinant of g here":
+  "Le déterminant de g ici",
+"The Kretschmann scalar is 48M²/r⁶, which is finite (¾ M⁻⁴) at the horizon. The true singularity is r = 0.":
+  "Le scalaire de Kretschmann vaut 48M²/r⁶, fini (¾ M⁻⁴) à l'horizon. La vraie singularité est r = 0.",
+"The photon sphere":
+  "La sphère de photons",
+"The null potential has one maximum, at r = 3M. A ray with b = L/E = 3√3 M = 5.196 M climbs exactly to the top. These rays draw the edge of the shadow.":
+  "Le potentiel pour la lumière a un seul maximum, à r = 3M. Un rayon avec b = L/E = 3√3 M = 5,196 M monte exactement jusqu'au sommet. Ces rayons dessinent le bord de l'ombre.",
+"What kind of orbit is the light circle?":
+  "Quel genre d'orbite est le cercle de lumière ?",
+"Stable":
+  "Stable",
+"Unstable":
+  "Instable",
+"It does not exist":
+  "Elle n'existe pas",
+"It sits on a maximum, so neighbours leave exponentially fast. Their rate sets the thin rings around the shadow, and the damping of the ringing after a crash.":
+  "Elle est sur un maximum, donc les rayons voisins s'en éloignent exponentiellement. Leur rythme fixe les anneaux fins autour de l'ombre, et l'amortissement du son après une collision.",
+"Where orbits end":
+  "Où finissent les orbites",
+"For matter the minimum of the potential disappears at r = 6M. The energy there is 0.9428 per unit mass, so a thin disk frees 5.72%.":
+  "Pour la matière, le minimum du potentiel disparaît à r = 6M. L'énergie y vaut 0,9428 par unité de masse, donc un disque mince libère 5,72 %.",
+"Inside 6M, down to 3M, circular orbits…":
+  "À l'intérieur de 6M, jusqu'à 3M, les orbites circulaires…",
+"do not exist":
+  "n'existent pas",
+"exist but are unstable":
+  "existent mais sont instables",
+"need negative energy":
+  "demandent une énergie négative",
+"They sit on maxima of V. At r = 3M they would need the speed of light. Without an engine, nothing stays there.":
+  "Elles sont sur les maxima de V. À r = 3M, il leur faudrait la vitesse de la lumière. Sans moteur, rien ne reste là.",
+"The ergosphere":
+  "L'ergosphère",
+"Spin a = 0.9M. The horizon is at 1.436M, and at the equator the ergosphere reaches out to 2M. You hover between them with zero angular momentum, and still you are carried around.":
+  "Rotation a = 0,9M. L'horizon est à 1,436M, et à l'équateur l'ergosphère va jusqu'à 2M. Tu restes entre les deux avec un moment cinétique nul, et pourtant tu es emporté.",
+"With signature (−+++), what is the sign of g_tt here?":
+  "Avec la signature (−+++), quel est ici le signe de g_tt ?",
+"Negative":
+  "Négatif",
+"Zero":
+  "Nul",
+"Positive":
+  "Positif",
+"∂ₜ is spacelike here, so nobody can stand still relative to the stars. g_tt = 0 marks the outer edge of the ergosphere.":
+  "∂ₜ est ici de genre espace, donc personne ne peut rester immobile par rapport aux étoiles. g_tt = 0 marque le bord extérieur de l'ergosphère.",
+"Energy from the spin":
+  "L'énergie de la rotation",
+"In the ergosphere E = −p_t can be negative. A particle with E < 0 that falls in makes the hole lighter. This is the Penrose process.":
+  "Dans l'ergosphère, E = −p_t peut être négatif. Une particule avec E < 0 qui tombe dedans rend le trou plus léger. C'est le processus de Penrose.",
+"How much of this hole's mass (a = 0.9M) can be taken out at most?":
+  "Quelle part de la masse de ce trou (a = 0,9M) peut-on extraire au maximum ?",
+"About 15%":
+  "Environ 15 %",
+"About 29%":
+  "Environ 29 %",
+"All of it":
+  "Toute la masse",
+"The irreducible mass can't shrink (Hawking's area theorem). For a = 0.9M that leaves 15.3%. The famous 29% needs the greatest spin, a = M.":
+  "La masse irréductible ne peut pas diminuer (théorème de l'aire de Hawking). Pour a = 0,9M, cela laisse 15,3 %. Les célèbres 29 % demandent la rotation maximale, a = M.",
+"Inside, r is time":
+  "À l'intérieur, r est du temps",
+"Inside the horizon ∂ᵣ is timelike. The singularity is a moment, not a place. The longest possible time from the horizon to it is πM, about 67 s for this hole.":
+  "À l'intérieur de l'horizon, ∂ᵣ est de genre temps. La singularité est un moment, pas un endroit. Le temps le plus long de l'horizon jusqu'à elle est πM, environ 67 s pour ce trou.",
+"Which path gives you the whole πM?":
+  "Quel chemin te donne tout le πM ?",
+"Full thrust outwards, all the way":
+  "Pleine poussée vers l'extérieur, tout le long",
+"Free fall with E = 0":
+  "Chute libre avec E = 0",
+"A ray of light":
+  "Un rayon de lumière",
+"Geodesics maximise proper time, and the one with E = 0 is the longest. Thrust helps only to get onto it. After that, any thrust costs time.":
+  "Les géodésiques maximisent le temps propre, et celle avec E = 0 est la plus longue. La poussée n'aide qu'à la rejoindre. Après, toute poussée coûte du temps.",
+"Without a horizon":
+  "Sans horizon",
+"With Q = 1.04M there is no horizon. For a neutral particle at rest, the pull changes sign at r = Q²/M = 1.08M. Closer in, gravity pushes.":
+  "Avec Q = 1,04M, il n'y a pas d'horizon. Pour une particule neutre au repos, l'attraction change de signe à r = Q²/M = 1,08M. Plus près, la gravité repousse.",
+"Which conjecture says that nature never makes this?":
+  "Quelle conjecture dit que la nature ne fait jamais cela ?",
+"Weak cosmic censorship":
+  "La censure cosmique faible",
+"The no-hair theorem":
+  "Le théorème de calvitie",
+"The holographic principle":
+  "Le principe holographique",
+"Penrose proposed it in 1969: singularities from collapse stay hidden behind horizons. It is still not proven.":
+  "Penrose l'a proposée en 1969 : les singularités nées d'un effondrement restent cachées derrière des horizons. Elle n'est toujours pas prouvée.",
+"The price of a wormhole":
+  "Le prix d'un trou de ver",
+"This is Ellis's wormhole. Light rays that enter the throat converge and then spread out again. Put the metric into Einstein's equation, and read off the matter it needs.":
+  "Voici le trou de ver d'Ellis. Les rayons de lumière qui entrent dans la gorge convergent, puis s'écartent de nouveau. Mets la métrique dans l'équation d'Einstein et lis la matière qu'il faut.",
+"What must be true at the throat?":
+  "Que faut-il à la gorge ?",
+"The null energy condition is broken: ρ + p_r = −1/(4πb²) at the throat. Quantum fields can do this a little. Nobody knows if it can ever be enough. Now we fly through.":
+  "La condition d'énergie nulle est violée : ρ + p_r = −1/(4πb²) à la gorge. Les champs quantiques peuvent le faire un peu. Personne ne sait si cela peut suffire. Maintenant, on traverse.",
+"for every future path":
+  "pour tout chemin vers le futur",
+
+/* lang.js */
+"Language and movement":
+  "Langue et mouvement",
+"Less movement":
+  "Moins de mouvement",
+"Describe the view in words":
+  "Décrire la vue en mots",
+"The camera jumps instead of flying, the gas has no moving clouds, and nothing flashes.":
+  "La caméra saute au lieu de voler, le gaz n'a pas de nuages qui bougent, et rien ne clignote.",
+"Key I does the same.":
+  "La touche I fait la même chose.",
+
+/* app.js */
+"The live view cannot start here. {0} Try a newer Chrome, Edge, Firefox or Safari on a computer.":
+  "La vue en direct ne peut pas démarrer ici. {0} Essaie une version récente de Chrome, Edge, Firefox ou Safari sur un ordinateur.",
+"Nothing pulls you here, so there is nothing to orbit.":
+  "Rien ne t'attire ici, donc il n'y a rien autour de quoi orbiter.",
+"Nothing can orbit this close. Even light falls in.":
+  "Rien ne peut orbiter aussi près. Même la lumière tombe dedans.",
+"No circular orbit for matter exists here. Move further out.":
+  "Aucune orbite circulaire n'existe ici pour la matière. Éloigne-toi.",
+"Circular geodesics here are spacelike. Move outside the photon orbit.":
+  "Ici, les géodésiques circulaires sont de genre espace. Va à l'extérieur de l'orbite des photons.",
+"You are inside the last safe orbit. One small push and you fall.":
+  "Tu es à l'intérieur de la dernière orbite sûre. Une petite poussée et tu tombes.",
+"Unstable orbit: it will not last.":
+  "Orbite instable : elle ne durera pas.",
+"V″ < 0 here. Rounding errors alone will end this orbit.":
+  "V″ < 0 ici. Les erreurs d'arrondi suffiront à mettre fin à cette orbite.",
+"You are in another place now. Look at the sky.":
+  "Tu es maintenant ailleurs. Regarde le ciel.",
+"You passed the throat. This is the other side.":
+  "Tu as passé la gorge. Voici l'autre côté.",
+"l changed sign: second asymptotically flat region.":
+  "l a changé de signe : deuxième région asymptotiquement plate.",
+"hit r = 2":
+  "a touché r = 2",
+"at the centre":
+  "au centre",
+"escaped, turned {0}":
+  "échappé, dévié de {0}",
+"orbiting, {0} rounds":
+  "en orbite, {0} tours",
+"light years":
+  "années-lumière",
+"million km":
+  "millions de km",
+"Distance to the throat":
+  "Distance de la gorge",
+"Side":
+  "Côté",
+"Ours":
+  "Le nôtre",
+"The other one":
+  "L'autre",
+"Your clock runs at":
+  "Ton horloge va à",
+"Pull":
+  "Attraction",
+"Null energy ρ + pᵣ":
+  "Énergie nulle ρ + pᵣ",
+"Distance to the centre":
+  "Distance du centre",
+"Distance / edge":
+  "Distance / bord",
+"can't compare":
+  "incomparable",
+"Your speed":
+  "Ta vitesse",
+"{0}% of light":
+  "{0} % de la lumière",
+"Rocket to stay here":
+  "Fusée pour rester ici",
+"Stretch, head to feet":
+  "Étirement, tête-pieds",
+"Energy E":
+  "Énergie E",
+"Turning L":
+  "Rotation L",
+"Rounds":
+  "Tours",
+"Space drags you round in":
+  "L'espace te fait tourner en",
+"Your time":
+  "Ton temps",
+"Edge r₊":
+  "Bord r₊",
+"Light circle":
+  "Cercle de lumière",
+"Last stable orbit":
+  "Dernière orbite stable",
+"Inner horizon r₋":
+  "Horizon intérieur r₋",
+"Hawking temperature":
+  "Température de Hawking",
+"Energy freed by orbiting gas":
+  "Énergie libérée par le gaz",
+"1 s here = {0} there, slowed":
+  "1 s ici = {0} là-bas, ralenti",
+"1 s here = {0} there":
+  "1 s ici = {0} là-bas",
+"The tunnel from the side":
+  "Le tunnel vu de côté",
+"our side":
+  "notre côté",
+"the other side":
+  "l'autre côté",
+"Map from above, {0} M":
+  "Carte vue d'en haut, {0} M",
+"last stable orbit":
+  "dernière orbite stable",
+"light circle":
+  "cercle de lumière",
+"You can't start inside. Nothing can be held still there.":
+  "Tu ne peux pas commencer à l'intérieur. Rien ne peut y rester immobile.",
+"No observer can hold still inside the horizon, so a throw can't start there.":
+  "Aucun observateur ne peut rester immobile à l'intérieur de l'horizon, donc un lancer ne peut pas y commencer.",
+"No static frame exists inside r₊.":
+  "Aucun référentiel statique n'existe à l'intérieur de r₊.",
+"Clock":
+  "Horloge",
+"Bending":
+  "Déviation",
+"Energy":
+  "Énergie",
+"In Newton's gravity all clocks agree and light goes straight. Pick another idea to see a graph.":
+  "Dans la gravité de Newton, toutes les horloges sont d'accord et la lumière va tout droit. Choisis une autre idée pour voir un graphique.",
+"distance from the centre, r / M":
+  "distance du centre, r / M",
+"% of a far clock":
+  "% d'une horloge lointaine",
+"At r = {0} M a hovering clock runs at {1}%.":
+  "À r = {0} M, une horloge tenue sur place va à {1} %.",
+"How fast a clock runs when you hover there, compared with one far away. The dot is you.":
+  "Le rythme d'une horloge quand tu restes sur place, comparé à une horloge très loin. Le point, c'est toi.",
+"aim distance, b / M":
+  "distance de visée, b / M",
+"light turns by, degrees":
+  "la lumière tourne de, en degrés",
+"first estimate, 4GM/bc²":
+  "première estimation, 4GM/bc²",
+"b = {0} M: exact {1}, estimate {2}°.":
+  "b = {0} M : exact {1}, estimation {2}°.",
+"Einstein's first estimate works far out. Close in, light turns much more, and then it is caught.":
+  "La première estimation d'Einstein marche bien loin du trou. De près, la lumière tourne beaucoup plus, puis elle est capturée.",
+"Drawn for light going with the spin.":
+  "Tracé pour la lumière qui va dans le sens de la rotation.",
+"energy needed":
+  "énergie nécessaire",
+"throw {0}":
+  "lancer {0}",
+"At r = {0} M at least E = {1} is needed.":
+  "À r = {0} M, il faut au moins E = {1}.",
+"Your throw can only be where its energy is above the barrier. Where the lines meet, it turns back.":
+  "Ton objet ne peut être que là où son énergie dépasse la barrière. Là où les lignes se croisent, il fait demi-tour.",
+"Example for L = 4 M. Throw something to see its own barrier.":
+  "Exemple pour L = 4 M. Lance quelque chose pour voir sa propre barrière.",
+"Go back out":
+  "Ressortir",
+"Try another idea":
+  "Essayer une autre idée",
+"Mission done: {0}. {1}":
+  "Mission réussie : {0}. {1}",
+"{0} of {1} done. They unlock nothing; they just show you the good parts.":
+  "{0} sur {1} réussies. Elles ne débloquent rien, elles te montrent juste les bons moments.",
+"Fly through":
+  "Traverser",
+"Play":
+  "Lecture",
+"Throw":
+  "Lancer",
+"Result":
+  "Résultat",
+"Throw something first, then there is data to save.":
+  "Lance d'abord quelque chose, et il y aura des données à enregistrer.",
+"Show panels":
+  "Afficher",
+"Link copied. It opens this same view.":
+  "Lien copié. Il ouvre exactement cette vue.",
+"The link is in the address bar now. Copy it from there.":
+  "Le lien est maintenant dans la barre d'adresse. Copie-le de là.",
+"The graphics chip stopped the live view. Reload the page to start again.":
+  "La puce graphique a arrêté la vue en direct. Recharge la page pour recommencer.",
+"You are on your way to a black hole. Drag to look around.":
+  "Tu es en route vers un trou noir. Fais glisser pour regarder autour de toi.",
+"You are {0} from a tunnel to another place.":
+  "Tu es à {0} d'un tunnel vers un autre endroit.",
+"You came through the tunnel. It is {0} behind you.":
+  "Tu as traversé le tunnel. Il est à {0} derrière toi.",
+"In front of you is a round window. It shows the stars of a different sky.":
+  "Devant toi, il y a une fenêtre ronde. Elle montre les étoiles d'un autre ciel.",
+"You are inside the black hole, {0} from the centre, and you are falling.":
+  "Tu es dans le trou noir, à {0} du centre, et tu tombes.",
+"It is dark around you. The stars you can still see are behind you, on the way you came.":
+  "Il fait sombre autour de toi. Les étoiles que tu vois encore sont derrière toi, du côté d'où tu viens.",
+"You stand still, {0} from the centre.":
+  "Tu restes sur place, à {0} du centre.",
+"You go around, {0} from the centre.":
+  "Tu tournes autour, à {0} du centre.",
+"You are falling, {0} from the centre.":
+  "Tu tombes, à {0} du centre.",
+"That is {0} times as far as the edge.":
+  "C'est {0} fois plus loin que le bord.",
+"You look straight at the hole: a black, round disk with stars around it.":
+  "Tu regardes droit vers le trou : un disque rond et noir avec des étoiles autour.",
+"The hole is at the side of your view.":
+  "Le trou est sur le côté de ta vue.",
+"The hole is behind you.":
+  "Le trou est derrière toi.",
+"The black disk is {0} degrees wide.":
+  "Le disque noir fait {0} degrés de large.",
+"A flat ring of glowing gas goes around it. The far side of the ring looks bent up over the hole.":
+  "Un anneau plat de gaz brillant l'entoure. Le côté éloigné de l'anneau semble courbé par-dessus le trou.",
+"The left side of the ring is much brighter, because the gas there comes towards you.":
+  "Le côté gauche de l'anneau est bien plus brillant, car le gaz y vient vers toi.",
+
+/* tour.js */
+"{0}, stop {1} of {2}":
+  "{0}, étape {1} sur {2}",
+"End tour":
+  "Quitter",
+"Back":
+  "Retour",
+"Next":
+  "Suivant",
+"Finish":
+  "Terminer",
+"Right! {0}":
+  "Exact ! {0}",
+"Not quite. {0}":
+  "Pas tout à fait. {0}",
+"You made it!":
+  "Tu as réussi !",
+"Next: {0}":
+  "Suite : {0}",
+"Copy link to this tour":
+  "Copier le lien de cette visite",
+"You got {0} of {1} questions right. {2}":
+  "Tu as {0} bonnes réponses sur {1}. {2}",
+"Excellent!":
+  "Excellent !",
+"Well done!":
+  "Bien joué !",
+"Take it again, it is short.":
+  "Recommence, c'est court.",
+"Now try your own ideas: throw light at the hole, make it spin, or watch two of them crash.":
+  "Essaie maintenant tes propres idées : lance de la lumière vers le trou, fais-le tourner, ou regarde une collision entre deux trous.",
+"Link copied":
+  "Lien copié",
+
+/* app2.js */
+"14 September 2015. The first gravitational wave ever measured. It got the Nobel Prize in 2017.":
+  "14 septembre 2015. La première onde gravitationnelle jamais mesurée. Elle a valu le prix Nobel en 2017.",
+"14 January 2025. The clearest signal so far. It was used to test Hawking's law that the total surface of black holes never shrinks.":
+  "14 janvier 2025. Le signal le plus net à ce jour. Il a servi à tester la loi de Hawking : la surface totale des trous noirs ne diminue jamais.",
+"21 May 2019. Very heavy holes, so the sound is very low and very short.":
+  "21 mai 2019. Des trous très lourds, donc le son est très grave et très court.",
+"14 August 2019. A big one and a tiny one. Nobody knows if the small one was a black hole or a neutron star.":
+  "14 août 2019. Un grand et un tout petit. Personne ne sait si le petit était un trou noir ou une étoile à neutrons.",
+"8 June 2017. Two light holes. They need more rounds before they crash, so the sound is longer and higher.":
+  "8 juin 2017. Deux trous légers. Il leur faut plus de tours avant la collision, donc le son est plus long et plus aigu.",
+"Two black holes circle each other. They lose energy as waves in space itself, so they come closer and faster, until they become one.":
+  "Deux trous noirs tournent l'un autour de l'autre. Ils perdent de l'énergie en ondes de l'espace lui-même, donc ils se rapprochent et accélèrent, jusqu'à ne faire qu'un.",
+"The orbit loses energy to gravitational waves. It shrinks faster and faster (inspiral), the horizons join (merger), and the new hole settles down (ringdown).":
+  "L'orbite perd de l'énergie en ondes gravitationnelles. Elle rétrécit de plus en plus vite (spirale), les horizons se rejoignent (fusion), et le nouveau trou se calme (relaxation).",
+"Inspiral: 3.5PN TaylorT4 with aligned spins. Last 600 M, merger and ringdown: IMRPhenomD, which is fitted to numerical relativity, turned back into the time domain. Picture: null geodesics in a superposed, boosted Kerr–Schild metric with retarded positions. It solves Einstein's equations only when the holes are far apart, or after they have become one.":
+  "Spirale : TaylorT4 3,5PN avec rotations alignées. Derniers 600 M, fusion et relaxation : IMRPhenomD, ajusté à la relativité numérique, ramené au domaine temporel. Image : géodésiques nulles dans une métrique de Kerr–Schild superposée et boostée, avec positions retardées. Elle ne résout les équations d'Einstein que quand les trous sont très éloignés, ou une fois qu'ils ne font qu'un.",
+"This is the wave turned into sound. The pitch goes up as the holes circle faster. Scientists call it a chirp.":
+  "Voici l'onde changée en son. Le ton monte quand les trous tournent plus vite. Les scientifiques appellent cela un « chirp », un gazouillis.",
+"The wave frequency is twice the orbit frequency, because the pair looks the same after half a round. For these masses it falls where our ears can hear.":
+  "La fréquence de l'onde est le double de celle de l'orbite, car la paire a le même aspect après un demi-tour. Pour ces masses, elle tombe là où nos oreilles entendent.",
+"h₊ for the (2, ±2) mode, seen face-on, in the detector frame: frequencies are lowered by 1 + z. Higher modes, and spins that wobble, are left out.":
+  "h₊ pour le mode (2, ±2), vu de face, dans le référentiel du détecteur : les fréquences sont abaissées de 1 + z. Les modes supérieurs, et les rotations qui oscillent, ne sont pas pris en compte.",
+"A signal has arrived! Which black holes made it? Move the two masses until your wave (orange) fits the signal (grey).":
+  "Un signal est arrivé ! Quels trous noirs l'ont produit ? Change les deux masses jusqu'à ce que ton onde (orange) suive le signal (gris).",
+"Match your wave to the noisy signal. Heavier holes give a lower, shorter wave. This is how LIGO finds masses.":
+  "Accorde ton onde au signal bruité. Des trous plus lourds donnent une onde plus grave et plus courte. C'est ainsi que LIGO trouve les masses.",
+"Maximise the overlap over m₁ and m₂ (time and phase are maximised for you, white noise from 30 Hz). Notice that the chirp mass ℳ = (m₁m₂)^⅗/(m₁+m₂)^⅕ is found much better than the mass ratio.":
+  "Maximise le recouvrement sur m₁ et m₂ (le temps et la phase sont maximisés pour toi, bruit blanc à partir de 30 Hz). Remarque que la masse de chirp ℳ = (m₁m₂)^⅗/(m₁+m₂)^⅕ est bien mieux déterminée que le rapport des masses.",
+"Time to the crash":
+  "Temps avant la collision",
+"Since the crash":
+  "Depuis la collision",
+"Distance between them":
+  "Distance entre eux",
+"one hole":
+  "un seul trou",
+"Rounds per second":
+  "Tours par seconde",
+"Speed of each":
+  "Vitesse de chacun",
+"Total mass":
+  "Masse totale",
+"{0} Suns":
+  "{0} Soleils",
+"Turned into waves":
+  "Changé en ondes",
+"Pitch on Earth":
+  "Ton sur Terre",
+"Power now":
+  "Puissance actuelle",
+"Strain on Earth":
+  "Déformation sur Terre",
+"Chirp mass":
+  "Masse de chirp",
+"Last hole":
+  "Trou final",
+"Its spin":
+  "Sa rotation",
+"Redshift":
+  "Décalage vers le rouge",
+"Ringdown tone":
+  "Ton de relaxation",
+"Ringdown fades in":
+  "Relaxation, durée",
+"Horizon area, after / before":
+  "Aire des horizons, après / avant",
+"grey: the signal   orange: yours":
+  "gris : le signal   orange : le tien",
+"Stretch of space on Earth, at most {0}":
+  "Étirement de l'espace sur Terre, au plus {0}",
+"The same wave, {0} times higher so you can hear it well.":
+  "La même onde, {0} fois plus aiguë pour que tu l'entendes bien.",
+"Real pitch, real speed: from the first note you can hear to the crash in {0}.":
+  "Vrai ton, vraie vitesse : de la première note audible à la collision en {0}.",
+"Yes, that fits! The real holes had {0} and {1} Suns. The “chirp mass”, which the wave shows best, is {2}. Yours is {3}.":
+  "Oui, ça correspond ! Les vrais trous avaient {0} et {1} Soleils. La « masse de chirp », que l'onde montre le mieux, est {2}. La tienne est {3}.",
+"Different pairs can sound almost the same. Real scientists have this problem too.":
+  "Des paires différentes peuvent avoir presque le même son. Les vrais scientifiques ont aussi ce problème.",
+"Not yet. The signal is lower and shorter than yours. Try heavier holes.":
+  "Pas encore. Le signal est plus grave et plus court que le tien. Essaie des trous plus lourds.",
+"Not yet. The signal is higher and longer than yours. Try lighter holes.":
+  "Pas encore. Le signal est plus aigu et plus long que le tien. Essaie des trous plus légers.",
+"Not yet. You are very close. Change one mass a little.":
+  "Pas encore. Tu es tout près. Change un peu une masse.",
+"Two dark holes bend the starlight behind them. The coloured spiral is the wave they send out.":
+  "Deux trous sombres courbent la lumière des étoiles derrière eux. La spirale colorée est l'onde qu'ils envoient.",
+"Each round sends out two wave crests. Orange stretches space, blue squeezes it.":
+  "Chaque tour envoie deux crêtes d'onde. L'orange étire l'espace, le bleu le resserre.",
+"The sheet is h₊ in the orbital plane at retarded time, drawn without its full 1/r fall-off.":
+  "La nappe montre h₊ dans le plan orbital au temps retardé, dessinée sans toute sa décroissance en 1/r.",
+"They speed up. The end comes very fast now.":
+  "Ils accélèrent. La fin arrive très vite maintenant.",
+"The closer they are, the more energy they lose, and the faster it goes.":
+  "Plus ils sont proches, plus ils perdent d'énergie, et plus cela va vite.",
+"Adiabatic inspiral ends near the last stable orbit; what follows is a plunge.":
+  "La spirale adiabatique s'arrête près de la dernière orbite stable. Ce qui suit est un plongeon.",
+"Crash! {0} Suns of mass just became pure waves.":
+  "Collision ! {0} Soleils de masse viennent de devenir de pures ondes.",
+"The loudest moment: {0} watts, and no light at all.":
+  "Le moment le plus fort : {0} watts, et pas la moindre lumière.",
+"Peak of |h₂₂|. In total {0}% of the mass is radiated.":
+  "Pic de |h₂₂|. Au total, {0} % de la masse est rayonnée.",
+"Now there is only one hole. It shook for a moment, like a bell, and became calm.":
+  "Il n'y a plus qu'un trou. Il a tremblé un instant, comme une cloche, puis s'est calmé.",
+"The new hole rings with one clear tone, set only by its mass and spin.":
+  "Le nouveau trou sonne avec un seul ton clair, fixé seulement par sa masse et sa rotation.",
+"Quasinormal ringing, l = m = 2, n = 0. Its tone and decay together test that the remnant is a Kerr hole.":
+  "Oscillation quasi normale, l = m = 2, n = 0. Son ton et son amortissement testent ensemble si le reste est un trou de Kerr.",
+"{0} from the crash.":
+  "{0} de la collision.",
+"Measured: {0} Suns left after the crash. This program: {1}.":
+  "Mesuré : {0} Soleils restent après la collision. Ce programme : {1}.",
+"Your own pair. Move the sliders and see what changes.":
+  "Ta propre paire. Bouge les curseurs et regarde ce qui change.",
+"{0} billion light years":
+  "{0} milliards d'années-lumière",
+"LIGO's arms are 4 km long. This crash changes each one by at most {0} m. That is about {1} times smaller than a proton.":
+  "Les bras de LIGO font 4 km de long. Cette collision change chacun d'au plus {0} m. C'est environ {1} fois plus petit qu'un proton.",
+"From the side":
+  "De côté",
+"From above":
+  "D'en haut",
+"Close":
+  "De près",
+"One black hole is left: a calm, round, black disk with bent starlight around it. The waves have gone.":
+  "Il reste un seul trou noir : un disque noir, rond et calme, entouré de lumière courbée. Les ondes sont parties.",
+"The two holes have just become one. It still shakes a little, and the last big waves run outwards.":
+  "Les deux trous viennent de ne faire qu'un. Il tremble encore un peu, et les dernières grandes ondes s'éloignent.",
+"You look from above. Two black disks circle each other, {0} km apart, {1} rounds each second. Orange and blue waves run outwards like a spiral.":
+  "Tu regardes d'en haut. Deux disques noirs tournent l'un autour de l'autre, à {0} km de distance, {1} tours par seconde. Des ondes orange et bleues partent en spirale.",
+"You look from the side. Two black disks circle each other, {0} km apart, {1} rounds each second. Each one bends the starlight behind it.":
+  "Tu regardes de côté. Deux disques noirs tournent l'un autour de l'autre, à {0} km de distance, {1} tours par seconde. Chacun courbe la lumière des étoiles derrière lui.",
+
+/* app3.js */
+"The recording could not be loaded. Please reload the page.":
+  "L'enregistrement n'a pas pu être chargé. Recharge la page.",
+"1. Two recordings, 32 seconds":
+  "1. Deux enregistrements, 32 secondes",
+"On 14 September 2015 two giant detectors in the USA recorded this. Somewhere in here, two black holes crash. Can you see where? Click on the place you think it is.":
+  "Le 14 septembre 2015, deux détecteurs géants aux États-Unis ont enregistré ceci. Quelque part ici, deux trous noirs entrent en collision. Vois-tu où ? Clique à l'endroit que tu imagines.",
+"This is the raw strain: how much each 4 km arm is stretched, divided by its length. Slow shaking of the ground hides everything else. Click where you think the crash is.":
+  "Voici la déformation brute : l'étirement de chaque bras de 4 km, divisé par sa longueur. Les lents tremblements du sol cachent tout le reste. Clique là où tu penses que se trouve la collision.",
+"Strain h(t) at 4096 Hz from Hanford (H1) and Livingston (L1), GPS 1126259447 to 1126259479. The signal has a peak strain near 10⁻²¹, far below the low-frequency noise you see. Click on your guess.":
+  "Déformation h(t) à 4096 Hz de Hanford (H1) et Livingston (L1), GPS 1126259447 à 1126259479. Le signal a un pic proche de 10⁻²¹, bien en dessous du bruit de basse fréquence que tu vois. Clique sur ta réponse.",
+"2. Cut the rumble and the hiss":
+  "2. Couper le grondement et le souffle",
+"Most of the noise is very low, like a truck outside, or very high, like a hiss. Cut both away, and look at the middle.":
+  "La plus grande partie du bruit est très grave, comme un camion dehors, ou très aiguë, comme un souffle. Coupe les deux et regarde le milieu.",
+"Each detector is loud at low tones (moving ground) and at high tones (light itself is grainy). The crash lies between about 35 and 350 hertz. Keep only that part. The sharp spikes below are power lines and vibrating wires.":
+  "Chaque détecteur est bruyant dans les graves (le sol bouge) et dans les aigus (la lumière elle-même est granuleuse). La collision se trouve entre environ 35 et 350 hertz. Garde seulement cette partie. Les pics étroits en bas sont le réseau électrique et des fils qui vibrent.",
+"A band-pass in the frequency domain. The lower graph is the amplitude spectral density, a median of 4 s Hann windows with half overlap. Seismic and thermal noise dominate below 40 Hz, shot noise above 200 Hz. The lines are mains power (60 Hz), calibration and suspension modes.":
+  "Un filtre passe-bande dans le domaine des fréquences. Le graphique du bas est la densité spectrale d'amplitude, une médiane de fenêtres de Hann de 4 s à demi superposées. Le bruit sismique et thermique domine sous 40 Hz, le bruit de grenaille au-dessus de 200 Hz. Les raies sont le secteur (60 Hz), l'étalonnage et les modes de suspension.",
+"3. Make every tone equally loud":
+  "3. Rendre tous les tons aussi forts",
+"Some tones hum all the time. Turn those down, so that every tone of the noise is equally loud. Then something appears: a tone that goes up fast. That is two black holes crashing!":
+  "Certains tons bourdonnent tout le temps. Baisse-les, pour que chaque ton du bruit soit aussi fort. Alors quelque chose apparaît : un ton qui monte vite. Ce sont deux trous noirs en collision !",
+"Divide every tone by its usual loudness. This is called whitening. What stands out now is not usual. The lower picture shows time from left to right and tone from low to high: the famous chirp.":
+  "Divise chaque ton par sa force habituelle. On appelle cela le blanchiment. Ce qui ressort maintenant n'est pas habituel. L'image du bas montre le temps de gauche à droite et le ton de grave à aigu : le célèbre chirp.",
+"Whitening: d̃(f)/√(Sₙ(f)·fs/2), so stationary noise gets unit variance per sample. The lower picture is a constant-Q transform with Q = 8. The track rises from 35 to 250 Hz in 0.2 s.":
+  "Blanchiment : d̃(f)/√(Sₙ(f)·fs/2), donc un bruit stationnaire a une variance unité par échantillon. L'image du bas est une transformée à Q constant avec Q = 8. La trace monte de 35 à 250 Hz en 0,2 s.",
+"4. Is it real? Ask the other detector":
+  "4. Est-ce vrai ? Demande à l'autre détecteur",
+"A truck can shake one detector, but not two that are 3,000 km apart. Move the orange line until it fits the blue one. The detectors are turned differently, so one must be flipped.":
+  "Un camion peut secouer un détecteur, mais pas deux séparés de 3 000 km. Déplace la ligne orange jusqu'à ce qu'elle suive la bleue. Les détecteurs sont orientés différemment, donc il faut en retourner un.",
+"The wave travels with the speed of light, so it can't arrive more than 10 milliseconds later at the other detector. Find the delay that fits best. It tells you the direction the wave came from.":
+  "L'onde voyage à la vitesse de la lumière, donc elle ne peut pas arriver plus de 10 millisecondes plus tard à l'autre détecteur. Trouve le meilleur décalage. Il te dit d'où venait l'onde.",
+"Maximise the correlation over the delay Δt. With a baseline of 3,002 km, cos θ = cΔt/D gives a ring on the sky. The sign flip comes from the different orientation of the arms.":
+  "Maximise la corrélation sur le décalage Δt. Avec une base de 3 002 km, cos θ = cΔt/D donne un anneau dans le ciel. Le changement de signe vient de l'orientation différente des bras.",
+"5. Weigh the black holes":
+  "5. Peser les trous noirs",
+"The white line is the wave that Einstein's equations predict. Change the two masses until it fits the recording. The number shows how clearly it fits: bigger is better.":
+  "La ligne blanche est l'onde prédite par les équations d'Einstein. Change les deux masses jusqu'à ce qu'elle suive l'enregistrement. Le nombre dit à quel point l'accord est net : plus il est grand, mieux c'est.",
+"Heavy holes give a lower and shorter wave. Slide the masses and make the number as large as you can. This is how LIGO weighs black holes that nobody can see.":
+  "Des trous lourds donnent une onde plus grave et plus courte. Bouge les masses et rends le nombre le plus grand possible. C'est ainsi que LIGO pèse des trous noirs que personne ne peut voir.",
+"A matched filter: ρ² = |4∫ d̃ h̃*/Sₙ df|² / (4∫|h̃|²/Sₙ df), maximised over time and phase, both detectors added in squares. Template: IMRPhenomD without spin, source masses at 470 Mpc (1 + z = 1.10).":
+  "Un filtre adapté : ρ² = |4∫ d̃ h̃*/Sₙ df|² / (4∫|h̃|²/Sₙ df), maximisé sur le temps et la phase, les deux détecteurs ajoutés en carrés. Modèle : IMRPhenomD sans rotation, masses à la source à 470 Mpc (1 + z = 1,10).",
+"Graph of the first recording: a thick band of noise. No crash can be seen. Use the left and right arrow keys to guess where it is.":
+  "Graphique du premier enregistrement : une épaisse bande de bruit. Aucune collision visible. Utilise les flèches gauche et droite pour deviner où elle est.",
+"Graph of the second recording: noise as well. Use the left and right arrow keys to guess.":
+  "Graphique du deuxième enregistrement : du bruit aussi. Utilise les flèches gauche et droite pour deviner.",
+"Graph of both recordings after the cut. With 35 to 350 hertz, a hum is left that still hides the crash.":
+  "Graphique des deux enregistrements après le filtre. Avec 35 à 350 hertz, il reste un bourdonnement qui cache encore la collision.",
+"Graph of the noise: loud at low tones, quiet around 200 hertz, louder again above, with sharp spikes.":
+  "Graphique du bruit : fort dans les graves, calme autour de 200 hertz, plus fort de nouveau au-dessus, avec des pics étroits.",
+"Graph of both recordings. With every tone equally loud, both show the same short wave just before zero seconds.":
+  "Graphique des deux enregistrements. Quand tous les tons sont aussi forts, les deux montrent la même onde courte juste avant zéro seconde.",
+"Picture of tone and time. A bright line curves up from 35 to 250 hertz within 0.2 seconds, in both detectors.":
+  "Image du ton et du temps. Une ligne brillante monte en courbe de 35 à 250 hertz en 0,2 seconde, dans les deux détecteurs.",
+"Graph of the two waves on top of each other. They fit when Hanford is moved about 7 milliseconds and turned upside down.":
+  "Graphique des deux ondes superposées. Elles correspondent quand Hanford est décalé d'environ 7 millisecondes et retourné.",
+"Curve of how alike they are. It is highest near 7 milliseconds.":
+  "Courbe de leur ressemblance. Elle est la plus haute près de 7 millisecondes.",
+"Graph of the Hanford recording with your computed wave on top.":
+  "Graphique de l'enregistrement de Hanford avec ton onde calculée par-dessus.",
+"Graph of the Livingston recording with your computed wave on top.":
+  "Graphique de l'enregistrement de Livingston avec ton onde calculée par-dessus.",
+"the crash":
+  "la collision",
+"your guess":
+  "ta réponse",
+"Livingston":
+  "Livingston",
+"Hanford":
+  "Hanford",
+"stretch of space, × 10⁻²¹":
+  "étirement de l'espace, × 10⁻²¹",
+"strength, noise = 1":
+  "force, bruit = 1",
+"How loud the noise is at every tone. The light band is what you keep.":
+  "La force du bruit pour chaque ton. La bande claire est ce que tu gardes.",
+"Time from left to right, tone from low to high. Bright means loud.":
+  "Le temps de gauche à droite, le ton de grave à aigu. Clair veut dire fort.",
+"Hanford, moved":
+  "Hanford, décalé",
+"How alike they are, for every shift in time":
+  "Leur ressemblance, pour chaque décalage dans le temps",
+"computed wave":
+  "onde calculée",
+"Yes! The wave reached Livingston {0} ms before Hanford. LIGO's own answer is about 6.9 ms. Light needs 10 ms for that way, so the wave came in at an angle of about {1}° to the line between them.":
+  "Oui ! L'onde est arrivée à Livingston {0} ms avant Hanford. La réponse de LIGO est d'environ 6,9 ms. La lumière met 10 ms pour ce trajet, donc l'onde est arrivée avec un angle d'environ {1}° par rapport à la ligne entre les deux.",
+"Not yet. Look at the peaks: when one goes up, the other goes down. What if you turn one over?":
+  "Pas encore. Regarde les pics : quand l'un monte, l'autre descend. Et si tu en retournais un ?",
+"Not yet. Move it until the peaks lie on top of each other. The curve below helps you.":
+  "Pas encore. Déplace-la jusqu'à ce que les pics se superposent. La courbe du bas t'aide.",
+"Yes, you weighed two black holes! LIGO's official answer is 34.6 and 30.0 Suns. After your crash, {0} Suns are left, and {1} Suns became pure waves. Several pairs fit almost as well, so LIGO always gives a range.":
+  "Oui, tu as pesé deux trous noirs ! La réponse officielle de LIGO est 34,6 et 30,0 Soleils. Après ta collision, il reste {0} Soleils, et {1} Soleils sont devenus de pures ondes. Plusieurs paires conviennent presque aussi bien, donc LIGO donne toujours un intervalle.",
+"Close, but the two holes should be more alike.":
+  "Presque, mais les deux trous devraient se ressembler davantage.",
+"Not yet. Your wave is too high and too long: your holes are too light.":
+  "Pas encore. Ton onde est trop aiguë et trop longue : tes trous sont trop légers.",
+"Not yet. Your wave is too low and too short: your holes are too heavy.":
+  "Pas encore. Ton onde est trop grave et trop courte : tes trous sont trop lourds.",
+"Very close! Try to make the two holes more alike.":
+  "Tout près ! Essaie de rendre les deux trous plus semblables.",
+"Not yet. The total is about right, but the two holes should be more alike.":
+  "Pas encore. Le total est à peu près juste, mais les deux trous devraient se ressembler davantage.",
+"The computed wave. Left ear: Hanford. Right ear: Livingston.":
+  "L'onde calculée. Oreille gauche : Hanford. Oreille droite : Livingston.",
+"You hear only noise. The crash is in there, 1.6 seconds after the start.":
+  "Tu n'entends que du bruit. La collision est là, 1,6 seconde après le début.",
+"Listen for a short “whoop” after 1.6 seconds. Left ear: Hanford. Right ear: Livingston.":
+  "Écoute un court « woup » après 1,6 seconde. Oreille gauche : Hanford. Oreille droite : Livingston.",
+"Wow, you hit it! But was that luck? Next, make it visible.":
+  "Waouh, tu l'as trouvée ! Mais était-ce de la chance ? À l'étape suivante, rends-la visible.",
+"The crash is {0} seconds away from your guess. Nobody can see it here: the noise is hundreds of times stronger. Next, clean it.":
+  "La collision est à {0} secondes de ta réponse. Personne ne peut la voir ici : le bruit est des centaines de fois plus fort. À l'étape suivante, nettoie-le.",
+
+/* app.js */
+"AU":
+  "ua",
+"years":
+  "ans",
+"days":
+  "jours",
+"light":
+  "lumière",
+"matter":
+  "matière",
+"caught":
+  "capturée",
+"escaped":
+  "échappé",
+"flying":
+  "en vol",
+"exact":
+  "exact",
+"barrier":
+  "barrière",
+"closest":
+  "au plus près",
+"none":
+  "aucun",
+"impossible":
+  "impossible",
+"ergosphere":
+  "ergosphère",
+
+/* photo.html, app4.js, and the wormhole */
+"Photo":
+  "Photo",
+"Go to the other side":
+  "Aller de l'autre côté",
+"Take a photo of a black hole":
+  "Prends un trou noir en photo",
+"Take the photo that shocked the world in 2019: with a telescope as big as the Earth, measure the ring, and weigh the black hole.":
+  "Prends la photo qui a stupéfié le monde en 2019 : avec un télescope grand comme la Terre, mesure l'anneau et pèse le trou noir.",
+"Take the photo":
+  "Prends la photo",
+"Size of the telescope":
+  "Taille du télescope",
+"Smallest thing it can show":
+  "Plus petit détail visible",
+"Width of your circle":
+  "Largeur de ton cercle",
+"Write it down":
+  "Note-le",
+"Start over":
+  "Recommencer",
+"Your average":
+  "Ta moyenne",
+"Width of the ring, in gravity lengths":
+  "Largeur de l'anneau, en longueurs de gravité",
+"Your black hole":
+  "Ton trou noir",
+"The camera is open for":
+  "L'appareil reste ouvert",
+"Film A":
+  "Film A",
+"Film B":
+  "Film B",
+"Take a new photo":
+  "Prendre une autre photo",
+"Save the photo":
+  "Enregistrer la photo",
+"The pictures here are computed. See the real photos:":
+  "Ces images sont calculées. Voir les vraies photos :",
+"our galaxy, 2022":
+  "notre galaxie, 2022",
+"Camera":
+  "Appareil photo",
+"Throw something through the wormhole":
+  "Lance quelque chose à travers le trou de ver",
+"Choose “Wormhole” in Ideas, open Lab, look at the round window and throw.":
+  "Choisis « Trou de ver » dans Idées, ouvre Labo, regarde la fenêtre ronde et lance.",
+"It went in on our side and came out in another place. Nothing pulled it: it just flew straight on.":
+  "C'est entré de notre côté et ressorti ailleurs. Rien ne l'a attiré : ça a simplement continué tout droit.",
+"Turn light with an empty tunnel":
+  "Dévie la lumière avec un tunnel vide",
+"Throw light just beside the window of the wormhole. It must turn more than 90° and stay on our side.":
+  "Lance de la lumière juste à côté de la fenêtre du trou de ver. Elle doit tourner de plus de 90° et rester de notre côté.",
+"A ray goes through when it is aimed closer than the throat size b, and misses when it is aimed wider. Close to that limit it goes around many times.":
+  "Un rayon passe s'il vise plus près que la taille b de la gorge, et rate s'il vise plus loin. Tout près de cette limite, il fait plusieurs tours.",
+"went through":
+  "est passé",
+"missed, turned {0}":
+  "raté, dévié de {0}",
+"missed the tunnel":
+  "a raté le tunnel",
+"For teachers":
+  "Pour les enseignants (en anglais)",
+"misses":
+  "rate",
+"goes through":
+  "passe",
+"Aimed at {0} M: goes through and turns {1}.":
+  "Visé à {0} M : passe et tourne de {1}.",
+"Aimed at {0} M: misses and turns {1}.":
+  "Visé à {0} M : rate et tourne de {1}.",
+"What is aimed closer than the throat, {0} M, goes through. The dot is your last throw.":
+  "Ce qui vise plus près que la gorge, {0} M, passe. Le point est ton dernier lancer.",
+"Look at the round window and throw. In the middle it goes through. Turn your head a little, and it misses.":
+  "Regarde la fenêtre ronde et lance. Au milieu, ça passe. Tourne un peu la tête, et c'est raté.",
+"You are on the other side now. The window shows the place you came from.":
+  "Tu es de l'autre côté. La fenêtre montre l'endroit d'où tu viens.",
+"You are back on our side.":
+  "Tu es revenu de notre côté.",
+"Take its photo":
+  "Prends-le en photo",
+"1. A telescope as big as the Earth":
+  "1. Un télescope grand comme la Terre",
+"This black hole is so far away that it looks as small as an orange on the Moon. A small telescope only sees a blurry spot. Make the telescope bigger until you see the dark middle.":
+  "Ce trou noir est si loin qu'il paraît aussi petit qu'une orange sur la Lune. Un petit télescope ne voit qu'une tache floue. Agrandis le télescope jusqu'à voir le centre sombre.",
+"A telescope of size D blurs everything smaller than about λ/D. The radio waves here are 1.3 mm long. Scientists joined eight telescopes around the world to act like one as big as the Earth. How big must it be before you see the dark middle?":
+  "Un télescope de taille D brouille tout ce qui est plus petit qu'environ λ/D. Ici, les ondes radio mesurent 1,3 mm. Des scientifiques ont relié huit télescopes dans le monde pour qu'ils agissent comme un seul, grand comme la Terre. Quelle taille faut-il pour voir le centre sombre ?",
+"Resolution θ ≈ λ/D at λ = 1.3 mm (230 GHz). Each pair of telescopes measures one Fourier component of the sky at u = b/λ. For a thin ring of diameter d the visibility is J₀(πdu), with its first null at u = 0.77/d. Find the dish that shows the shadow.":
+  "Résolution θ ≈ λ/D à λ = 1,3 mm (230 GHz). Chaque paire de télescopes mesure une composante de Fourier du ciel à u = b/λ. Pour un anneau mince de diamètre d, la visibilité est J₀(πdu), avec un premier zéro à u = 0,77/d. Trouve l'antenne qui montre l'ombre.",
+"2. Measure the ring":
+  "2. Mesure l'anneau",
+"Make the circle fit the brightest part of the ring. Then press “Write it down”. You get a new photo each time. Measure at least three.":
+  "Ajuste le cercle sur la partie la plus brillante de l'anneau. Appuie ensuite sur « Note-le ». Tu reçois une nouvelle photo à chaque fois. Mesures-en au moins trois.",
+"Fit the circle to the brightest part of the ring and write it down. Every new photo has different noise, so your answers will differ a little. That is why scientists never measure only once.":
+  "Ajuste le cercle sur la partie la plus brillante de l'anneau et note-le. Chaque photo a un bruit différent, donc tes réponses varieront un peu. C'est pourquoi les scientifiques ne mesurent jamais une seule fois.",
+"Fit the circle to the ridge of the ring. Noise is redrawn for each photo. The spread of your values estimates the random error; the average of n values has an error √n times smaller. The bias from the blur stays.":
+  "Ajuste le cercle sur la crête de l'anneau. Le bruit est retiré au sort à chaque photo. La dispersion de tes valeurs estime l'erreur aléatoire ; la moyenne de n valeurs a une erreur √n fois plus petite. Le biais dû au flou reste.",
+"3. Weigh it":
+  "3. Pèse-le",
+"A heavier black hole makes a bigger ring. Einstein's theory says how big: from the middle to the ring it is 5.2 gravity lengths. How wide is the whole ring, from side to side?":
+  "Un trou noir plus lourd fait un plus grand anneau. La théorie d'Einstein dit sa taille : du centre à l'anneau, il y a 5,2 longueurs de gravité. Quelle est la largeur de tout l'anneau, d'un bord à l'autre ?",
+"The edge of the shadow is √27 = 5.2 times GM/c² from the middle. GM/c² is the gravity length: 1.48 km for our Sun, and it grows with the mass. Set the width of the whole ring and read off the mass.":
+  "Le bord de l'ombre est à √27 = 5,2 fois GM/c² du centre. GM/c² est la longueur de gravité : 1,48 km pour notre Soleil, et elle grandit avec la masse. Règle la largeur de tout l'anneau et lis la masse.",
+"Critical impact parameter b = √27 GM/c² for a hole without spin, so θ = 2√27 GM/(c²D). The bright ring need not lie exactly there: the 2019 team calibrated it with simulations and used about 11 GM/(c²D) for the diameter. Start with the shadow itself.":
+  "Paramètre d'impact critique b = √27 GM/c² pour un trou sans rotation, donc θ = 2√27 GM/(c²D). L'anneau brillant n'est pas forcément exactement là : l'équipe de 2019 l'a calibré avec des simulations et a pris environ 11 GM/(c²D) pour le diamètre. Commence par l'ombre elle-même.",
+"4. Our own black hole moves":
+  "4. Notre propre trou noir bouge",
+"Our own galaxy has a black hole too. It is much smaller, so the gas runs around it much faster. Open the camera longer and watch. Which photo gets smeared?":
+  "Notre galaxie a aussi un trou noir. Il est bien plus petit, donc le gaz en fait le tour bien plus vite. Laisse l'appareil ouvert plus longtemps et regarde. Quelle photo devient floue ?",
+"Gas near a black hole moves at up to half the speed of light. The time for one round grows with the mass. The hole in M87 is 1,500 times heavier than ours, so everything takes 1,500 times longer there.":
+  "Le gaz près d'un trou noir va jusqu'à la moitié de la vitesse de la lumière. La durée d'un tour grandit avec la masse. Le trou de M87 est 1 500 fois plus lourd que le nôtre, donc tout y prend 1 500 fois plus de temps.",
+"One orbit at r = 6 GM/c² takes 2π·6^1.5 GM/c³: about 33 minutes for Sagittarius A* and 34 days for M87*. A night of observing is a still for one and many rounds for the other. The source changes while the Earth turns, which breaks the usual aperture synthesis.":
+  "Une orbite à r = 6 GM/c² dure 2π·6^1,5 GM/c³ : environ 33 minutes pour Sagittarius A* et 34 jours pour M87*. Une nuit d'observation est une image fixe pour l'un et de nombreux tours pour l'autre. La source change pendant que la Terre tourne, ce qui met en défaut la synthèse d'ouverture habituelle.",
+"5. Which one is ours?":
+  "5. Lequel est le nôtre ?",
+"Here are two films. Each film has three photos, taken 8 minutes apart. One shows the giant in M87, the other shows the hole in our own galaxy. Which film shows ours?":
+  "Voici deux films. Chaque film a trois photos, prises à 8 minutes d'intervalle. L'un montre le géant de M87, l'autre le trou de notre galaxie. Quel film montre le nôtre ?",
+"Two films of three photos each, 8 minutes apart. Use what you know about how fast the gas goes around. Which film shows Sagittarius A*, the hole in our own galaxy?":
+  "Deux films de trois photos, à 8 minutes d'intervalle. Sers-toi de ce que tu sais sur la vitesse du gaz. Quel film montre Sagittarius A*, le trou de notre galaxie ?",
+"Two sequences with a cadence of 8 minutes, about a quarter of an orbit at r = 6 for one of them. Which one is Sagittarius A*?":
+  "Deux séquences avec une image toutes les 8 minutes, soit environ un quart d'orbite à r = 6 pour l'une d'elles. Laquelle est Sagittarius A* ?",
+"{0} µas":
+  "{0} µas",
+"{0} min":
+  "{0} min",
+"{0} billion Suns":
+  "{0} milliards de Soleils",
+"M87, 6.5 billion Suns":
+  "M87, 6,5 milliards de Soleils",
+"size of the Earth":
+  "taille de la Terre",
+"the 2019 team":
+  "l'équipe de 2019",
+"your average":
+  "ta moyenne",
+"Your photo":
+  "Ta photo",
+"What is really there":
+  "Ce qu'il y a vraiment",
+"How strongly two telescopes see the ring together, by the distance between them":
+  "Force du signal de l'anneau pour deux télescopes, selon la distance entre eux",
+"Your photo. Drag on it to change the circle.":
+  "Ta photo. Fais glisser dessus pour changer le cercle.",
+"Your photo and your circle":
+  "Ta photo et ton cercle",
+"Your measurements, in µas":
+  "Tes mesures, en µas",
+"Mass from each of your measurements, in billions of Suns":
+  "Masse d'après chacune de tes mesures, en milliards de Soleils",
+"Our galaxy, 4.3 million Suns":
+  "Notre galaxie, 4,3 millions de Soleils",
+"Your photo: one blurry spot. No dark middle can be seen.":
+  "Ta photo : une tache floue. On ne voit pas de centre sombre.",
+"Your photo: a blurry ring with a dark middle. The lower side is brighter.":
+  "Ta photo : un anneau flou au centre sombre. Le bas est plus brillant.",
+"The sharp picture: a thin, bright ring around a black middle. The lower side is brighter.":
+  "L'image nette : un anneau mince et brillant autour d'un centre noir. Le bas est plus brillant.",
+"Your photo: a blurry ring with your blue circle on it. Use the left and right arrow keys to change the circle.":
+  "Ta photo : un anneau flou avec ton cercle bleu dessus. Utilise les flèches gauche et droite pour changer le cercle.",
+"Graph of your measurements, with a band for the 2019 team: 39 to 45.":
+  "Graphique de tes mesures, avec une bande pour l'équipe de 2019 : de 39 à 45.",
+"Your photo: a blurry ring with your blue circle on it.":
+  "Ta photo : un anneau flou avec ton cercle bleu dessus.",
+"Graph of the masses from your measurements, with a band for the 2019 team: 5.8 to 7.2 billion Suns.":
+  "Graphique des masses d'après tes mesures, avec une bande pour l'équipe de 2019 : de 5,8 à 7,2 milliards de Soleils.",
+"Photo of M87: a ring with a bright spot. It does not change when the camera is open longer.":
+  "Photo de M87 : un anneau avec une tache brillante. Elle ne change pas quand l'appareil reste ouvert plus longtemps.",
+"Photo of our own black hole: the bright spot is smeared around the ring.":
+  "Photo de notre propre trou noir : la tache brillante est étalée autour de l'anneau.",
+"Photo of our own black hole: a ring with a bright spot.":
+  "Photo de notre propre trou noir : un anneau avec une tache brillante.",
+"Film: in three photos, the bright spot moves around the ring.":
+  "Film : en trois photos, la tache brillante se déplace autour de l'anneau.",
+"Film: the three photos look the same.":
+  "Film : les trois photos se ressemblent.",
+"{0} km, the Earth":
+  "{0} km, la Terre",
+"Your ring is {0} wide.":
+  "Ton anneau mesure {0} de large.",
+"Divided by {0}, one gravity length is {1}.":
+  "Divisé par {0}, une longueur de gravité vaut {1}.",
+"At a distance of 55 million light years, that is {0} billion km.":
+  "À une distance de 55 millions d'années-lumière, cela fait {0} milliards de km.",
+"The Sun's gravity length is 1.48 km. So this is {0}.":
+  "La longueur de gravité du Soleil est de 1,48 km. Cela fait donc {0}.",
+"{0} rounds":
+  "{0} tours",
+"The gas in M87 turns by":
+  "Le gaz de M87 tourne de",
+"The gas in our galaxy turns by":
+  "Le gaz de notre galaxie tourne de",
+"New films":
+  "Nouveaux films",
+"Graph: the signal of two telescopes falls as they stand further apart, is lowest near 5,000 km, and then rises again. That bounce shows that it is a ring.":
+  "Graphique : le signal de deux télescopes baisse quand ils s'éloignent, est au plus bas vers 5 000 km, puis remonte. Ce rebond montre que c'est un anneau.",
+"Not yet. It is still one blurry spot. Make the telescope bigger.":
+  "Pas encore. C'est toujours une tache floue. Agrandis le télescope.",
+"Yes, a clear ring! But this telescope is bigger than the Earth. Part of it must be in space. Can you do it with the Earth only?":
+  "Oui, un anneau bien net ! Mais ce télescope est plus grand que la Terre. Une partie doit être dans l'espace. Peux-tu y arriver avec la Terre seule ?",
+"Yes, there is the dark middle! You need about {0} km. No single dish can be that big, so scientists joined telescopes from Hawaii to Spain and Chile.":
+  "Oui, voilà le centre sombre ! Il faut environ {0} km. Aucune antenne ne peut être aussi grande, alors les scientifiques ont relié des télescopes d'Hawaï à l'Espagne et au Chili.",
+"Measure at least three photos first. You have {0}.":
+  "Mesure d'abord au moins trois photos. Tu en as {0}.",
+"Well measured! Your average is {0}, and your answers differ by up to {1}. The ring in our computed picture is about 39 µas wide. The 2019 team measured 42 ± 3 µas in the real one.":
+  "Bien mesuré ! Ta moyenne est de {0}, et tes réponses diffèrent d'au plus {1}. L'anneau de notre image calculée mesure environ 39 µas. L'équipe de 2019 a mesuré 42 ± 3 µas sur la vraie.",
+"Not yet. Your circle is too small. It should lie on the brightest part, not on the inner edge.":
+  "Pas encore. Ton cercle est trop petit. Il doit être sur la partie la plus brillante, pas sur le bord intérieur.",
+"Not yet. Your circle is too big. It should lie on the brightest part, not on the outer edge.":
+  "Pas encore. Ton cercle est trop grand. Il doit être sur la partie la plus brillante, pas sur le bord extérieur.",
+"Almost. 5.2 is only from the middle to the ring. How wide is it from side to side?":
+  "Presque. 5,2, c'est seulement du centre à l'anneau. Quelle est sa largeur d'un bord à l'autre ?",
+"Not yet. From the middle to the ring is 5.2. How wide is it from side to side?":
+  "Pas encore. Du centre à l'anneau, il y a 5,2. Quelle est sa largeur d'un bord à l'autre ?",
+"You weighed a black hole from a photo: {0}! The 2019 team found 6.5 ± 0.7 billion. The black hole in our own galaxy weighs 1,500 times less.":
+  "Tu as pesé un trou noir à partir d'une photo : {0} ! L'équipe de 2019 a trouvé 6,5 ± 0,7 milliards. Le trou noir de notre galaxie pèse 1 500 fois moins.",
+"The sum is right, but your ring is not. Go back one step and measure again.":
+  "Le calcul est bon, mais pas ton anneau. Reviens d'une étape et mesure encore.",
+"Right! In that film the bright spot moves. The gas needs only half an hour for one round. In M87 it needs a month, so nothing changes in 16 minutes.":
+  "Bravo ! Dans ce film, la tache brillante bouge. Le gaz fait un tour en une demi-heure seulement. Dans M87, il lui faut un mois, donc rien ne change en 16 minutes.",
+"Not that one. Look at the bright spot: in one film it stays, in the other it moves. Small holes are fast.":
+  "Pas celui-là. Regarde la tache brillante : dans un film elle reste, dans l'autre elle bouge. Les petits trous sont rapides.",
+"Written down: {0}. Here is a new photo.":
+  "Noté : {0}. Voici une nouvelle photo.",
+
+/* class mode: tasks.js, class.js */
+"Tasks":
+  "Exercices",
+"Results":
+  "Résultats",
+"Your clock":
+  "Ton horloge",
+"Time does not run the same everywhere. Go close to the edge of the black hole and look at your clock.":
+  "Le temps ne passe pas partout à la même vitesse. Va tout près du bord du trou noir et regarde ton horloge.",
+"What does your clock run at, just above the edge?":
+  "À quelle vitesse va ton horloge, juste au-dessus du bord ?",
+"Press “Just above the edge”, wait until you are there, and read the big number.":
+  "Appuie sur « Juste au-dessus du bord », attends d'être arrivé, puis lis le grand nombre.",
+"About 13%":
+  "Environ 13 %",
+"Half speed":
+  "Deux fois moins vite",
+"Now find the place where your clock runs at exactly half speed: 50%.":
+  "Trouve maintenant l'endroit où ton horloge va exactement deux fois moins vite : 50 %.",
+"Move closer or away until your clock shows 50%, and stay there.":
+  "Approche-toi ou éloigne-toi jusqu'à ce que ton horloge montre 50 %, et reste là.",
+"Hold the button down to move faster. Tap it for small steps near the end.":
+  "Garde le bouton appuyé pour aller plus vite. À la fin, appuie brièvement pour avancer par petits pas.",
+"1.33 times as far as the edge":
+  "1,33 fois plus loin que le bord",
+"Coming home":
+  "Le retour",
+"You stay at this place for 3 years on your own clock. It runs at half speed. Then you fly home.":
+  "Tu restes ici pendant 3 ans sur ta propre horloge. Elle va deux fois moins vite. Puis tu rentres chez toi.",
+"How many years have passed at home?":
+  "Combien d'années ont passé chez toi ?",
+"At home the clocks run twice as fast as yours.":
+  "Chez toi, les horloges vont deux fois plus vite que la tienne.",
+"6 years":
+  "6 ans",
+"The bright side":
+  "Le côté brillant",
+"Hot gas races around the hole. Look at both sides of it.":
+  "Du gaz chaud tourne très vite autour du trou. Regarde les deux côtés.",
+"Which side is brighter, and why?":
+  "Quel côté est le plus brillant, et pourquoi ?",
+"Think of a fast car: it matters if it comes towards you or drives away.":
+  "Pense à une voiture rapide : ce n'est pas pareil si elle vient vers toi ou si elle s'éloigne.",
+"The left side: the gas there comes towards you, and that makes its light stronger":
+  "Le côté gauche : le gaz y vient vers toi, et cela rend sa lumière plus forte",
+"The left side, because the gas there comes towards me":
+  "Le côté gauche, parce que le gaz y vient vers moi",
+"The right side, because it is closer to me":
+  "Le côté droit, parce qu'il est plus près de moi",
+"Both are the same":
+  "Les deux sont pareils",
+"Throw light":
+  "Lancer de la lumière",
+"Throw light at the hole. In the middle it gets caught. Turn a little and try again.":
+  "Lance de la lumière vers le trou. Au milieu, elle est capturée. Tourne un peu et réessaie.",
+"Throw light that passes close to the hole, gets bent, and still gets away.":
+  "Lance de la lumière qui passe près du trou, est déviée et s'échappe quand même.",
+"Put the cross just outside the black disk, then throw.":
+  "Place la croix juste à côté du disque noir, puis lance.",
+"Light that passes just outside the black disk is bent, but gets away":
+  "La lumière qui passe juste à côté du disque noir est déviée, mais s'échappe",
+"Fall in":
+  "Tomber dedans",
+"Switch off your rocket. Watch the stars, and the number that shows how far you are from the edge.":
+  "Éteins ta fusée. Regarde les étoiles, et le nombre qui montre à quelle distance du bord tu es.",
+"Fall through the edge. What do you notice there?":
+  "Tombe à travers le bord. Que remarques-tu à cet endroit ?",
+"Press “Fall” and wait. At 1× you are at the edge.":
+  "Appuie sur « Tomber » et attends. À 1×, tu es au bord.",
+"Nothing special happens at the edge. You just can't get out any more":
+  "Il ne se passe rien de spécial au bord. Simplement, tu ne peux plus sortir",
+"Your turn":
+  "À toi",
+"You have been closer to a black hole than any human.":
+  "Tu es allé plus près d'un trou noir que n'importe quel humain.",
+"What surprised you most? Write one sentence, or a question you still have.":
+  "Qu'est-ce qui t'a le plus surpris ? Écris une phrase, ou une question que tu te poses encore.",
+"Your own words":
+  "Tes propres mots",
+"Where is the edge?":
+  "Où est le bord ?",
+"This black hole has the mass of 4.3 million Suns. Use G = 6.67 × 10⁻¹¹ N m²/kg², c = 3.00 × 10⁸ m/s and 1.99 × 10³⁰ kg for the Sun.":
+  "Ce trou noir a la masse de 4,3 millions de soleils. Utilise G = 6,67 × 10⁻¹¹ N m²/kg², c = 3,00 × 10⁸ m/s et 1,99 × 10³⁰ kg pour le Soleil.",
+"How far is the edge from the centre?":
+  "À quelle distance du centre se trouve le bord ?",
+"First the mass in kg: 8.56 × 10³⁶. The answer comes in metres. One million km is 10⁹ m.":
+  "D'abord la masse en kg : 8,56 × 10³⁶. Le résultat est en mètres. Un million de km, c'est 10⁹ m.",
+"12.7 million km":
+  "12,7 millions de km",
+"The slow clock":
+  "L'horloge lente",
+"When you hover at distance r, your clock runs this many times as fast as one far away. R is the edge.":
+  "Quand tu restes immobile à la distance r, voici le rapport entre la vitesse de ton horloge et celle d'une horloge lointaine. R est le bord.",
+"Calculate it for r = 2R. Then fly there and check.":
+  "Calcule-le pour r = 2R. Puis vas-y et vérifie.",
+"R/r is one half. The live numbers show the same when you are 2× as far as the edge.":
+  "R/r vaut un demi. Les nombres affichés montrent la même chose quand tu es à 2× la distance du bord.",
+"One round":
+  "Un tour",
+"The last stable orbit is three times as far out as the edge: r = 3.80 × 10¹⁰ m. For circles this old formula is still exact, for a clock far away.":
+  "La dernière orbite stable est trois fois plus loin que le bord : r = 3,80 × 10¹⁰ m. Pour les cercles, cette vieille formule reste exacte, pour une horloge lointaine.",
+"How long does one round take?":
+  "Combien de temps dure un tour ?",
+"GM is 5.71 × 10²⁶ m³/s². The formula gives seconds.":
+  "GM vaut 5,71 × 10²⁶ m³/s². La formule donne des secondes.",
+"33 minutes":
+  "33 minutes",
+"minutes":
+  "minutes",
+"Start the orbit and read your speed. Einstein's γ tells how much slower a fast clock runs.":
+  "Mets-toi en orbite et lis ta vitesse. Le γ d'Einstein dit de combien une horloge rapide ralentit.",
+"What is γ at this speed?":
+  "Que vaut γ à cette vitesse ?",
+"At 49% of the speed of light, v²/c² is 0.24.":
+  "À 49 % de la vitesse de la lumière, v²/c² vaut 0,24.",
+"The limit for light":
+  "La limite pour la lumière",
+"Light with a small aim distance b is caught. Light with a large b gets away. In between there is an exact limit.":
+  "La lumière avec une petite distance de visée b est capturée. Avec un grand b, elle s'échappe. Entre les deux, il y a une limite exacte.",
+"Throw light that gets away with b below 5.5.":
+  "Lance de la lumière qui s'échappe avec b en dessous de 5,5.",
+"b grows when you turn away from the middle. If the light is caught, turn a little more.":
+  "b augmente quand tu te détournes du milieu. Si la lumière est capturée, tourne encore un peu.",
+"The limit is b = √27 = 5.196, in units of GM/c²":
+  "La limite est b = √27 = 5,196, en unités de GM/c²",
+"Weigh the giant":
+  "Peser le géant",
+"The photo of the black hole in M87 shows a ring with the angle θ = 2.04 × 10⁻¹⁰ radians. It is D = 5.2 × 10²³ m away. The ring is 10.4 GM/c² wide.":
+  "La photo du trou noir de M87 montre un anneau d'angle θ = 2,04 × 10⁻¹⁰ radian. Il est à D = 5,2 × 10²³ m. L'anneau est large de 10,4 GM/c².",
+"How heavy is it, in Suns?":
+  "Quelle est sa masse, en soleils ?",
+"θ times D gives the width of the ring: 1.06 × 10¹⁴ m.":
+  "θ fois D donne la largeur de l'anneau : 1,06 × 10¹⁴ m.",
+"6.9 billion Suns. The 2019 team found 6.5 ± 0.7 billion":
+  "6,9 milliards de soleils. L'équipe de 2019 a trouvé 6,5 ± 0,7 milliards",
+"billion Suns":
+  "milliards de soleils",
+"Where Newton fails":
+  "Là où Newton échoue",
+"Switch between Newton's gravity and Einstein's, and compare what you see.":
+  "Passe de la gravité de Newton à celle d'Einstein, et compare ce que tu vois.",
+"Name two things that are different. Why do we still use Newton for planets?":
+  "Cite deux choses différentes. Pourquoi utilise-t-on encore Newton pour les planètes ?",
+"For example: clocks don't slow down, light goes straight, and the gas keeps its colour. For planets the difference is tiny":
+  "Par exemple : les horloges ne ralentissent pas, la lumière va tout droit et le gaz garde sa couleur. Pour les planètes, la différence est minuscule",
+"Aim distance b":
+  "Distance de visée b",
+"Closer":
+  "Plus près",
+"Further away":
+  "Plus loin",
+"Turn left":
+  "Tourner à gauche",
+"Turn right":
+  "Tourner à droite",
+"Einstein's gravity":
+  "Gravité d'Einstein",
+"{0} times the edge":
+  "{0} fois le bord",
+"fell through the edge":
+  "tombé à travers le bord",
+"got away, bent by {0}":
+  "échappée, déviée de {0}",
+"got away with b = {0}":
+  "échappée avec b = {0}",
+"Task {0} of {1}":
+  "Exercice {0} sur {1}",
+"See my results":
+  "Voir mes résultats",
+"Check":
+  "Vérifier",
+"Not yet. Tip: {0}":
+  "Pas encore. Indice : {0}",
+"Not yet. Try once more.":
+  "Pas encore. Essaie encore une fois.",
+"Write a number.":
+  "Écris un nombre.",
+"Caught! Turn a little more, and throw again.":
+  "Capturée ! Tourne encore un peu, puis relance.",
+"Name":
+  "Nom",
+"My journey to a black hole":
+  "Mon voyage vers un trou noir",
+"Task":
+  "Exercice",
+"My answer":
+  "Ma réponse",
+"Right answer":
+  "Bonne réponse",
+"not done":
+  "pas fait",
+"Print or save as PDF":
+  "Imprimer ou enregistrer en PDF",
+"Back to the tasks":
+  "Retour aux exercices",
+"Start again, empty":
+  "Recommencer à zéro",
+"{0} of {1} right":
+  "{0} sur {1} justes",
+"Your answers are only in this tab. They are gone when you close it.":
+  "Tes réponses sont seulement dans cet onglet. Elles disparaissent quand tu le fermes."
+};

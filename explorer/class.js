@@ -1,0 +1,66 @@
+/* Class mode: one task at a time in big text, and a result page to print. Opens with #class=school or #class=college.
+   Answers stay in this tab only and are gone when it is closed. The tasks themselves are in tasks.js. */
+(function () {
+"use strict";
+const S = BH.state, P = BH.physics, tr = BH.tr, dec = BH.dec, $ = q => document.querySelector(q), box = $("#task"), sheet = $("#result"), KEY = "bh-class";
+const make = (tag, words, cls, ...args) => { const e = document.createElement(tag); if (words) e.textContent = tr(words, ...args); if (cls) e.className = cls; return e; };
+let T = null, at = 0, given = [], timer = 0, steady = 0, tries = 0, name = "";
+const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify([T.id, at, given, name])); } catch {} }, forget = () => { try { sessionStorage.removeItem(KEY); } catch {} };
+
+/* ---------- the numbers in the panel ---------- */
+const answer = q => /[a-z]{2}/i.test(q.answer) ? tr(q.answer) : dec(q.answer), show = v => dec(String(+v.toPrecision(3))), last = () => S.probes.filter(Boolean).sort((a, b) => b.n - a.n)[0];
+const speed = () => { if (S.mode === "hover" || S.idea === "newton" || !S.u) return 0; return Math.sqrt(Math.max(1 - 1 / P.dot(P.metric(S.x, S.k), S.u, P.hover(S.x, S.k)) ** 2, 0)); };
+const LIVE = { clock: ["Your clock", () => S.idea === "newton" ? dec("100%") : S.r < S.rh ? "–" : dec(show(100 * P.lapse(S.x, S.k)) + "%")], ratio: ["Distance / edge", () => S.rh ? show(S.r / S.rh) + "×" : "–"], speed: ["Your speed", () => tr("{0}% of light", show(100 * speed()))], b: ["Aim distance b", () => last() ? show(Math.abs(last().L / last().E)) : "–"] };
+
+/* ---------- the buttons for each task ---------- */
+const hold = (b, f) => { let run = 0; const stop = () => { clearInterval(run); run = 0; }; b.addEventListener("pointerdown", e => { f(1); clearInterval(run); const t0 = performance.now(); run = setInterval(() => { const t = performance.now() - t0; if (t > 300) f(t > 1000 ? 2.5 : 1); }, 40); }); for (const n of ["pointerup", "pointerleave", "pointercancel", "blur"]) b.addEventListener(n, stop); b.addEventListener("click", e => { if (!e.detail) f(1); }); b.addEventListener("contextmenu", e => e.preventDefault()); };
+const turn = d => { S.goal = null; S.yaw = Math.min(Math.max(S.yaw + d * (T.tasks[at].step || .05), -1.4), 1.4); S.dirty = true; }, move = q => { S.goal = null; BH.nudge(q); };
+const TOOLS = { far: ["Far away", () => BH.goTo("far")], edge: ["Just above the edge", () => BH.goTo("edge")], closer: ["Closer", k => move(-.012 * k), 1], away: ["Further away", k => move(.012 * k), 1], left: ["Turn left", () => turn(1), 1], right: ["Turn right", () => turn(-1), 1], orbit: ["Orbit", () => BH.orbit()], fall: ["Fall", () => { if (!S.ended) BH.fall(); }], out: ["Go back out", () => start()],
+  light: ["Throw light", () => { const c = Math.cos(S.pitch); BH.launch(S.x, [-c * Math.cos(S.yaw), -Math.sin(S.pitch), c * Math.sin(S.yaw)], 1, "light"); }], newton: ["Newton's gravity", () => idea("newton")], einstein: ["Einstein's gravity", () => idea("still")] };
+const idea = id => { const g = T.tasks[at].place; BH.setIdea(id); S.r = g.r; S.th = g.th; S.yaw = S.pitch = 0; };
+function start() { const g = T.tasks[at].place; if (S.idea !== "still" || S.mode !== "hover") BH.setIdea("still"); $("#clear").click(); S.fade = 1; S.white = 0; S.goal = null; S.r = g.r; S.th = g.th; S.yaw = g.yaw || 0; S.pitch = 0; S.dirty = true; S.rate = T.tasks[at].aim ? 10 : 4; steady = 0; }
+
+/* ---------- what counts as done ---------- */
+const GOAL = {
+  half: () => { steady = S.mode === "hover" && !S.goal && Math.abs(S.lapse - .5) < .006 ? steady + 1 : 0; return steady > 3 && tr("{0} times the edge", show(S.r / S.rh)); },
+  inside: () => S.mode === "fall" && S.rh && S.r < S.rh && tr("fell through the edge"),
+  bent: () => { const p = last(); return p && !p.caught && p.light && S.t > p.trail[0][0] + 6 && P.radius(p.s.slice(1, 4), 0) > p.r0 * 1.1 && p.turn > .17 && tr("got away, bent by {0}", Math.round(p.turn * 180 / Math.PI) + "°"); },
+  limit: () => { const p = last(), b = p && Math.abs(p.L / p.E); return p && !p.caught && b < 5.5 && P.radius(p.s.slice(1, 4), 0) > p.r0 * 1.1 && tr("got away with b = {0}", show(b)); } };
+const read = v => { const n = parseFloat(String(v).replace(/[\s\u00a0\u202f%]/g, "").replace(",", ".").replace("−", "-")); return isFinite(n) ? n : null; };
+
+/* ---------- one task ---------- */
+function draw(focus) {
+  const q = T.tasks[at], g = given[at], head = make("div", "", "tourhead"), h = make("h2", q.title), end = make("button", "Finish", "quiet"); h.tabIndex = -1; end.onclick = result; head.append(make("span", "Task {0} of {1}", "hint", at + 1, T.tasks.length), end);
+  const bar = make("div", "", "steps"); T.tasks.forEach((_, i) => bar.append(make("i", "", i <= at ? "on" : ""))); bar.setAttribute("aria-hidden", "true");
+  const text = make("p", q.text), ask = make("p", q.ask, "ask"); text.id = "tasktext"; h.setAttribute("aria-describedby", "tasktext"); ask.id = "taskask"; const parts = [head, bar, h, text]; if (q.eq) { const e = make("p", "", "eq"); e.textContent = q.eq; parts.push(e); } parts.push(ask);
+  if (q.live.length) { const l = make("div", "", "live"); for (const k of q.live) { const d = make("div"); d.append(make("span", LIVE[k][0]), Object.assign(document.createElement("b"), { id: "live-" + k })); l.append(d); } parts.push(l); }
+  if (q.tools.length) { const r = make("div", "", "tools"); for (const k of q.tools) { const [n, f, held] = TOOLS[k], b = make("button", n); b.dataset.tool = k; held ? hold(b, f) : b.onclick = f; r.append(b); } parts.push(r); }
+  const note = make("p", "", "why"); note.id = "tasknote"; note.setAttribute("role", "status"); const row = make("div", "", "row"), back = make("button", "Back"), next = make("button", at + 1 < T.tasks.length ? "Next" : "See my results"); back.disabled = !at; back.onclick = () => go(at - 1); next.onclick = () => at + 1 < T.tasks.length ? go(at + 1) : result(); next.id = "tasknext";
+  if (q.kind === "number") { const f = make("form", "", "entry"), i = Object.assign(document.createElement("input"), { type: "text", inputMode: "decimal", autocomplete: "off", value: g ? g.raw : "" }), b = make("button", "Check", "main"); i.setAttribute("aria-labelledby", "taskask"); f.append(i, ...(q.unit ? [make("span", q.unit)] : []), b); f.onsubmit = e => { e.preventDefault(); number(i.value); }; parts.push(f); }
+  if (q.kind === "text") { const i = document.createElement("textarea"); i.rows = 3; i.maxLength = 600; i.value = g ? g.raw : ""; i.setAttribute("aria-labelledby", "taskask"); i.oninput = () => { given[at] = i.value.trim() ? { raw: i.value, text: i.value.trim(), ok: null } : undefined; save(); }; parts.push(i); }
+  if (q.kind === "choice") { const l = make("div", "", "answers"); q.answers.forEach((a, i) => { const b = make("button", a); if (g && g.ok) { b.disabled = true; if (i === q.right) { b.className = "good"; b.textContent = "✓ " + tr(a); } } b.onclick = () => choose(i); l.append(b); }); parts.push(l); }
+  row.append(back, next); box.replaceChildren(...parts, note, row); if (g && g.ok) done(false); else if (q.kind === "text") next.className = "main"; live(); if (focus) { h.focus({ preventScroll: true }); box.scrollTop = 0; } }
+function say(words, cls, ...args) { const n = $("#tasknote"); n.textContent = tr(words, ...args); n.className = "why " + (cls || ""); }
+function done(fresh) { const n = $("#tasknext"); say("Right! {0}", "good", given[at].text + (T.tasks[at].kind === "do" ? ". " + answer(T.tasks[at]) + "." : "")); n.className = "main"; if (fresh) { save(); const a = document.activeElement; if (!a || a === document.body || a.closest && a.closest("form,.answers")) n.focus({ preventScroll: true }); n.scrollIntoView({ block: "nearest" }); } }
+function wrong(raw, text) { tries++; given[at] = { raw, text, ok: false }; save(); if (tries > 1) say("Not yet. Tip: {0}", "", tr(T.tasks[at].hint)); else say("Not yet. Try once more."); $("#tasknote").scrollIntoView({ block: "nearest" }); }
+function number(raw) { const q = T.tasks[at], v = read(raw); if (v === null) return say("Write a number."); const text = dec(String(v)) + (q.unit === "%" ? dec("0%").slice(1) : q.unit ? " " + tr(q.unit) : ""); if (Math.abs(v - q.right) <= q.near) { given[at] = { raw, text, ok: true }; done(true); } else wrong(raw, text); }
+function choose(i) { const q = T.tasks[at]; if (i === q.right) { given[at] = { raw: i, text: tr(q.answers[i]), ok: true }; draw(); done(true); } else wrong(i, tr(q.answers[i])); }
+function live() { if (!T || box.hidden || !S.x) return; const q = T.tasks[at]; for (const k of q.live) $("#live-" + k).textContent = LIVE[k][1]();
+  const p = q.aim && last(); if (p && p.caught && S.t > p.trail[p.trail.length - 1][0] && !(given[at] && given[at].ok) && p !== told) { told = p; say("Caught! Turn a little more, and throw again."); }
+  if (q.kind === "do" && !(given[at] && given[at].ok)) { const v = GOAL[q.goal](); if (v) { given[at] = { raw: v, text: v[0].toUpperCase() + v.slice(1), ok: true }; done(true); } } }
+let told = null;
+function go(i) { at = i; tries = 0; told = null; document.body.classList.toggle("aiming", !!T.tasks[at].aim); start(); draw(true); save(); }
+
+/* ---------- the result page ---------- */
+function result() { box.hidden = true; document.body.classList.remove("aiming"); sheet.hidden = false; S.paused = true; const right = given.filter(g => g && g.ok).length, all = T.tasks.filter(q => q.kind !== "text").length, own = make("p", "", "names"), label = make("label", "Name"), i = Object.assign(document.createElement("input"), { type: "text", value: name, autocomplete: "off", maxLength: 80 }); i.oninput = () => { name = i.value; save(); }; label.append(i); own.append(label, Object.assign(document.createElement("span"), { textContent: new Date().toLocaleDateString(BH.lang, { day: "numeric", month: "long", year: "numeric" }) }));
+  const h = make("h2", "My journey to a black hole"), t = document.createElement("table"), row = make("div", "", "row"); h.tabIndex = -1; t.innerHTML = "<thead><tr><th></th><th></th><th></th></tr></thead><tbody></tbody>"; ["Task", "My answer", "Right answer"].forEach((w, j) => t.querySelectorAll("th")[j].textContent = tr(w));
+  T.tasks.forEach((q, j) => { const g = given[j], r = document.createElement("tr"), a = document.createElement("td"); a.append(make("b", q.title), make("small", q.ask)); const m = document.createElement("td"); m.textContent = g ? (g.ok ? "✓ " : g.ok === false ? "✗ " : "") + g.text : tr("not done"); if (g && g.ok) m.className = "good"; if (q.kind === "text") { m.colSpan = 2; if (g && T.id === "college") m.append(make("small", q.answer)); r.append(a, m); } else { const c = document.createElement("td"); c.textContent = g ? answer(q) : "–"; c.dataset.label = tr("Right answer") + ":"; r.append(a, m, c); } t.tBodies[0].append(r); });
+  const print_ = make("button", "Print or save as PDF", "main"), back = make("button", "Back to the tasks"), again = make("button", "Start again, empty"), free = make("button", "Explore on my own"); print_.onclick = () => print(); back.onclick = () => { sheet.hidden = true; box.hidden = false; S.paused = false; go(at); }; again.onclick = () => { forget(); name = ""; open(T.id); }; free.onclick = stop; row.append(print_, back, again, free);
+  sheet.replaceChildren(h, own, make("p", "{0} of {1} right", "sum", right, all), t, row, make("p", "Your answers are only in this tab. They are gone when you close it.", "small noprint"), Object.assign(make("p", "", "small"), { textContent: "maxibahrami.github.io/black-hole/explorer" })); sheet.scrollTop = 0; h.focus({ preventScroll: true }); }
+function open(id, first, kept) { const t = BH.CLASS.find(c => c.id === id); if (!t) return; if (BH.tour.where().on) BH.tour.stop(); T = t; given = kept || []; $("#welcome").hidden = true; document.body.classList.remove("welcoming"); document.body.classList.add("touring", "class"); S.touring = true; S.paused = false; S.suns = 4.3e6; S.level = BH.CLASS.indexOf(t); $("#mass").value = S.suns; $("#say").classList.remove("on"); sheet.hidden = true; box.hidden = false; clearInterval(timer); timer = setInterval(live, 150); BH.paint(); go(Math.min(Math.max(first || 0, 0), t.tasks.length - 1)); }
+function stop() { clearInterval(timer); forget(); T = null; given = []; name = ""; S.touring = false; S.paused = false; S.rate = 4; $("#rate").value = 2; box.hidden = sheet.hidden = true; document.body.classList.remove("touring", "class", "aiming"); history.replaceState(null, "", location.pathname + location.search); BH.setIdea("still"); BH.goTo("disk"); $("#tours").focus({ preventScroll: true }); BH.paint(); }
+
+const ask = () => new URLSearchParams(location.hash.slice(1)).get("class"), id = ask(); if (BH.CLASS.some(c => c.id === id)) { let k = null; try { k = JSON.parse(sessionStorage.getItem(KEY)); } catch {} if (k && k[0] === id) { name = k[3]; open(id, k[1], k[2].map(v => v || undefined)); } else open(id); if (BH.focusLang) { BH.focusLang(); BH.focusLang = null; } }
+const plain = BH.remember; BH.remember = () => T ? "#class=" + T.id : plain(); addEventListener("hashchange", () => { if (ask()) open(ask()); });
+BH.class = { open, stop, go, number, choose, result, where: () => ({ at, given: [...given], on: !!T }) };
+})();

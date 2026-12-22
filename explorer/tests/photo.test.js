@@ -1,0 +1,22 @@
+// The camera page: the bent light against exact numbers, and the photo against what the Event Horizon Telescope measured.
+const F = require("../photo.js"), P = require("../physics.js"); let bad = 0; const check = (name, got, want, tol) => { const ok = Math.abs(got - want) <= tol; if (!ok) bad++; console.log((ok ? "ok   " : "FAIL ") + name.padEnd(66), got.toPrecision(5).padStart(10), " known", want, "±", tol); };
+const m87 = F.HOLES.m87, sgr = F.HOLES.sgr, W = 160;
+check("M87: GM/c2 seen from here, µas", F.unit(m87.suns, m87.far), 3.8, .1); check("telescope as big as the Earth, blur in µas", F.blur(F.EARTH), 21, .5); check("our galaxy: one round at r = 6, minutes", F.round(sgr.suns) / 60, 33, .7); check("M87: one round at r = 6, days", F.round(m87.suns) / 86400, 34, .5);
+check("the way back: 42 µas and 11 gravity lengths, billions of Suns", F.mass(42, m87.far, 11) / 1e9, 6.5, .1);
+// colour shift of gas in a circle, seen exactly from above: sqrt(1 - 3/r). And with light along the movement, against physics.js
+check("gas at r = 8 seen from above: shift", F.shift(8, 0, 0, true), Math.sqrt(1 - 3 / 8), 1e-9); { const c = P.circular(8, { M: 1, a: 0, q: 0 }, 1); check("gas at r = 8, light with L = 4 along the movement: shift", F.shift(8, 4, 4, true), 1 / (c.ut * (1 - 4 * c.w)), 1e-9); }
+// straight from above every ring of gas has to look round, and light aimed closer than 5.196 is lost: thin outer rings end up outside of it
+{ const n = 256, s = F.scene({ ...m87, tilt: .01 }, n, W), at = (x, y) => s.R[(y * n + x) * 3], c = n / 2; let a = 0, b = 0; for (let i = 0; i < 30; i++) { const d = 30 + i; a = Math.max(a, Math.abs(at(c + d, c) - at(c, c + d))); b = Math.max(b, Math.abs(at(c + d, c) - at(c - 1 - d, c))); } check("seen from above: round picture, largest difference in r", Math.max(a, b), 0, .02);
+  // direct picture of gas at r: b = r + 1 far away (first order of light bending)
+  const d = 60, X = (d + .5) / n * W / s.M; check("seen from above: gas at large r is seen at about b = r + 1", X - at(c + d, c), 1, .15); }
+// one simple gas for both holes: the rings come out about 1.1 errors too small and 1.2 too large
+for (const [name, h, want, err] of [["M87", m87, m87.ring, m87.err], ["our galaxy", sgr, sgr.ring, sgr.err]]) { const img = F.expose(F.scene(h, 128, W), 0, 0, 0); check(`${name}: ring width in the photo, µas (EHT, 1.5 errors)`, F.width(F.smooth(img, 128, W, F.blur(F.EARTH)), 128, W), want, 1.5 * err); }
+const img = F.expose(F.scene(m87, 128, W), 4.4, 0); { const list = []; for (let i = 1; i <= 20; i++) list.push(F.width(F.take(img, 128, W, F.blur(F.EARTH), i * 977), 128, W)); const m = list.reduce((a, b) => a + b) / 20, sd = Math.sqrt(list.reduce((a, b) => a + (b - m) ** 2, 0) / 19);
+  check("20 noisy photos: average ring, µas", m, 39.3, 1.5); check("20 noisy photos: spread, µas", sd, 1, .95); check("mass from the average with 10.4, billions of Suns", F.mass(m, m87.far, 10.4) / 1e9, 6.5, .7); }
+for (const [km, see] of [[3000, 0], [8000, 0], [F.EARTH, 1], [30000, 1]]) check(`telescope of ${km} km sees the dark middle (1 = yes)`, F.dip(F.take(img, 128, W, F.blur(km), 11), 128, W) < .75 ? 1 : 0, see, 0);
+// two telescopes: a thin round ring has its first gap at 0.7655/d
+{ const n = 128, a = new Float32Array(n * n); for (let i = 0; i < 4000; i++) { const t = i / 4000 * 2 * Math.PI, x = n / 2 + 21 / W * n * Math.cos(t), y = n / 2 + 21 / W * n * Math.sin(t), X = Math.floor(x), Y = Math.floor(y), u = x - X, v = y - Y; a[Y * n + X] += (1 - u) * (1 - v); a[Y * n + X + 1] += u * (1 - v); a[(Y + 1) * n + X] += (1 - u) * v; a[(Y + 1) * n + X + 1] += u * v; }
+  const kms = Array.from({ length: 61 }, (_, i) => 3500 + i * 50), v = F.pair(a, n, W, kms), k = kms[v.indexOf(Math.min(...v))]; check("ring of 42 µas: two telescopes see nothing at, km", k, .7655 / (42e-6 / 3600 * Math.PI / 180) * 1.3e-3 / 1000, 60); }
+// a long exposure smears our own hole, but not M87
+{ const change = (h, min) => { const k = 2 * Math.PI * 60 / F.round(h.suns), s = F.scene(h, 96, W), a = F.expose(s, 1, 0), b = F.expose(s, 1, min * k); let d = 0, q = 0; for (let i = 0; i < a.length; i++) { d += Math.abs(a[i] - b[i]); q += a[i]; } return d / q; }; check("60 minutes: M87 changes by", change(m87, 60), 0, .01); check("60 minutes: our own hole changes (1 = clearly)", change(sgr, 60) > .15 ? 1 : 0, 1, 0); }
+console.log(bad ? `\n${bad} FAILED` : "\nall camera checks passed"); process.exit(bad ? 1 : 0);

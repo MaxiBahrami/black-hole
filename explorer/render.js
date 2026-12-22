@@ -102,16 +102,25 @@ vec4 track(int k, float t, int row){                 // where a probe was at tim
   float f = t*4.; float i = floor(f); vec4 a = texelFetch(uTrack,ivec2(int(mod(i,512.)),k*2+row),0), b = texelFetch(uTrack,ivec2(int(mod(i+1.,512.)),k*2+row),0);
   if(row==0&&(a.w<.5||b.w<.5)) return vec4(0.); return mix(a,b,f-i); }
 
+const vec3 TINT[4] = vec3[4](vec3(.35,1.,.75),vec3(1.,.5,.75),vec3(.55,.75,1.),vec3(1.,.85,.4));
+// thrown things near the piece of ray from a (at place la) to b (at lb), t: when the light was there. A track holds direction*(l+200)
+vec3 thrown(vec3 a, float la, vec3 b, float lb, vec3 ray, float vl, float t, float pix, float gone){
+  vec3 c = vec3(0.); for(int k=0;k<uProbes;k++){ vec4 q = track(k,t,0); if(q.w<.5) continue; float s = length(q.xyz), lp = s-200., Rp = sqrt(lp*lp+uHoleW.x*uHoleW.x); if(lp<min(la,lb)-3.||lp>max(la,lb)+3.) continue; vec3 n = q.xyz/s;
+    vec4 A = vec4(Rp*a,la), B = vec4(Rp*b,lb)-A, C = vec4(Rp*n,lp)-A; float f = clamp(dot(C,B)/max(dot(B,B),1e-9),0.,1.), e = length(C-f*B), R = max(q.w>1.5?.10:.16,gone*pix*1.6); if(e>R*5.||f>=1.) continue;
+    vec4 u = track(k,t,1); float g = q.w>1.5 ? 1. : clamp(1./max(sqrt(1.+dot(u,u))+vl*u.x+dot(ray,u.yzw),.02),0.,2.5);
+    vec3 tint = mix(vec3(1.,.12,.02),TINT[k],clamp(g*1.4-.2,0.,1.))*(uDoppler==1?g*g*g:1.); c += tint*(1.5*smoothstep(R,R*.7,e)*(1.-.6*e/R)+.4*exp(-e*e/(R*R)*.8))*.6; }
+  return c; }
 vec3 wormhole(vec3 d, float pix){
   vec3 n = normalize(uPos); float b = uHoleW.x, l = uHoleW.y, vl = dot(d,n), R2 = l*l+b*b; vec3 tv = d-vl*n; float tl = length(tv), L = sqrt(R2)*tl, phi = 0.;
-  tv = tl>1e-5 ? tv/tl : vec3(0.); float glow = 0.;
+  tv = tl>1e-5 ? tv/tl : vec3(0.); float glow = 0., gone = 0.; vec3 balls = vec3(0.);
   for(int i=0;i<uSteps;i++){ R2 = l*l+b*b; float h = .06*sqrt(R2), l1 = l;
-    float a1 = L*L*l/(R2*R2), vm = vl+.5*h*a1, lm = l+.5*h*vl, Rm = lm*lm+b*b; phi += h*L/Rm;
+    float p0 = phi, a1 = L*L*l/(R2*R2), vm = vl+.5*h*a1, lm = l+.5*h*vl, Rm = lm*lm+b*b; phi += h*L/Rm;
     l += h*vm; vl += h*L*L*lm/(Rm*Rm);
+    if(uProbes>0) balls += thrown(cos(p0)*n+sin(p0)*tv,l1,cos(phi)*n+sin(phi)*tv,l,L/sqrt(l*l+b*b)*(-sin(phi)*n+cos(phi)*tv),vl,uTime-gone-.5*h,pix,gone); gone += h;
     if(uShells==1&&l1*l<0.){ glow += lines(cos(phi)*n+sin(phi)*tv,.05); }
     if(abs(l)>uFar&&l*vl>0.) break; }
   float R = sqrt(l*l+b*b); vec3 out1 = cos(phi)*n+sin(phi)*tv, side = -sin(phi)*n+cos(phi)*tv;
-  return sky(normalize(abs(vl)*out1+L/R*side),1.,l<0.,pix)+glow*vec3(.25,.6,.7)*.6; }
+  return sky(normalize(abs(vl)*out1+L/R*side),1.,l<0.,pix)+glow*vec3(.25,.6,.7)*.6+balls; }
 
 void main(){
   vec2 s = ((gl_FragCoord.xy+uJit)*2.-uRes)/uRes.y; vec3 d = normalize(uCam*vec3(s*uTan,1.));
@@ -142,7 +151,7 @@ void main(){
       vec3 s1 = x1-x; float f = clamp(dot(q.xyz-x,s1)/dot(s1,s1),0.,1.); vec3 c = x+f*s1; float R = q.w>1.5?.10:.16, e = length(q.xyz-c);
       float far = length(q.xyz-uPos)*pix*1.6; R = max(R,far);
       if(e<R*5.){ vec4 u = track(k,uTime+t+.5*dt,1); float g = q.w>1.5 ? 1. : clamp(1./max(-(pt*u.x+dot(p,u.yzw)),.02),0.,2.5);
-        vec3 tint = k==0?vec3(.35,1.,.75):k==1?vec3(1.,.5,.75):k==2?vec3(.55,.75,1.):vec3(1.,.85,.4);
+        vec3 tint = TINT[k];
         float dim = uDoppler==1?g*g*g:1.; tint = mix(vec3(1.,.12,.02),tint,clamp(g*1.4-.2,0.,1.));
         col += T*tint*dim*(1.5*smoothstep(R,R*.7,e)*(1.-.6*e/R)+.4*exp(-e*e/(R*R)*.8))*.6; } }
     if(uRh>0.&&r1<r&&r1<uCatch){ if(uMarks.w>0.) col += T*lines(x1,.05)*vec3(.9,.28,.12)*.35; break; }

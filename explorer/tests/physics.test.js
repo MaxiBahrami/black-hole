@@ -55,4 +55,13 @@ for (const [a, d] of [[0, 1], [.9, 1], [.9, -1], [.99, -1]]) { const k = K(a), r
   const v = P.flow(s, o.pt, k).slice(0, 4), g = P.metric(s.slice(1, 4), k);
   check("throw, 1000 time units: speed stays correct", P.dot(g, v, v), -1, 1e-5);
   check("throw, 1000 time units: turning stays constant", s[1] * s[5] - s[2] * s[4], o.L, 1e-6); }
+// the wormhole: 100 throws from both sides. Speed never changes, and only what is aimed closer than the throat goes through
+{ const T = P.tunnel; let seed = 7, drift = 0, wrong = 0, through = 0; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  for (let i = 0; i < 100; i++) { const b = .5 + 5 * rnd(), l = (rnd() < .5 ? -1 : 1) * (3 + 20 * rnd()), v = rnd() < .4 ? 1 : .1 + .85 * rnd(), w = b / Math.hypot(l, b) * 2.4, o = T.launch(l, [1, 0, 0], [-Math.sign(l), (rnd() - .5) * w, (rnd() - .5) * w], v, b);
+    for (let j = 0; j < 40000 && Math.abs(o.s[1]) < 80; j++) { o.s = T.step(o, .03 * Math.hypot(o.s[1], b) / v); drift = Math.max(drift, Math.abs(T.speed(o) / v - 1)); } const went = o.s[1] * l < 0; if (went) through++; if (went !== o.L / v < b) wrong++; }
+  check("wormhole, 100 throws: speed changes by", drift, 0, 1e-6); check("wormhole, 100 throws: on the wrong side", wrong, 0, 0); console.log(`     ${through} went through, ${100 - through} missed`); check("wormhole: both kinds are tested well", Math.min(through, 100 - through) >= 15 ? 1 : 0, 1, 0);
+  const o = T.launch(10, [0, 0, 1], [0, 0, -1], .5, 2); for (let i = 0; i < 4000; i++) o.s = T.step(o, .01); check("wormhole: straight through at half light speed, after 40", o.s[1], -10, 1e-9);
+  // a ray that misses turns as the exact integral says
+  const b = 2, aim = 3, far = 4000, r = T.launch(far, [1, 0, 0], [-Math.sqrt(1 - aim * aim / (far * far + b * b)), aim / Math.hypot(far, b), 0], 1, b); for (let j = 0; j < 90000 && r.s[1] <= far; j++) r.s = T.step(r, .01 * Math.hypot(r.s[1], b));
+  check("wormhole: the same turning from the graph's formula", P.tunnel.turn(aim, b) + Math.PI, r.s[3] + 2 * aim / far, 2e-5); let sum = 0; const N = 4000, m = b / aim; for (let i = 0; i < N; i++) sum += 1 / Math.sqrt(1 - (m * Math.sin((i + .5) / N * Math.PI / 2)) ** 2) * Math.PI / 2 / N; check("wormhole: light aimed at 1.5 throats turns by", r.s[3] + 2 * aim / far, 2 * sum, 2e-5); }
 console.log(bad ? `\n${bad} FAILED` : "\nall physics checks passed"); process.exit(bad ? 1 : 0);

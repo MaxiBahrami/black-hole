@@ -7,7 +7,26 @@ Fly to a black hole, orbit it, fall in, and test ideas about it. It runs live in
 - **Travel:** seven places, from far away to just above the edge, and all the way inside
 - **Ideas:** no spin, spin, electric charge, Newton's gravity, a wormhole, no horizon, a wall of fire. Each one says how sure science is about it.
 - **Lab:** throw light and matter, see the exact paths, compare graphs, save the data as CSV
-- **Three levels:** School, College and Master's, with ten missions
+- **Guided tours:** three tours of about 5 minutes with eight stops and eight questions each, so a class can start without any explanation
+- **Three languages:** English, Swedish and French. The button at the top right changes the language and remembers it
+- **For everybody:** works with only a keyboard, has names and descriptions for screen readers, and a calm mode with less movement
+- **Three levels:** School, College and Master's, with twelve missions
+
+## For teachers
+
+**[A ready lesson of 45 minutes](https://maxibahrami.github.io/black-hole/explorer/teachers.html)**, in English and [Swedish](https://maxibahrami.github.io/black-hole/explorer/teachers.html?lang=sv): a one-page guide, two worksheets and the answers, ready to print.
+
+Class mode shows one task at a time in big text and ends with a page to print or save as a PDF: [School](https://maxibahrami.github.io/black-hole/explorer/#class=school) or [College](https://maxibahrami.github.io/black-hole/explorer/#class=college). The name and the answers stay in the open tab.
+
+These links open a tour directly:
+
+- [School tour](https://maxibahrami.github.io/black-hole/explorer/#tour=school)
+- [College tour](https://maxibahrami.github.io/black-hole/explorer/#tour=college)
+- [Master's tour](https://maxibahrami.github.io/black-hole/explorer/#tour=master)
+
+For Swedish or French, put `?lang=sv` or `?lang=fr` before the `#`, for example [the School tour in Swedish](https://maxibahrami.github.io/black-hole/explorer/?lang=sv#tour=school).
+
+Nothing has to be installed, there are no accounts, and answers are not saved or sent anywhere. The arrow keys go to the next stop and back.
 
 ## Two black holes
 
@@ -17,6 +36,34 @@ A second page shows two black holes that crash:
 - **Hear** the wave as sound, at its real pitch
 - **Compare** with five crashes that LIGO and Virgo measured
 - **Solve** a mystery signal: find the masses from the wave, like scientists do
+
+## Through the wormhole
+
+Choose **Wormhole** in Ideas, then open **Lab**. Throw light or matter into the round window and follow it on the map. The button "Go to the other side" shows the same throw from there. What is aimed closer than the size of the throat goes through. The rest misses and flies on.
+
+## Take the photo
+
+The fourth page takes a photo of a black hole like the one from 2019. In five steps you find its mass:
+
+1. Make the telescope bigger, until you see the dark middle
+2. Measure the ring with a circle, on several noisy photos
+3. Turn the ring into a mass, step by step
+4. Open the camera longer, and see our own galaxy's black hole get smeared
+5. Find out which film shows our own galaxy
+
+A careful measurement gives about 6.4 billion Suns for M87. The 2019 team found 6.5 ± 0.7 billion.
+
+## The real recording
+
+Another page holds the real recording of the first black hole crash ever measured (14 September 2015). In five steps you go from pure noise to the answer:
+
+1. Look at the raw recording, where nobody can see the crash
+2. Cut away the rumble and the hiss
+3. Make every tone equally loud, and see the crash appear
+4. Compare the two detectors, and find where the wave came from
+5. Weigh the two black holes with a computed wave
+
+From this recording alone, the program finds about 34 and 32 Suns. LIGO's official values are 34.6 and 30.0.
 
 ## Start it on your computer
 
@@ -38,8 +85,14 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `render.js` | the live picture, on the graphics chip |
 | `app.js` | travel, lab, map, graphs, missions |
 | `content.js` | all texts of the first page, at three levels |
+| `lang.js`, `lang/sv.js`, `lang/fr.js` | the languages, calm mode and screen reader help. Corrections are welcome: each English text stands above its translation |
+| `tours.js`, `tour.js` | the guided tours: the words, and the guide that moves you |
+| `phenom.js` | the published wave formula IMRPhenomD, and the fast Fourier transform |
 | `merge.js` | how two holes spiral in, crash and ring |
 | `render2.js`, `app2.js` | picture and controls of the second page |
+| `signal.js` | measures the noise, cleans the recording, compares it with a computed wave |
+| `photo.js`, `app4.js` | the camera: bent light around the hole, glowing gas, the blur of a telescope, and the page |
+| `app3.js`, `data/` | the page with the real recording, and the recording itself |
 
 ## Is it right?
 
@@ -55,7 +108,31 @@ node tests/inside.test.js
 node tests/merge.test.js
 ```
 
-The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, how the sky looks from inside, and what LIGO and Virgo measured.
+```bash
+node tests/signal.test.js
+```
+
+```bash
+node tests/tours.test.js
+```
+
+```bash
+node tests/photo.test.js
+```
+
+```bash
+node tests/teachers.test.js
+```
+
+```bash
+node tests/class.test.js
+```
+
+```bash
+node tests/lang.test.js
+```
+
+The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, how the sky looks from inside, what LIGO and Virgo measured, and the rings that the Event Horizon Telescope measured.
 
 `tests/light-check.js` runs in the browser. It compares the picture of two holes with a separate, slower program.
 
@@ -63,12 +140,19 @@ The tests compare the code with results that are known exactly: light circles, l
 
 - The gas disk is thin, and its clouds are an artist's texture. Its speed, colour shift and brightness shift are computed.
 - The stars are invented.
-- Light bent by the wormhole is exact, but you cannot throw things there yet.
+- **The photo:** the bending of light is exact for a hole without spin. How brightly the gas glows at each distance is a simple choice of ours, the same for both holes. With it, the rings are about 39 and 54 microarcseconds wide. The Event Horizon Telescope measured 42 ± 3 and 51.8 ± 2.3, so both are a little more than one error away. The blur and the noise are simple too: the real telescope combines pairs of dishes, which is much harder.
 - With spin or charge the journey stops at the inner horizon, because nobody knows what is really there.
-- **Two holes:** a perfect answer needs a supercomputer. The spiral uses the post-Newtonian formula TaylorT4, the crash the "backwards one body" formula, and the last hole fits to supercomputer results. The wave is only its main tone, so it carries 65 to 95% of the full energy.
+- **Two holes:** a perfect answer needs a supercomputer. The spiral uses the post-Newtonian formula TaylorT4. The last moments, the crash and the last hole use IMRPhenomD, a formula fitted to supercomputer results. The wave is only its main tone. The weaker overtones are left out: about 1 to 7% of the energy for similar holes, and more than 10% for very unequal ones.
 - The picture of two holes adds two exact holes together. That solves Einstein's equation when they are far apart and after they have become one, but not during the crash.
+- **The real recording:** the noise is measured from these 32 seconds only, and the computed wave has no spin. LIGO uses much more data and millions of waves, so its answer comes with a range.
 - Colours far outside what eyes can see are shown as the nearest visible colour.
 
 ## Sources
 
+The photos: Event Horizon Telescope Collaboration, [M87*, paper I, 2019](https://doi.org/10.3847/2041-8213/ab0ec7) and [Sagittarius A*, paper I, 2022](https://doi.org/10.3847/2041-8213/ac6674). The pictures on the page are computed, not copied. The wormhole: H. G. Ellis, 1973, and M. S. Morris and K. S. Thorne, 1988.
+
 Measured events: [Gravitational Wave Open Science Center](https://gwosc.org), and for GW250114 [arXiv:2509.08054](https://arxiv.org/abs/2509.08054) (its distance here is approximate).
+
+The recording in `data/gw150914.js`: LIGO Scientific Collaboration and Virgo Collaboration, [Gravitational Wave Open Science Center](https://gwosc.org/eventapi/html/GWTC-1-confident/GW150914/v3/), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the storage format was changed.
+
+The wave formula IMRPhenomD: S. Husa and others, [arXiv:1508.07006](https://arxiv.org/abs/1508.07006), and S. Khan and others, [arXiv:1508.07253](https://arxiv.org/abs/1508.07253). `phenom.js` is rewritten from [ripple](https://github.com/tedwards2412/ripple), MIT licence, (c) 2022 Adam Coogan and Thomas Edwards ([full text](licences/ripple-MIT.txt)).
