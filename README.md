@@ -1,0 +1,93 @@
+# Black Hole
+
+A black hole, computed from Einstein's theory of gravity in one Python file.
+No 3D engine and no graphics card: only NumPy, and Pillow to save the picture.
+
+<img src="black_hole.png" width="420" alt="A black hole with a glowing disk, bent by gravity">
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+python black_hole.py
+```
+
+After a few seconds you get `black_hole.png` (1080 × 1920).
+
+## Einstein's idea
+
+Newton said gravity is a force that pulls things together. In 1915 Einstein
+said something stranger: **gravity is not a force. Mass bends space and time,
+and everything moves along the bend.** Light too, although it weighs nothing.
+
+Near a black hole the bend is so strong that three things can happen to light:
+
+<img src="light_paths.png" width="420" alt="Light passing a black hole: some rays bend, one circles, one never returns">
+
+- It passes far away, and its path **bends**.
+- It passes at just the right distance, and it **circles** the black hole.
+- It comes too close, and it **never returns**.
+
+These paths are not drawn by hand. They come from the code in this project.
+
+## From the idea to one line of Python
+
+For light near a black hole that does not spin, Einstein's theory gives
+this equation:
+
+$$\frac{d^2u}{d\varphi^2} = \frac{3}{2}\,u^2 - u$$
+
+- `u` is 1 / distance to the black hole. A big `u` means very close.
+- `φ` is the angle the light has travelled around the black hole.
+- Distances are counted in event horizons, so the horizon is at distance 1.
+
+In Python it is one line:
+
+```python
+def einstein(u):
+    return 1.5 * u**2 - u
+```
+
+`- u` alone gives a straight line. That is light without gravity.
+`1.5 * u**2` is Einstein's part. **It is what bends the light.**
+
+## How the code works around it
+
+| Step | What happens | Where |
+|---|---|---|
+| 1 | **Ask a question for every pixel:** where did this light come from? We follow the light backwards, from the camera into space. | `trace` |
+| 2 | **Make it small.** A black hole is round, so a path depends on one number only: `b`, how far off-centre the light was aimed. 1,600 paths are enough for millions of pixels. | `Rays` |
+| 3 | **Follow the light, step by step.** At each small step, `einstein` says how much the path bends. | `light_path`, `runge_kutta` |
+| 4 | **See what the light met:** the hot disk, the stars, or the black hole. If it fell in, the pixel is black. | `shade` |
+| 5 | **Colour the gas.** Hotter gas is whiter. Gas that races towards us looks brighter, so one side shines more. | `Disk`, `doppler` |
+| 6 | **Develop it** like a photograph, with a little glow. | `develop` |
+
+### Why is there an arch above the black hole?
+
+The disk is flat, like the rings of Saturn. The arch is **the back of the
+disk**. Its light goes up, over the black hole, and down to the camera, so we
+see what is hidden behind.
+
+## Is it correct?
+
+Each run first compares the code with known results:
+
+| Test | This code | Known value |
+|---|---|---|
+| How close light can pass before it is lost | 2.598076 | 2.598076 (exact: 3√3 / 2) |
+| How much the Sun bends starlight | 1.75″ | 1.75″ |
+
+The second one is famous. Astronomers tested it during the solar eclipse of
+1919, and it made Einstein known all over the world.
+
+**What is simplified:** the black hole does not spin, the disk is perfectly
+thin, and the gas clouds and stars are invented. The brightness of the gas is
+tuned to look good. The bending of the light is the real calculation.
+
+## Review it
+
+Did you find a mistake, or do you have an idea? Open an
+[issue](https://github.com/MaxiBahrami/black-hole/issues). Good places to start
+reading are `einstein`, `light_path` and `shade`.
+
+Made by Maximilian.
