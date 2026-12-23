@@ -13,6 +13,180 @@
 "Tap a word with a dotted line to read what it means.":
   "Tryck på ett ord med prickad linje för att läsa vad det betyder.",
 
+/* atlas.html, atlas.js, app8.js */
+"Atlas of crashes":
+  "Krockatlas",
+"Atlas of black hole crashes":
+  "Atlas över svarta håls krockar",
+"All measured crashes of black holes and neutron stars, with error bars and sources. Filter, plot and download the data.":
+  "Alla uppmätta krockar mellan svarta hål och neutronstjärnor, med felstaplar och källor. Filtrera, rita och ladda ner data.",
+"Every measured crash":
+  "Alla uppmätta krockar",
+"Since 2015, detectors on Earth have heard black holes and neutron stars crash far away. This is the official list, with all its values and errors.":
+  "Sedan 2015 har detektorer på jorden hört svarta hål och neutronstjärnor krocka långt borta. Det här är den officiella listan, med alla värden och fel.",
+"Kind":
+  "Sort",
+"Published in":
+  "Publicerad i",
+"Both together, from":
+  "Båda tillsammans, från",
+"to, in Suns":
+  "till, i solar",
+"Signal strength at least":
+  "Signalstyrka minst",
+"False alarms at most":
+  "Falsklarm högst",
+"Show all again":
+  "Visa alla igen",
+"Be careful":
+  "Var försiktig",
+"Heavy crashes are louder, so we hear them from further away. This list shows what we can hear, not how common each kind really is.":
+  "Tunga krockar hörs starkare, så vi hör dem på längre avstånd. Listan visar vad vi kan höra, inte hur vanlig varje sort egentligen är.",
+"Every dot is a middle value. The true value lies within the error bar in 90 of 100 cases.":
+  "Varje prick är ett mittvärde. Det sanna värdet ligger inom felstapeln i 90 fall av 100.",
+"Weak signals may be noise. Look at “Chance that it is real” before you trust one.":
+  "Svaga signaler kan vara brus. Titta på ”Chansen att den är äkta” innan du litar på en.",
+"Plot":
+  "Diagram",
+"Table":
+  "Tabell",
+"Across":
+  "Vågrätt",
+"Up":
+  "Lodrätt",
+"Error bars":
+  "Felstaplar",
+"Across in steps of ×10":
+  "Vågrätt i steg om ×10",
+"Up in steps of ×10":
+  "Lodrätt i steg om ×10",
+"Download (CSV)":
+  "Ladda ner (CSV)",
+"Compare with gwosc.org":
+  "Jämför med gwosc.org",
+"Filter":
+  "Filter",
+"View":
+  "Vy",
+"The chosen crash":
+  "Den valda krocken",
+"Hide this crash":
+  "Dölj den här krocken",
+"Heavier object":
+  "Tyngre objektet",
+"Mass of the heavier object before the crash.":
+  "Det tyngre objektets massa före krocken.",
+"Lighter object":
+  "Lättare objektet",
+"Mass of the lighter object before the crash.":
+  "Det lättare objektets massa före krocken.",
+"Both together":
+  "Båda tillsammans",
+"Mass of both objects together before the crash.":
+  "Båda objektens massa tillsammans före krocken.",
+"One number made from both masses. The wave shows it best, so its error is small.":
+  "Ett enda tal av båda massorna. Det är det som vågen visar bäst, så felet är litet.",
+"After the crash":
+  "Efter krocken",
+"Mass of the object that is left after the crash.":
+  "Massan hos objektet som är kvar efter krocken.",
+"Spin along the orbit":
+  "Spinn längs banan",
+"Do the objects turn in the same direction as their orbit? 1 is fully with it, −1 fully against it. Scientists call it effective spin, χeff.":
+  "Roterar objekten åt samma håll som banan? 1 är helt med den, −1 helt mot den. Forskare kallar det effektivt spinn, χeff.",
+"Distance":
+  "Avstånd",
+"Mpc":
+  "Mpc",
+"How far away it was, judged by how weak the wave arrived (luminosity distance). 1 Mpc is one million parsec, or 3.26 million light years.":
+  "Hur långt bort den var, bedömt efter hur svag vågen kom fram (luminositetsavstånd). 1 Mpc är en miljon parsec, eller 3,26 miljoner ljusår.",
+"How much the wave was stretched on its way to us.":
+  "Hur mycket vågen drogs ut på vägen till oss.",
+"Signal strength":
+  "Signalstyrka",
+"How loud the signal is compared with the noise. Scientists write SNR.":
+  "Hur stark signalen är jämfört med bruset. Forskare skriver SNR.",
+"False alarms per year":
+  "Falsklarm per år",
+"How often noise alone would look this good. A smaller number is better.":
+  "Hur ofta bara brus skulle se så här bra ut. Ett mindre tal är bättre.",
+"Chance that it is real":
+  "Chansen att den är äkta",
+"The chance that the signal came from space, and not from noise in the detector.":
+  "Chansen att signalen kom från rymden, och inte från brus i detektorn.",
+"Date":
+  "Datum",
+"When the wave passed the Earth.":
+  "När vågen passerade jorden.",
+"Lighter divided by heavier":
+  "Lättare delat med tyngre",
+"1 means that both are equally heavy. Computed here from the two middle values, so it has no error bar.":
+  "1 betyder att båda är lika tunga. Uträknat här från de två mittvärdena, så det har ingen felstapel.",
+"Mass turned into waves":
+  "Massa som blev till vågor",
+"Both together, minus what is left. Computed here from the two middle values, so it is rough and has no error bar.":
+  "Båda tillsammans, minus det som är kvar. Uträknat här från de två mittvärdena, så det är ungefärligt och har ingen felstapel.",
+"Both above 3 Suns: black holes":
+  "Båda över 3 solar: svarta hål",
+"One below 3 Suns: maybe a neutron star":
+  "Ett under 3 solar: kanske en neutronstjärna",
+"Masses not published":
+  "Massor inte publicerade",
+"not published":
+  "inte publicerat",
+"Empty dot: only a limit is known":
+  "Tom prick: bara en gräns är känd",
+"Not in the plot, because a value is not published: {0}":
+  "Inte i diagrammet, eftersom ett värde inte är publicerat: {0}",
+"Time (UTC)":
+  "Tid (UTC)",
+"Heard by":
+  "Hördes av",
+"Official page":
+  "Officiell sida",
+"Watch these masses crash":
+  "Se de här massorna krocka",
+"The film uses the two middle masses, without spin.":
+  "Filmen använder de två mittvärdena för massorna, utan spinn.",
+"Any number":
+  "Vilket antal som helst",
+"1 per year":
+  "1 per år",
+"1 in 10 years":
+  "1 på 10 år",
+"1 in 100 years":
+  "1 på 100 år",
+"1 in 1,000 years":
+  "1 på 1 000 år",
+"{0} crashes":
+  "{0} krockar",
+"{0} of {1} crashes":
+  "{0} av {1} krockar",
+"Hidden because the value for this filter is not published: {0}":
+  "Dolda eftersom värdet för det här filtret inte är publicerat: {0}",
+"Bars: how many crashes there are for each step of “{0}”. {1} crashes.":
+  "Staplar: hur många krockar det finns för varje steg av ”{0}”. {1} krockar.",
+"Dots: “{0}” from left to right, “{1}” from bottom to top. {2} crashes. The left and right arrow keys choose one.":
+  "Prickar: ”{0}” från vänster till höger, ”{1}” nerifrån och upp. {2} krockar. Välj en med vänster och höger piltangent.",
+"All kinds":
+  "Alla sorter",
+"All lists":
+  "Alla listor",
+"How many crashes":
+  "Antal krockar",
+"Saved: {0} crashes with all their values.":
+  "Sparat: {0} krockar med alla värden.",
+"Asking gwosc.org …":
+  "Frågar gwosc.org …",
+"The official list has changed since {0}. New: {1}. Changed: {2}. Gone: {3}.":
+  "Den officiella listan har ändrats sedan {0}. Nya: {1}. Ändrade: {2}. Borta: {3}.",
+"All {0} crashes and {1} values are the same as on gwosc.org right now.":
+  "Alla {0} krockar och {1} värden är desamma som på gwosc.org just nu.",
+"gwosc.org did not answer. Are you online? Our copy is from {0}.":
+  "gwosc.org svarade inte. Är du uppkopplad? Vår kopia är från {0}.",
+"This link was made with the list of {0}. The list here is from {1}, so some values may be different.":
+  "Länken gjordes med listan från {0}. Listan här är från {1}, så vissa värden kan skilja sig.",
+
 /* index.html */
 "Home page":
   "Startsidan",
