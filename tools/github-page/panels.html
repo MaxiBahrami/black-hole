@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- The dark panels of the GitHub page. build.py takes a picture of this page and cuts it into assets/github/. -->
+<html lang="en"><meta charset="utf-8"><title>Panels</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#09080a;color:#f3ede4;font:25px/1.42 "Avenir Next",Avenir,"Segoe UI",sans-serif;width:1280px}
+section{position:relative;overflow:hidden;width:100%;background:#09080a}
+h1,h2,h3{font-weight:600;letter-spacing:-.022em;line-height:1.06}
+p{color:#cfc6b9}.gas{color:#ffb45e}
+img{display:block;object-fit:cover}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-position:70% 50%}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(#09080a00,#09080a)}
+.hero div{position:absolute;left:64px;top:128px;width:560px;z-index:1}
+h1{font-size:88px}.hero p{font-size:29px;margin-top:24px;width:470px;color:#e8e0d3}
+.pill{display:inline-block;margin-top:34px;background:#ffb45e;color:#241300;font-weight:600;font-size:27px;padding:17px 30px;border-radius:12px}
+.ring{width:62px;fill:none;stroke:#ffb45e;stroke-width:2.6;stroke-linecap:round;display:block;margin-bottom:20px}
+.nav{display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:0}.nav div{padding:14px 12px}.nav div:first-child{padding-left:64px}.nav div:last-child{padding-right:64px}
+.nav span{display:flex;align-items:center;justify-content:center;height:78px;border:1.5px solid #ffffff3d;border-radius:12px;font-weight:600;font-size:27px;background:#151317}
+.head{padding:74px 64px 0}.head h2,.proof h2,.road h2,.py h2{font-size:58px}.head p{font-size:27px;margin-top:14px}
+.labs{display:grid;grid-template-columns:1fr 1fr}.labs div{height:500px;padding:20px 14px 0 64px}.labs div:nth-child(even){padding:20px 64px 0 14px}
+.labs img{width:100%;height:312px;border-radius:14px;background:#0f0d11;outline:1.5px solid #ffffff2b;outline-offset:-1.5px}.labs h3{font-size:34px;margin-top:20px}.labs p{font-size:24px;line-height:1.36;margin-top:6px}
+.proof{background:#efe8dc;color:#1d1a17;display:grid;grid-template-columns:1fr 392px;gap:56px;padding:64px;align-items:center}
+.proof p{color:#4d463e}.proof img{width:392px;height:472px;border-radius:14px}
+.eq{font:50px/1.1 "STIX Two Text","Times New Roman",serif;color:#1d1a17!important;margin:20px 0 14px;display:flex;align-items:center;gap:.3em}.eq span{display:inline-flex;flex-direction:column;text-align:center;font-size:.76em}.eq span i{font-style:normal}.eq i+i{border-top:2px solid}
+table{width:100%;border-collapse:collapse;font-size:25px}td,th{text-align:left;padding:11px 0;border-bottom:1.5px solid #1d1a1733;font-weight:400;white-space:nowrap}th{color:#6b6258;font-size:22px}td+td{font-weight:600}td:not(:last-child),th:not(:last-child){padding-right:24px}
+.road{padding:64px}.road .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:38px}
+.road .cols div{border-top:3px solid #ffb45e;padding-top:18px}.road h3{font-size:29px;margin-bottom:14px}.road p{font-size:23px;line-height:1.3;margin-bottom:12px}
+.py{display:grid;grid-template-columns:470px 1fr;height:600px}.py>img{width:100%;height:600px;object-position:50% 50%}.py>div{padding:60px 64px 0 48px}.py>img{-webkit-mask:linear-gradient(90deg,#000 62%,#0000)}.py p{margin-top:16px}
+pre{font:23px/1.55 Menlo,Consolas,monospace;background:#151317;border:1.5px solid #ffffff24;border-radius:12px;padding:20px 24px;margin-top:26px;color:#f3ede4}pre b{color:#ffb45e;font-weight:400}
+/* phone */
+.phone{width:752px;font-size:33px}
+.phone .hero>img{object-position:50% 30%;height:900px;inset:-210px 0 auto;object-position:50% 50%}.phone .hero::after{height:600px;background:linear-gradient(#09080a00,#09080a 34%)}.phone .hero div{left:36px;right:36px;top:auto;bottom:40px;width:auto}.phone .hero p{font-size:37px;width:auto}.phone .ring{display:none}.phone .pill{font-size:37px;padding:22px 40px}
+.phone .nav div{padding:12px 8px}.phone .nav div:first-child{padding-left:36px}.phone .nav div:last-child{padding-right:36px}.phone .nav span{font-size:34px;height:92px}
+.phone .labs div{height:390px;padding:12px 8px 0 36px}.phone .labs div:nth-child(even){padding:12px 36px 0 8px}.phone .labs img{height:252px}.phone .labs h3{font-size:36px;margin-top:16px;line-height:1.12}.phone .labs p{display:none}
+.phone .head{padding:56px 36px 0}.phone .head p{font-size:33px}
+.phone .proof{grid-template-columns:1fr;padding:56px 36px;gap:0}.phone .proof img{display:none}.phone table{font-size:30px}.phone td:not(:last-child){padding-right:18px}.phone th{font-size:27px}.phone td:first-child{white-space:normal;line-height:1.2;padding-right:16px}
+.phone .road{padding:56px 36px}.phone .road .cols{grid-template-columns:1fr 1fr;gap:36px 28px}.phone .road h3{font-size:37px}.phone .road p{font-size:31px}
+.phone .py{grid-template-columns:1fr;height:auto}.phone .py>img{display:none}.phone .py>div{padding:20px 36px 60px}.phone pre{font-size:27px;padding:20px}
+</style>
+<body><script>
+const phone = location.search === "?phone", A = "../../assets/"; if (phone) document.body.className = "phone";
+const LABS = [["one", "One black hole", "Fly there, throw light at it, then switch off your rocket and fall in."], ["two", "Two black holes crash", "See the waves they send through space, and hear them."], ["signal", "Find a real crash", "The real LIGO recording from 2015. Clean the noise, find the wave."], ["photo", "Take the photo", "Build a telescope as big as the Earth, and weigh the hole."], ["galaxy", "Our own black hole", "Follow real stars at the centre of our galaxy."], ["sun", "The Sun and a torn star", "Test Einstein with an eclipse, then tear a star apart."]];
+const ROAD = [["Easier to start", ["A word list", "Tours in more labs", "Help when you are stuck"]], ["More to do", ["More challenges", "A visitor's passport", "A quiz with friends", "Your size, your fall"]], ["Easier to share", ["A postcard", "QR codes for schools and museums"]], ["For more people", ["The lesson in French", "More languages", "A museum mode", "A tour read aloud"]]];
+const nav = phone ? ["Explore", "Tour", "Teachers"] : ["Start exploring", "Take the 5-minute tour", "For teachers"];
+document.body.insertAdjacentHTML("beforeend", `
+<section class="hero" data-cut="hero" style="height:${phone ? 1080 : 700}px"><img src="${A}${phone ? "hero-tall" : "hero"}.webp"><div><svg class="ring" viewBox="0 0 32 32"><circle cx="16" cy="16" r="9.5"/><path d="M1.5 19.5C8 22 24 18.5 30.5 12.5"/></svg><h1>Black Hole Explorer</h1><p>Fly there, fall in, and hear two of them crash. Real physics, live in your browser.</p><span class="pill">Open the website</span></div></section>
+<section class="nav" data-cells="go">${nav.map(n => `<div><span>${n}</span></div>`).join("")}</section>
+<section class="head" data-cut="labs" style="height:${phone ? 250 : 220}px"><h2>Six labs to get lost in</h2><p>Small experiments that you do yourself, at three levels.</p></section>
+<section class="labs" data-cells="lab">${LABS.map(([i, h, p]) => `<div><img src="${A}${i}.webp"><h3>${h}</h3><p>${p}</p></div>`).join("")}</section>
+<section class="proof" data-cut="proof"><div><h2>Compare it with the real universe</h2><p class="eq"><span><i>d²u</i><i>dφ²</i></span> = <span><i>3</i><i>2</i></span> u² − u</p><table><tr><th>What</th><th>Here</th><th>Known</th></tr><tr><td>The Sun bends starlight</td><td>1.75″</td><td>1.75″</td></tr><tr><td>How close light can pass, in horizons</td><td>2.598</td><td>2.598</td></tr><tr><td>The two holes of 2015, in Suns</td><td>34 + 32</td><td>34.6 + 30.0</td></tr><tr><td>The hole in M87, in billion Suns</td><td>6.4</td><td>6.5 ± 0.7</td></tr></table></div><img src="${A}light-paths.webp"></section>
+<section class="road" data-cut="next"><h2>What comes next</h2><div class="cols">${ROAD.map(([h, l]) => `<div><h3>${h}</h3>${l.map(x => `<p>${x}</p>`).join("")}</div>`).join("")}</div></section>
+<section class="py" data-cut="python"><img src="${A}hero-tall.webp"><div><h2>One Python file</h2><p>It all grew out of this program. No 3D engine and no graphics card, only Einstein's equation.</p><pre><b>def</b> einstein(u):
+    <b>return</b> 1.5 * u**2 - u</pre><pre>python black_hole.py</pre></div></section>`);
+// where to cut: name, left, top, width, height
+addEventListener("load", () => { const out = []; const add = (n, e) => { const r = e.getBoundingClientRect(); out.push([n, r.left, r.top, r.width, r.height]); }; for (const s of document.querySelectorAll("section")) if (s.dataset.cut) add(s.dataset.cut, s); else [...s.children].forEach((c, i) => add(s.dataset.cells + (i + 1), c)); const j = document.createElement("script"); j.type = "application/json"; j.id = "cuts"; j.textContent = JSON.stringify(out); document.body.append(j); });
+</script>
