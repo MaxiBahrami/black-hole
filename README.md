@@ -8,7 +8,7 @@
 | About 5 minutes | Take a guided tour: [School](https://maxibahrami.github.io/black-hole/explorer/#tour=school), [College](https://maxibahrami.github.io/black-hole/explorer/#tour=college) or [Master's](https://maxibahrami.github.io/black-hole/explorer/#tour=master) |
 | A bit longer | [Find the real crash from 2015](https://maxibahrami.github.io/black-hole/explorer/signal.html) in the noise |
 | A whole lesson | [Worksheets and answers](https://maxibahrami.github.io/black-hole/explorer/teachers.html) for 45 minutes |
-| Measure it yourself | [Two black holes from the real recording, with error bars](https://maxibahrami.github.io/black-hole/explorer/measure.html), next to the official result |
+| Measure it yourself | [Five crashes from the real recordings, with error bars](https://maxibahrami.github.io/black-hole/explorer/measure.html), next to the official result |
 | Real data | [The atlas of all 492 measured crashes](https://maxibahrami.github.io/black-hole/explorer/atlas.html), with error bars, plots and a download |
 | A question of your own | [Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html), and send it to a friend |
 

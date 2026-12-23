@@ -179,6 +179,7 @@ Measuring a crash (exact sum, LIGO's result, repeatable). The second one takes m
 
 ```bash
 node tests/measure.test.js
+node tests/crashes.test.js
 ```
 
 ```bash
@@ -229,15 +230,17 @@ The tests compare the code with results that are known exactly: light circles, l
 
 `measure.js` does in the browser what LIGO's own programs do on big computers, with a simpler wave.
 
-1. **Search.** Waves of about 200 chirp masses slide along both recordings (matched filter). The loudest match is the first guess. No published value is used.
+1. **Search.** Waves of many chirp masses, for similar and for very unequal pairs, slide along the recordings (matched filter), close to the moment on the official list. The loudest match is the first guess. No published value is used.
 2. **What we believe before we look (prior).** Component masses as they arrive on Earth: uniform. Spins along the orbit: what spins of any size (up to 0.99) in any direction give. Direction and tilt: the same everywhere. Distance: even in comoving volume and time at the source, Planck 2015. LIGO starts in the same way.
-3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds, 20 Hz and up. Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. It differs from the exact sum by less than 0.05 in ln L.
-4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. The page compares the teams (Gelman and Rubin's R).
+3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds, 20 Hz and up (Livingston 30 Hz and up for GW190814, because of storms, [as LIGO did](https://arxiv.org/abs/2006.12611)). Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. It differs from the exact sum by less than 0.05 in ln L.
+4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. One kind of step follows the curve where mass ratio and spin make up for each other, because walkers got stuck there. The page compares the teams (Gelman and Rubin's R).
 5. **The result.** The middle value and the range that holds 90 of 100 walkers, in the same units as the official list.
 
 **Are the error bars honest?** We hid 402 invented crashes in noise as loud as LIGO's and measured them all. The truth was inside the 90% error bar in 91% of them for the heavier mass, 94% for the lighter one, 90% for the total mass, 91% for the chirp mass, 90% for the spin and 88% for the distance. Chance alone gives 90 ± 1.5%, so the bars are right, and a little too wide for the lighter mass. The noise in this test is perfectly regular. Real noise is not, and this test does not cover that.
 
 The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
+
+**Five crashes.** GW150914 (two detectors) and GW190412, GW190521, GW190814 and GW200129_065458 (three detectors, with Virgo). For all five, every official value lies inside our error bars. For GW190814 our bars for the masses are about five times as long as the official ones, because the higher tones we leave out say much about very unequal pairs. Without them our distance is also a quarter too large (287 instead of 230 Mpc), and that makes the chirp mass 1.5% too small. In GW200129_065458 a disturbance hit Livingston during the crash. The official result removed it first ([more about it](https://arxiv.org/abs/2206.11932)), our recording still contains it.
 
 ## What is simplified
 
@@ -248,7 +251,7 @@ The wave formula is IMRPhenomD: spins along the orbit, main tone only. The offic
 - With spin or charge the journey stops at the inner horizon, because nobody knows what is really there.
 - **Two holes:** a perfect answer needs a supercomputer. The spiral uses the post-Newtonian formula TaylorT4. The last moments, the crash and the last hole use IMRPhenomD, a formula fitted to supercomputer results. The wave is only its main tone. The weaker overtones are left out: about 1 to 7% of the energy for similar holes, and more than 10% for very unequal ones.
 - The picture of two holes adds two exact holes together. That solves Einstein's equation when they are far apart and after they have become one, but not during the crash.
-- **The real recording:** the noise is measured from these 32 seconds only, and the computed wave has no spin. LIGO uses much more data and millions of waves, so its answer comes with a range.
+- **The real recording** (the page "Real recording"): the noise is measured from these 32 seconds only, and the computed wave has no spin. LIGO uses much more data and millions of waves, so its answer comes with a range.
 - Colours far outside what eyes can see are shown as the nearest visible colour.
 
 ## Sources
@@ -259,6 +262,6 @@ The atlas: the list GWTC from [gwosc.org](https://gwosc.org/eventapi/html/GWTC/)
 
 Measured events: [Gravitational Wave Open Science Center](https://gwosc.org), and for GW250114 [arXiv:2509.08054](https://arxiv.org/abs/2509.08054) (its distance here is approximate).
 
-The recording in `data/gw150914.js`: LIGO Scientific Collaboration and Virgo Collaboration, [Gravitational Wave Open Science Center](https://gwosc.org/eventapi/html/GWTC-1-confident/GW150914/v3/), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the storage format was changed.
+The recording in `data/gw150914.js`: LIGO Scientific Collaboration and Virgo Collaboration, [Gravitational Wave Open Science Center](https://gwosc.org/eventapi/html/GWTC-1-confident/GW150914/v3/), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the storage format was changed. The same goes for `data/gw190412.js`, `gw190521.js`, `gw190814.js` and `gw200129.js`, made with `tools/recording.py`. These four are loaded only when you choose them, and they are not part of the copy that works without internet.
 
 The wave formula IMRPhenomD: S. Husa and others, [arXiv:1508.07006](https://arxiv.org/abs/1508.07006), and S. Khan and others, [arXiv:1508.07253](https://arxiv.org/abs/1508.07253). `phenom.js` is rewritten from [ripple](https://github.com/tedwards2412/ripple), MIT licence, (c) 2022 Adam Coogan and Thomas Edwards ([full text](licences/ripple-MIT.txt)).
