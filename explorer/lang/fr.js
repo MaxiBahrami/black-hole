@@ -196,8 +196,6 @@
   "Mesure deux trous noirs à partir du vrai enregistrement, avec barres d'erreur, et compare ton résultat au résultat officiel.",
 "How sure can we be?":
   "À quel point peut-on être sûr ?",
-"This is the real recording of GW150914, the first crash ever heard. 160 walkers try one wave after the other and stay longest where the wave fits best.":
-  "Voici le vrai enregistrement de GW150914, la première collision jamais entendue. 160 marcheurs essaient une onde après l'autre et restent le plus longtemps là où l'onde correspond le mieux.",
 "What they agree on, we know. Where they spread out, we are not sure. That spread is the error bar.":
   "Là où ils sont d'accord, on sait. Là où ils se dispersent, on n'est pas sûr. Cette dispersion, c'est la barre d'erreur.",
 "Recording from":
@@ -228,16 +226,12 @@
   "Progression",
 "Measure it yourself":
   "Mesure-la toi-même",
-"Both detectors":
-  "Les deux détecteurs",
 "Only Hanford":
   "Hanford seulement",
 "Only Livingston":
   "Livingston seulement",
 "Any spin":
   "N'importe quelle rotation",
-"Short (up to a minute)":
-  "Courte (une minute au plus)",
 "Long (more exact)":
   "Longue (plus précise)",
 "1 of 3. Searching for the wave …":
@@ -270,8 +264,6 @@
   "L'enregistrement et les ondes qui correspondent, autour du moment de la collision.",
 "{0}: without the wave, the rest is ordinary noise. {1} of 100 quiet moments are louder.":
   "{0} : sans l'onde, le reste est du bruit ordinaire. {1} moments calmes sur 100 sont plus forts.",
-"{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder.":
-  "{0} : sans l'onde, il reste quelque chose. Seuls {1} moments calmes sur 100 sont plus forts.",
 "This lab":
   "Ce labo",
 "Official":
@@ -294,6 +286,34 @@
   "Arrêté.",
 "Saved: the waves that fit, one per line.":
   "Enregistré : les ondes qui correspondent, une par ligne.",
+"160 walkers try one wave after the other on the real recording. They stay longest where the wave fits best.":
+  "160 marcheurs essaient une onde après l'autre sur le vrai enregistrement. Ils restent le plus longtemps là où l'onde correspond le mieux.",
+"For very unequal pairs our error bars are longer than the official ones, because our simple wave leaves out the higher tones. They would make the error bars shorter.":
+  "Pour les paires très inégales, nos barres d'erreur sont plus longues que les officielles, car notre onde simple laisse de côté les tons plus aigus. Ils raccourciraient les barres d'erreur.",
+"The first crash ever heard, on 14 September 2015.":
+  "La première collision jamais entendue, le 14 septembre 2015.",
+"A very unequal pair: one hole is about three times as heavy as the other.":
+  "Une paire très inégale : un trou est environ trois fois plus lourd que l'autre.",
+"One of the heaviest crashes. Its wave is so low that only the last moments can be heard.":
+  "L'une des collisions les plus lourdes. Son onde est si grave qu'on n'entend que les derniers instants.",
+"The lighter object has only 2.6 Suns. Nobody knows if it is a black hole or a neutron star. Storms disturbed Livingston, so its lowest tones do not count.":
+  "L'objet le plus léger n'a que 2,6 masses solaires. Personne ne sait si c'est un trou noir ou une étoile à neutrons. Des orages ont perturbé Livingston, donc ses tons les plus graves ne comptent pas.",
+"A loud crash. Livingston was disturbed at the same time, and scientists still discuss what that does to the result.":
+  "Une collision forte. Livingston était perturbé au même moment, et les scientifiques discutent encore de l'effet sur le résultat.",
+"All detectors":
+  "Tous les détecteurs",
+"Without Virgo":
+  "Sans Virgo",
+"Short":
+  "Courte",
+"Loading the recording …":
+  "Chargement de l'enregistrement …",
+"This recording could not be loaded. Are you online? GW150914 also works without internet.":
+  "Cet enregistrement n'a pas pu être chargé. Es-tu en ligne ? GW150914 marche aussi sans internet.",
+"{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder. It can be a disturbance in the detector, or something our simple wave leaves out.":
+  "{0} : sans l'onde, il reste quelque chose. Seuls {1} moments calmes sur 100 sont plus forts. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
+"{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
+  "{0} : sans l'onde, il reste quelque chose. C'est plus fort que tous les moments calmes. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
 
 /* index.html */
 "Home page":

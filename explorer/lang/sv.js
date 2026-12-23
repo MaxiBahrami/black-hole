@@ -196,8 +196,6 @@
   "Mät två svarta hål ur den riktiga inspelningen, med felstaplar, och jämför ditt resultat med det officiella.",
 "How sure can we be?":
   "Hur säkra kan vi vara?",
-"This is the real recording of GW150914, the first crash ever heard. 160 walkers try one wave after the other and stay longest where the wave fits best.":
-  "Det här är den riktiga inspelningen av GW150914, den första krocken som någonsin hörts. 160 vandrare provar den ena vågen efter den andra och stannar längst där vågen passar bäst.",
 "What they agree on, we know. Where they spread out, we are not sure. That spread is the error bar.":
   "Det de är överens om vet vi. Där de sprider ut sig är vi osäkra. Den spridningen är felstapeln.",
 "Recording from":
@@ -228,16 +226,12 @@
   "Förlopp",
 "Measure it yourself":
   "Mät den själv",
-"Both detectors":
-  "Båda detektorerna",
 "Only Hanford":
   "Bara Hanford",
 "Only Livingston":
   "Bara Livingston",
 "Any spin":
   "Vilket spinn som helst",
-"Short (up to a minute)":
-  "Kort (högst en minut)",
 "Long (more exact)":
   "Lång (mer exakt)",
 "1 of 3. Searching for the wave …":
@@ -270,8 +264,6 @@
   "Inspelningen och vågorna som passar, runt krockens ögonblick.",
 "{0}: without the wave, the rest is ordinary noise. {1} of 100 quiet moments are louder.":
   "{0}: utan vågen är resten vanligt brus. {1} av 100 lugna ögonblick är starkare.",
-"{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder.":
-  "{0}: utan vågen finns något kvar. Bara {1} av 100 lugna ögonblick är starkare.",
 "This lab":
   "Det här labbet",
 "Official":
@@ -294,6 +286,34 @@
   "Stoppat.",
 "Saved: the waves that fit, one per line.":
   "Sparat: vågorna som passar, en per rad.",
+"160 walkers try one wave after the other on the real recording. They stay longest where the wave fits best.":
+  "160 vandrare provar den ena vågen efter den andra på den riktiga inspelningen. De stannar längst där vågen passar bäst.",
+"For very unequal pairs our error bars are longer than the official ones, because our simple wave leaves out the higher tones. They would make the error bars shorter.":
+  "För mycket olika par är våra felstaplar längre än de officiella, för vår enkla våg utelämnar de högre tonerna. De skulle göra felstaplarna kortare.",
+"The first crash ever heard, on 14 September 2015.":
+  "Den första krocken som någonsin hörts, den 14 september 2015.",
+"A very unequal pair: one hole is about three times as heavy as the other.":
+  "Ett mycket olika par: det ena hålet är ungefär tre gånger så tungt som det andra.",
+"One of the heaviest crashes. Its wave is so low that only the last moments can be heard.":
+  "En av de tyngsta krockarna. Vågen är så låg att bara de sista ögonblicken hörs.",
+"The lighter object has only 2.6 Suns. Nobody knows if it is a black hole or a neutron star. Storms disturbed Livingston, so its lowest tones do not count.":
+  "Det lättare objektet har bara 2,6 solmassor. Ingen vet om det är ett svart hål eller en neutronstjärna. Oväder störde Livingston, så dess lägsta toner räknas inte.",
+"A loud crash. Livingston was disturbed at the same time, and scientists still discuss what that does to the result.":
+  "En stark krock. Livingston stördes samtidigt, och forskare diskuterar fortfarande vad det gör med resultatet.",
+"All detectors":
+  "Alla detektorer",
+"Without Virgo":
+  "Utan Virgo",
+"Short":
+  "Kort",
+"Loading the recording …":
+  "Laddar inspelningen …",
+"This recording could not be loaded. Are you online? GW150914 also works without internet.":
+  "Inspelningen kunde inte laddas. Är du uppkopplad? GW150914 fungerar också utan internet.",
+"{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder. It can be a disturbance in the detector, or something our simple wave leaves out.":
+  "{0}: utan vågen finns något kvar. Bara {1} av 100 lugna ögonblick är starkare. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
+"{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
+  "{0}: utan vågen finns något kvar. Det är starkare än alla lugna ögonblick. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
 
 /* index.html */
 "Home page":

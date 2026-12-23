@@ -21,7 +21,9 @@ if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = f
 </header>
 <section id="left" class="panel" aria-label="Settings"><div class="body">
   <h2>How sure can we be?</h2>
-  <p class="plain">This is the real recording of GW150914, the first crash ever heard. 160 walkers try one wave after the other and stay longest where the wave fits best.</p>
+  <label class="field wide">Crash<select id="event"></select></label>
+  <p class="plain" id="story"></p>
+  <p class="plain">160 walkers try one wave after the other on the real recording. They stay longest where the wave fits best.</p>
   <p class="plain">What they agree on, we know. Where they spread out, we are not sure. That spread is the error bar.</p>
   <label class="field wide">Recording from<select id="sites"></select></label>
   <label class="field wide">The holes may have<select id="spin"></select></label>
@@ -32,6 +34,7 @@ if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = f
   <p id="stage" role="status"></p><progress id="how" max="1" value="0" aria-label="Progress" hidden></progress>
   <details class="fold" open><summary>What is simplified</summary><div>
   <p class="plain">The noise is measured from these 32 seconds only. The spins point along the orbit, and the wave is only its main tone. LIGO also tries tilted spins, more tones and several formulas, so small differences are normal.</p>
+  <p class="plain">For very unequal pairs our error bars are longer than the official ones, because our simple wave leaves out the higher tones. They would make the error bars shorter.</p>
   <p class="plain">Before looking, every pair of masses and every direction in the sky counts as equally likely.</p>
   </div></details>
 </div></section>
@@ -45,6 +48,6 @@ if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = f
 <p id="credit">Data: <a href="https://gwosc.org">LIGO, Virgo and KAGRA</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 <p id="note" role="status"></p>
 <div id="fail" hidden></div>
-<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="words.js"></script><script src="explain.js"></script><script src="draw.js"></script><script src="physics.js"></script><script src="phenom.js"></script><script src="merge.js"></script><script src="signal.js"></script><script src="measure.js"></script><script src="data/gw150914.js"></script><script src="data/atlas.js"></script><script src="atlas.js"></script><script src="app9.js"></script>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="words.js"></script><script src="explain.js"></script><script src="draw.js"></script><script src="physics.js"></script><script src="phenom.js"></script><script src="merge.js"></script><script src="signal.js"></script><script src="measure.js"></script><script src="data/atlas.js"></script><script src="atlas.js"></script><script src="app9.js"></script>
 </body>
 </html>
