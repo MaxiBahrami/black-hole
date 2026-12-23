@@ -236,8 +236,8 @@
   "Bara Livingston",
 "Any spin":
   "Vilket spinn som helst",
-"Short (seconds)":
-  "Kort (sekunder)",
+"Short (up to a minute)":
+  "Kort (högst en minut)",
 "Long (more exact)":
   "Lång (mer exakt)",
 "1 of 3. Searching for the wave …":

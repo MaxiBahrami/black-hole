@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-2d2d326b993e", FILES = {
+const VERSION = "black-hole-40a912db3a5c", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -9,7 +9,7 @@ const VERSION = "black-hole-2d2d326b993e", FILES = {
  "app6.js": "b108a9b14857",
  "app7.js": "16d245a3d361",
  "app8.js": "b7efdb1f1312",
- "app9.js": "472c2f3712f3",
+ "app9.js": "ab2befa8397d",
  "atlas.html": "1aa8926d9e34",
  "atlas.js": "ed207efc1852",
  "class.js": "8fb4c79af6ed",
@@ -30,8 +30,8 @@ const VERSION = "black-hole-2d2d326b993e", FILES = {
  "index.html": "7f762780dd5d",
  "lab.html": "ab47584ebb7f",
  "lab.js": "286c54790d0d",
- "lang/fr.js": "3725cc28388e",
- "lang/sv.js": "fd7f180beed2",
+ "lang/fr.js": "ce9d37121732",
+ "lang/sv.js": "9c44b49a7fdd",
  "lang.js": "d783f08e43e3",
  "licences/instrument-sans-OFL.txt": "9e27a72ed30e",
  "licences/michroma-OFL.txt": "33c39ce59a45",

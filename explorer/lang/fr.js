@@ -236,8 +236,8 @@
   "Livingston seulement",
 "Any spin":
   "N'importe quelle rotation",
-"Short (seconds)":
-  "Courte (secondes)",
+"Short (up to a minute)":
+  "Courte (une minute au plus)",
 "Long (more exact)":
   "Longue (plus précise)",
 "1 of 3. Searching for the wave …":

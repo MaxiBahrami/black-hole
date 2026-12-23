@@ -235,6 +235,8 @@ The tests compare the code with results that are known exactly: light circles, l
 4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. The page compares the teams (Gelman and Rubin's R).
 5. **The result.** The middle value and the range that holds 90 of 100 walkers, in the same units as the official list.
 
+**Are the error bars honest?** We hid 402 invented crashes in noise as loud as LIGO's and measured them all. The truth was inside the 90% error bar in 91% of them for the heavier mass, 94% for the lighter one, 90% for the total mass, 91% for the chirp mass, 90% for the spin and 88% for the distance. Chance alone gives 90 ± 1.5%, so the bars are right, and a little too wide for the lighter mass. The noise in this test is perfectly regular. Real noise is not, and this test does not cover that.
+
 The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
 ## What is simplified
