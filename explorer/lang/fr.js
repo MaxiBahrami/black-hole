@@ -13,6 +13,180 @@
 "Tap a word with a dotted line to read what it means.":
   "Touche un mot souligné en pointillé pour lire ce qu'il veut dire.",
 
+/* atlas.html, atlas.js, app8.js */
+"Atlas of crashes":
+  "Atlas des collisions",
+"Atlas of black hole crashes":
+  "Atlas des collisions de trous noirs",
+"All measured crashes of black holes and neutron stars, with error bars and sources. Filter, plot and download the data.":
+  "Toutes les collisions mesurées de trous noirs et d'étoiles à neutrons, avec barres d'erreur et sources. Filtre, trace et télécharge les données.",
+"Every measured crash":
+  "Toutes les collisions mesurées",
+"Since 2015, detectors on Earth have heard black holes and neutron stars crash far away. This is the official list, with all its values and errors.":
+  "Depuis 2015, des détecteurs sur Terre entendent des trous noirs et des étoiles à neutrons se heurter très loin. Voici la liste officielle, avec toutes ses valeurs et ses erreurs.",
+"Kind":
+  "Type",
+"Published in":
+  "Publiée dans",
+"Both together, from":
+  "Les deux ensemble, de",
+"to, in Suns":
+  "à, en Soleils",
+"Signal strength at least":
+  "Force du signal, au moins",
+"False alarms at most":
+  "Fausses alertes, au plus",
+"Show all again":
+  "Tout montrer",
+"Be careful":
+  "Sois prudent",
+"Heavy crashes are louder, so we hear them from further away. This list shows what we can hear, not how common each kind really is.":
+  "Les collisions lourdes sont plus fortes, donc on les entend de plus loin. Cette liste montre ce que l'on peut entendre, pas la vraie fréquence de chaque type.",
+"Every dot is a middle value. The true value lies within the error bar in 90 of 100 cases.":
+  "Chaque point est une valeur centrale. La vraie valeur est dans la barre d'erreur dans 90 cas sur 100.",
+"Weak signals may be noise. Look at “Chance that it is real” before you trust one.":
+  "Un signal faible peut être du bruit. Regarde « Chance que ce soit réel » avant de t'y fier.",
+"Plot":
+  "Graphique",
+"Table":
+  "Tableau",
+"Across":
+  "Horizontal",
+"Up":
+  "Vertical",
+"Error bars":
+  "Barres d'erreur",
+"Across in steps of ×10":
+  "Horizontal par pas de ×10",
+"Up in steps of ×10":
+  "Vertical par pas de ×10",
+"Download (CSV)":
+  "Télécharger (CSV)",
+"Compare with gwosc.org":
+  "Comparer avec gwosc.org",
+"Filter":
+  "Filtre",
+"View":
+  "Vue",
+"The chosen crash":
+  "La collision choisie",
+"Hide this crash":
+  "Masquer cette collision",
+"Heavier object":
+  "Objet le plus lourd",
+"Mass of the heavier object before the crash.":
+  "Masse de l'objet le plus lourd avant la collision.",
+"Lighter object":
+  "Objet le plus léger",
+"Mass of the lighter object before the crash.":
+  "Masse de l'objet le plus léger avant la collision.",
+"Both together":
+  "Les deux ensemble",
+"Mass of both objects together before the crash.":
+  "Masse des deux objets ensemble avant la collision.",
+"One number made from both masses. The wave shows it best, so its error is small.":
+  "Un seul nombre tiré des deux masses. C'est lui que l'onde montre le mieux, donc son erreur est petite.",
+"After the crash":
+  "Après la collision",
+"Mass of the object that is left after the crash.":
+  "Masse de l'objet qui reste après la collision.",
+"Spin along the orbit":
+  "Rotation le long de l'orbite",
+"Do the objects turn in the same direction as their orbit? 1 is fully with it, −1 fully against it. Scientists call it effective spin, χeff.":
+  "Les objets tournent-ils dans le même sens que leur orbite ? 1 : tout à fait, −1 : tout à fait à l'inverse. Les scientifiques parlent de spin effectif, χeff.",
+"Distance":
+  "Distance",
+"Mpc":
+  "Mpc",
+"How far away it was, judged by how weak the wave arrived (luminosity distance). 1 Mpc is one million parsec, or 3.26 million light years.":
+  "À quelle distance elle était, d'après la faiblesse de l'onde à l'arrivée (distance de luminosité). 1 Mpc, c'est un million de parsecs, ou 3,26 millions d'années-lumière.",
+"How much the wave was stretched on its way to us.":
+  "De combien l'onde a été étirée en venant vers nous.",
+"Signal strength":
+  "Force du signal",
+"How loud the signal is compared with the noise. Scientists write SNR.":
+  "La force du signal comparée au bruit. Les scientifiques écrivent SNR.",
+"False alarms per year":
+  "Fausses alertes par an",
+"How often noise alone would look this good. A smaller number is better.":
+  "Combien de fois le bruit seul aurait l'air aussi convaincant. Plus le nombre est petit, mieux c'est.",
+"Chance that it is real":
+  "Chance que ce soit réel",
+"The chance that the signal came from space, and not from noise in the detector.":
+  "La chance que le signal vienne de l'espace, et non du bruit dans le détecteur.",
+"Date":
+  "Date",
+"When the wave passed the Earth.":
+  "Quand l'onde est passée par la Terre.",
+"Lighter divided by heavier":
+  "Le plus léger divisé par le plus lourd",
+"1 means that both are equally heavy. Computed here from the two middle values, so it has no error bar.":
+  "1 veut dire que les deux ont la même masse. Calculé ici à partir des deux valeurs centrales, donc sans barre d'erreur.",
+"Mass turned into waves":
+  "Masse changée en ondes",
+"Both together, minus what is left. Computed here from the two middle values, so it is rough and has no error bar.":
+  "Les deux ensemble, moins ce qui reste. Calculé ici à partir des deux valeurs centrales, donc approximatif et sans barre d'erreur.",
+"Both above 3 Suns: black holes":
+  "Les deux au-dessus de 3 Soleils : trous noirs",
+"One below 3 Suns: maybe a neutron star":
+  "Un en dessous de 3 Soleils : peut-être une étoile à neutrons",
+"Masses not published":
+  "Masses non publiées",
+"not published":
+  "non publié",
+"Empty dot: only a limit is known":
+  "Point vide : seule une limite est connue",
+"Not in the plot, because a value is not published: {0}":
+  "Absentes du graphique, car une valeur n'est pas publiée : {0}",
+"Time (UTC)":
+  "Heure (UTC)",
+"Heard by":
+  "Entendue par",
+"Official page":
+  "Page officielle",
+"Watch these masses crash":
+  "Voir ces masses se heurter",
+"The film uses the two middle masses, without spin.":
+  "Le film utilise les deux masses centrales, sans rotation.",
+"Any number":
+  "N'importe quel nombre",
+"1 per year":
+  "1 par an",
+"1 in 10 years":
+  "1 en 10 ans",
+"1 in 100 years":
+  "1 en 100 ans",
+"1 in 1,000 years":
+  "1 en 1 000 ans",
+"{0} crashes":
+  "{0} collisions",
+"{0} of {1} crashes":
+  "{0} collisions sur {1}",
+"Hidden because the value for this filter is not published: {0}":
+  "Masquées, car la valeur pour ce filtre n'est pas publiée : {0}",
+"Bars: how many crashes there are for each step of “{0}”. {1} crashes.":
+  "Barres : combien de collisions pour chaque pas de « {0} ». {1} collisions.",
+"Dots: “{0}” from left to right, “{1}” from bottom to top. {2} crashes. The left and right arrow keys choose one.":
+  "Points : « {0} » de gauche à droite, « {1} » de bas en haut. {2} collisions. Les flèches gauche et droite en choisissent une.",
+"All kinds":
+  "Tous les types",
+"All lists":
+  "Toutes les listes",
+"How many crashes":
+  "Nombre de collisions",
+"Saved: {0} crashes with all their values.":
+  "Enregistré : {0} collisions avec toutes leurs valeurs.",
+"Asking gwosc.org …":
+  "Je demande à gwosc.org …",
+"The official list has changed since {0}. New: {1}. Changed: {2}. Gone: {3}.":
+  "La liste officielle a changé depuis le {0}. Nouvelles : {1}. Modifiées : {2}. Disparues : {3}.",
+"All {0} crashes and {1} values are the same as on gwosc.org right now.":
+  "Les {0} collisions et les {1} valeurs sont les mêmes que sur gwosc.org en ce moment.",
+"gwosc.org did not answer. Are you online? Our copy is from {0}.":
+  "gwosc.org n'a pas répondu. Es-tu en ligne ? Notre copie date du {0}.",
+"This link was made with the list of {0}. The list here is from {1}, so some values may be different.":
+  "Ce lien a été fait avec la liste du {0}. La liste ici date du {1}, donc certaines valeurs peuvent être différentes.",
+
 /* index.html */
 "Home page":
   "Page d'accueil",

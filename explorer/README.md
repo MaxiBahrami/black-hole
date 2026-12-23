@@ -128,6 +128,7 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `lang.js`, `lang/sv.js`, `lang/fr.js` | the languages, calm mode and screen reader help. Corrections are welcome: each English text stands above its translation |
 | `words.js`, `explain.js` | the word list: 36 hard words, each explained in one sentence, with the three languages side by side. Corrections are welcome |
 | `tours.js`, `tour.js` | the guided tours: the words, and the guide that moves you |
+| `atlas.js`, `app8.js`, `data/atlas.js` | the atlas: every crash of the official list GWTC with all values, 90% error bars and limits. `tools/atlas.js` makes the data file, and says how to update it |
 | `phenom.js` | the published wave formula IMRPhenomD, and the fast Fourier transform |
 | `merge.js` | how two holes spiral in, crash and ring |
 | `render2.js`, `app2.js` | picture and controls of the second page |
@@ -171,6 +172,12 @@ node tests/class.test.js
 
 ```bash
 node tests/lang.test.js
+```
+
+The atlas (data, filters, download, link, comparison with the official list):
+
+```bash
+node tests/atlas.test.js
 ```
 
 The eclipse, the plates of 1919 and the torn star:
@@ -222,6 +229,8 @@ The tests compare the code with results that are known exactly: light circles, l
 ## Sources
 
 The photos: Event Horizon Telescope Collaboration, [M87*, paper I, 2019](https://doi.org/10.3847/2041-8213/ab0ec7) and [Sagittarius A*, paper I, 2022](https://doi.org/10.3847/2041-8213/ac6674). The pictures on the page are computed, not copied. The wormhole: H. G. Ellis, 1973, and M. S. Morris and K. S. Thorne, 1988.
+
+The atlas: the list GWTC from [gwosc.org](https://gwosc.org/eventapi/html/GWTC/), saved on 23 December 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Error bars are 90% credible intervals. This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA. The page asks gwosc.org for the newest list only when you press "Compare with gwosc.org".
 
 Measured events: [Gravitational Wave Open Science Center](https://gwosc.org), and for GW250114 [arXiv:2509.08054](https://arxiv.org/abs/2509.08054) (its distance here is approximate).
 

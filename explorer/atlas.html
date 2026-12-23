@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas of black hole crashes</title>
+<meta name="description" content="All measured crashes of black holes and neutron stars, with error bars and sources. Filter, plot and download the data.">
+<meta property="og:type" content="website"><meta property="og:title" content="Atlas of black hole crashes"><meta property="og:description" content="All measured crashes of black holes and neutron stars, with error bars and sources. Filter, plot and download the data."><meta property="og:url" content="https://maxibahrami.github.io/black-hole/explorer/atlas.html"><meta property="og:image" content="https://maxibahrami.github.io/black-hole/assets/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="preload" href="fonts/michroma.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
+<script>/* the first visit after an update can still get the old style from the saved copy: open the page once more when the new copy is ready */
+if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = false; const again = () => { if (old && !sessionStorage.getItem("bh-again")) { sessionStorage.setItem("bh-again", 1); location.reload(); } }; navigator.serviceWorker.addEventListener("controllerchange", () => { navigator.serviceWorker.changed = true; again(); }); addEventListener("load", () => { old = !getComputedStyle(document.documentElement).getPropertyValue("--labs"); if (navigator.serviceWorker.changed) again(); }); }</script>
+</head>
+<body class="data atlas">
+<header>
+  <h1>Atlas of crashes</h1>
+  <span class="grow"></span>
+  <details id="pages"><summary>All labs</summary><nav aria-label="All labs"><a href="index.html">One black hole</a><a href="merger.html">Two black holes</a><a href="signal.html">Real recording</a><a href="photo.html">Photo</a><a href="sun.html">The Sun and a torn star</a><a href="galaxy.html">Our own black hole</a><a href="atlas.html" aria-current="page">Atlas of crashes</a><a href="lab.html">Lab book</a><a href="teachers.html">For teachers</a></nav></details>
+</header>
+<section id="left" class="panel" aria-label="Filter"><div class="body">
+  <h2>Every measured crash</h2>
+  <p class="plain">Since 2015, detectors on Earth have heard black holes and neutron stars crash far away. This is the official list, with all its values and errors.</p>
+  <p id="count" role="status"></p>
+  <details class="fold" id="filters" open><summary>Filter</summary><div>
+  <label class="field wide">Name<input id="find" type="search" maxlength="39" placeholder="GW150914" autocomplete="off" spellcheck="false"></label>
+  <label class="field wide">Kind<select id="kind"></select></label>
+  <label class="field wide">Published in<select id="from"></select></label>
+  <div class="two-up"><label class="field wide">Both together, from<input id="lo" type="number" min="0" max="999" step="any" inputmode="decimal" placeholder="0"></label><label class="field wide">to, in Suns<input id="hi" type="number" min="0" max="999" step="any" inputmode="decimal" placeholder="300"></label></div>
+  <label class="field">Signal strength at least<output id="snrValue"></output><input id="snr" type="range" min="4" max="30" step="0.5" value="4"></label>
+  <label class="field wide">False alarms at most<select id="far"></select></label>
+  <p class="hint" id="lost" hidden></p>
+  <div class="row"><button id="clear">Show all again</button></div>
+  </div></details>
+  <details class="fold" open><summary>Be careful</summary><div>
+  <p class="plain">Heavy crashes are louder, so we hear them from further away. This list shows what we can hear, not how common each kind really is.</p>
+  <p class="plain">Every dot is a middle value. The true value lies within the error bar in 90 of 100 cases.</p>
+  <p class="plain">Weak signals may be noise. Look at “Chance that it is real” before you trust one.</p>
+  </div></details>
+</div></section>
+<main id="charts">
+  <div id="tools"><div class="seg" id="views" role="group" aria-label="View"><button data-view="plot">Plot</button><button data-view="table">Table</button></div>
+    <div class="axes"><label>Across<select id="x"></select></label><label>Up<select id="y"></select></label></div></div>
+  <figure class="panel" id="plot"><figcaption id="cap" role="status"></figcaption><canvas id="one" role="img" tabindex="0"></canvas>
+    <div class="checks" id="ticks"><label><input type="checkbox" id="bars"> Error bars</label><label><input type="checkbox" id="lx"> Across in steps of ×10</label><label><input type="checkbox" id="ly"> Up in steps of ×10</label></div>
+    <p class="hint" id="about"></p></figure>
+  <div class="panel" id="sheet" tabindex="0" role="region" aria-label="Table"><table><thead></thead><tbody></tbody></table></div>
+  <section class="panel" id="detail" aria-label="The chosen crash" hidden></section>
+</main>
+<section id="bar" aria-label="Controls"><button id="save" class="main">Download (CSV)</button><button id="share">Copy link</button><button id="compare">Compare with gwosc.org</button></section>
+<p id="credit">Data: <a href="https://gwosc.org">LIGO, Virgo and KAGRA</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p id="note" role="status"></p>
+<div id="fail" hidden></div>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="words.js"></script><script src="explain.js"></script><script src="draw.js"></script><script src="data/atlas.js"></script><script src="atlas.js"></script><script src="app8.js"></script>
+</body>
+</html>
