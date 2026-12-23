@@ -22,6 +22,10 @@ if (lang !== "en") { document.title = tr(document.title); const m = document.que
   while (walk.nextNode()) { const n = walk.currentNode, s = n.data.trim(); n.data = n.data.replace(s, () => tr(s)); }
   for (const e of document.querySelectorAll("[aria-label]")) e.setAttribute("aria-label", tr(e.getAttribute("aria-label"))); }
 
+/* the ring at the top left goes to the home page. That page is not in the saved copy, so without internet the ring is not a link */
+{ const home = document.createElement("a"), at = () => { if (navigator.onLine === false) home.removeAttribute("href"); else home.href = "../"; }; home.id = "home"; home.setAttribute("aria-label", tr("Home page"));
+  home.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9.5"/><path d="M1.5 19.5C8 22 24 18.5 30.5 12.5"/></svg>'; at(); addEventListener("online", at); addEventListener("offline", at); document.querySelector("header").prepend(home); }
+
 /* language and movement: one button at the top, one small panel */
 const make = (tag, text, more) => Object.assign(document.createElement(tag), { textContent: text || "" }, more), open = make("button", "", { id: "lang", className: "quiet" }), box = make("section", "", { id: "settings", className: "panel", hidden: true });
 open.append(make("span", NAMES[lang], { className: "long" }), make("span", lang.toUpperCase(), { className: "short" })); open.setAttribute("aria-label", tr("Language and movement") + ", " + NAMES[lang]); open.setAttribute("aria-expanded", "false"); box.setAttribute("aria-label", tr("Language and movement"));

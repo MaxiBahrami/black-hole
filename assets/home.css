@@ -1,0 +1,66 @@
+/* The home page. Colours come from the picture: black sky, bone-white light, glowing gas. */
+:root{color-scheme:dark;--sky:#09080a;--ink:#f3ede4;--soft:#beb5a8;--line:#ffffff24;--gas:#ffb45e;--gas-ink:#241300;--paper:#efe8dc;--dark:#1d1a17;--gap:clamp(16px,2vw,28px);--side:max(clamp(18px,5vw,84px),calc(50vw - 660px))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.55 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0;text-wrap:pretty}
+h1,h2{font-weight:600;letter-spacing:-.022em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,86px)}h2{font-size:clamp(31px,3.7vw,50px)}h3{font-size:21px;font-weight:600;line-height:1.25}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid #6fb1ff;outline-offset:4px;border-radius:4px}
+.skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:var(--dark);padding:10px 16px;border-radius:8px}.skip:focus{top:12px}
+.band{padding:clamp(64px,9vw,132px) var(--side)}
+
+.top{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;gap:8px 28px;padding:20px var(--side)}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto;font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap}
+.brand svg{width:30px;fill:none;stroke:var(--gas);stroke-width:2.6;stroke-linecap:round;flex:none}
+.top nav{display:flex;gap:26px}.top nav a{text-decoration:none;font-size:16px;padding:10px 0;white-space:nowrap}.top nav a:hover{text-decoration:underline}
+.langs{display:flex;gap:2px}
+.langs button{font:inherit;font-size:14px;color:var(--soft);background:none;border:0;min-width:36px;min-height:44px;cursor:pointer;border-radius:6px}
+.langs button:hover{color:var(--ink)}.langs button[aria-pressed=true]{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--gas);text-decoration-thickness:2px;text-underline-offset:7px}
+
+.hero{position:relative;min-height:max(620px,100svh);display:flex;align-items:center;padding:110px var(--side) 90px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(#09080a00,var(--sky))}
+.say{position:relative;z-index:1;width:min(480px,40vw)}
+.say p{font-size:clamp(18px,1.45vw,21px);line-height:1.5;margin-top:22px;color:#e4dccf}
+.say .free{font-size:15px;margin-top:18px;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:10px;background:var(--gas);color:var(--gas-ink);border:1px solid var(--gas);font-weight:600;font-size:17px;text-decoration:none;transition:background .18s,border-color .18s}
+.button:hover{background:#ffc684;border-color:#ffc684}
+.button.ghost{background:#09080a80;color:var(--ink);border-color:#ffffff59}.button.ghost:hover{background:#ffffff1c;border-color:#ffffff99}
+.credit{position:absolute;z-index:1;right:var(--side);bottom:26px;font-size:14px;color:var(--soft);max-width:34ch;text-align:right}
+
+.intro{display:grid;grid-template-columns:7fr 5fr;gap:var(--gap);align-items:end;margin-bottom:clamp(32px,4.5vw,64px)}.intro p{color:var(--soft);max-width:46ch}
+.labs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(36px,4.5vw,64px) var(--gap)}
+.labs a{grid-column:span 5;text-decoration:none;display:block}.labs .wide{grid-column:span 7}
+.labs img{width:100%;height:clamp(250px,29vw,410px);object-fit:cover;border-radius:12px;background:#0d0b0e;outline:1px solid #ffffff1a;outline-offset:-1px;transition:filter .25s}
+.labs a:hover img{filter:brightness(1.18)}.labs a:hover h3{text-decoration:underline;text-decoration-color:var(--gas);text-underline-offset:.25em}
+.labs h3{margin-top:18px}.labs p{color:var(--soft);margin-top:4px;max-width:54ch}
+
+.paper{background:var(--paper);color:var(--dark)}
+.proof{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px);align-items:center}
+.proof>div>p:not(.eq,.more){margin-top:20px;max-width:56ch}
+.eq{font:clamp(30px,3.4vw,44px)/1.1 "STIX Two Text","Times New Roman",serif;margin:30px 0;display:flex;align-items:center;gap:.32em;white-space:nowrap}
+.frac{display:inline-flex;flex-direction:column;text-align:center;font-size:.8em}.frac span+span{border-top:1.5px solid;padding-top:.08em;margin-top:.08em}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid #1d1a1733;font-weight:400;vertical-align:baseline}
+thead th{font-size:14px;color:#5e564d}td{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.more{margin-top:20px}
+figure{margin:0}figure img{border-radius:12px;width:100%}figcaption{font-size:15px;color:#5e564d;margin-top:12px}
+
+.use{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,6vw,96px)}
+.use p{color:var(--soft);margin-top:16px;max-width:48ch}.use .button{margin-top:10px;background:none}
+footer.band{padding-block:36px 44px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 48px;font-size:16px}
+.made{color:var(--soft);font-size:14px;max-width:46ch}
+
+@media (max-width:960px){.top nav a:nth-child(-n+2){display:none}}
+@media (max-width:760px){
+  .top{padding-block:12px;gap:4px 14px}.top nav{display:none}.brand{font-size:17px}
+  .hero{min-height:max(640px,100svh);align-items:flex-end;padding-bottom:30px}
+  .hero img{top:-17%;object-position:50% 50%}.hero::after{height:62%;background:linear-gradient(#09080a00,#09080ae6 48%,var(--sky))}
+  .say{width:100%}.say p{margin-top:12px;font-size:17px}.go{margin-top:20px}.go .button{flex:1 1 210px}.say .free{margin-top:14px}.credit{display:none}
+  .intro,.proof,.use{grid-template-columns:minmax(0,1fr)}.labs a,.labs .wide{grid-column:1/-1}.labs img{height:auto;aspect-ratio:3/2}
+  th,td{padding-right:10px}table{font-size:15px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

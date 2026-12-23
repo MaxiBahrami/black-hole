@@ -2,6 +2,8 @@
 (window.BH_WORDS = window.BH_WORDS || {}).fr = {
 
 /* index.html */
+"Home page":
+  "Page d'accueil",
 "Black Hole Explorer":
   "Explorer un trou noir",
 "Travel to a black hole, fall in, and test ideas about it. Real physics, live in your browser.":

@@ -1,4 +1,92 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Black Hole Explorer</title>
-<meta http-equiv="refresh" content="0; url=explorer/"></head>
-<body><a href="explorer/">Open the Black Hole Explorer</a></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Hole Explorer</title>
+<meta name="description" content="Fly to a black hole, fall in, and hear two of them crash. Real physics, live in your browser, free for everybody.">
+<meta name="theme-color" content="#09080a">
+<link rel="canonical" href="https://maxibahrami.github.io/black-hole/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Black Hole Explorer">
+<meta property="og:description" content="Fly to a black hole, fall in, and hear two of them crash. Real physics, live in your browser.">
+<meta property="og:url" content="https://maxibahrami.github.io/black-hole/">
+<meta property="og:image" content="https://maxibahrami.github.io/black-hole/assets/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A black hole with a glowing disk of gas, bent by gravity">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
+<link rel="apple-touch-icon" href="explorer/icons/180.png">
+<link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+<a class="skip" href="#labs" data-t="skip">Go to the labs</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9.5"/><path d="M1.5 19.5C8 22 24 18.5 30.5 12.5"/></svg><span data-t="name">Black Hole Explorer</span></a>
+  <nav aria-label="Main" data-l="main">
+    <a href="#labs" data-t="labs">Labs</a>
+    <a href="#proof" data-t="physics">The physics</a>
+    <a href="explorer/teachers.html" data-t="teachers">For teachers</a>
+    <a href="https://github.com/MaxiBahrami/black-hole">GitHub</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language" data-l="language"><button lang="en" data-lang="en" aria-label="English">EN</button><button lang="sv" data-lang="sv" aria-label="Svenska">SV</button><button lang="fr" data-lang="fr" aria-label="Français">FR</button></div>
+</header>
+
+<main>
+<section class="hero">
+  <picture><source media="(max-width:760px)" srcset="assets/hero-tall.webp"><source media="(max-width:1440px) and (max-resolution:1.2dppx)" srcset="assets/hero-1440.webp"><img src="assets/hero.webp" width="2560" height="1440" fetchpriority="high" alt="A black hole with a glowing disk of gas. Gravity bends the light from the back of the disk up over the top." data-a="heroAlt"></picture>
+  <div class="say">
+    <h1 data-t="title">Fall into a black hole</h1>
+    <p data-t="lead">Fly there, orbit it, cross the edge, and hear two of them crash. Real physics, live in your browser.</p>
+    <div class="go"><a class="button" href="explorer/" data-t="start">Start exploring</a><a class="button ghost" href="explorer/#tour=school" data-t="tour">Take the 5-minute tour</a></div>
+    <p class="free" data-t="free">Free. No account, nothing to install.</p>
+  </div>
+  <p class="credit" data-t="credit">Not an artist's picture: the bent light is computed from Einstein's equation.</p>
+</section>
+
+<section id="labs" class="band">
+  <div class="intro"><h2 data-t="labsTitle">Six labs to get lost in</h2><p data-t="labsLead">Each one is a small experiment you do yourself. Choose School, College or Master's, and start anywhere.</p></div>
+  <div class="labs">
+    <a class="wide" href="explorer/"><img src="assets/one.webp" width="1400" height="875" loading="lazy" alt=""><h3 data-t="l1">One black hole</h3><p data-t="p1">Hover above the glowing gas, throw light at the hole, then switch off your rocket and fall in.</p></a>
+    <a href="explorer/merger.html"><img src="assets/two.webp" width="1400" height="875" loading="lazy" alt=""><h3 data-t="l2">Two black holes crash</h3><p data-t="p2">See the waves they send through space, and hear them at their real pitch.</p></a>
+    <a href="explorer/photo.html"><img src="assets/photo.webp" width="1040" height="950" loading="lazy" alt=""><h3 data-t="l3">Take the photo</h3><p data-t="p3">Build a telescope as big as the Earth, measure the ring, and weigh the hole.</p></a>
+    <a class="wide" href="explorer/signal.html"><img src="assets/signal.webp" width="1000" height="600" loading="lazy" alt=""><h3 data-t="l4">Find a real crash</h3><p data-t="p4">The real LIGO recording from 14 September 2015. Clean away the noise until the first crash ever measured appears.</p></a>
+    <a class="wide" href="explorer/galaxy.html"><img src="assets/galaxy.webp" width="1400" height="1202" loading="lazy" alt=""><h3 data-t="l5">Our own black hole</h3><p data-t="p5">Follow five real stars at the centre of our galaxy, and find out what they go around.</p></a>
+    <a href="explorer/sun.html"><img src="assets/sun.webp" width="1200" height="844" loading="lazy" alt=""><h3 data-t="l6">The Sun and a torn star</h3><p data-t="p6">Test Einstein with an eclipse, then send a star too close to a black hole.</p></a>
+  </div>
+</section>
+
+<section id="proof" class="paper band">
+  <div class="proof">
+    <div>
+      <h2 data-t="proofTitle">Compare it with the real universe</h2>
+      <p data-t="proofLead">Light near a black hole follows one short equation. We solve it, and then compare the answers with what scientists have measured.</p>
+      <p class="eq" role="img" aria-label="d squared u by d phi squared equals three halves u squared minus u"><span class="frac"><span>d²u</span><span>dφ²</span></span> = <span class="frac"><span>3</span><span>2</span></span> u² − u</p>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col" data-t="what">What</th><th scope="col" data-t="here">Here</th><th scope="col" data-t="known">Known value</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" data-t="r1">How much the Sun bends starlight</th><td data-n>1.75″</td><td data-n>1.75″</td></tr>
+          <tr><th scope="row" data-t="r2">How close light can pass, in horizons</th><td data-n>2.598</td><td data-n>2.598</td></tr>
+          <tr><th scope="row" data-t="r3">The two holes of 2015, in Suns</th><td data-n>34 + 32</td><td data-n>34.6 + 30.0</td></tr>
+          <tr><th scope="row" data-t="r4">The hole in M87, in billion Suns</th><td data-n>6.4</td><td data-n>6.5 ± 0.7</td></tr>
+        </tbody>
+      </table></div>
+      <p class="more"><a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/README.md#what-is-simplified" data-t="simple">What is simplified, and why</a></p>
+    </div>
+    <figure><img src="assets/light-paths.webp" width="1080" height="1300" loading="lazy" alt="Rays of light passing a black hole: some bend, one circles it, and some never return." data-a="pathsAlt"><figcaption data-t="paths">Light passes a black hole. Far away it bends. Too close, it never returns.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band use">
+  <div><h2 data-t="teachTitle">A lesson, ready to teach</h2><p data-t="teachLead">45 minutes with a one-page guide, two worksheets and the answers. Class mode shows one task at a time in big text.</p><p><a class="button ghost" href="explorer/teachers.html" data-t="teachGo">Open the lesson</a></p></div>
+  <div><h2 data-t="bookTitle">Your own research</h2><p data-t="bookLead">A new challenge every Monday. Measure, write it down, and send the whole experiment to a friend in one link.</p><p><a class="button ghost" href="explorer/lab.html" data-t="bookGo">Open the lab book</a></p></div>
+</section>
+</main>
+
+<footer class="band">
+  <p><strong data-t="help">Did something confuse you? Do you miss something?</strong><br><a href="https://github.com/MaxiBahrami/black-hole/issues/new" data-t="tell">Tell us on GitHub</a> <span data-t="or">or see</span> <a href="https://github.com/MaxiBahrami/black-hole#what-comes-next-for-visitors" data-t="next">what comes next</a></p>
+  <p class="made"><span data-t="made">Made by Maximilian.</span> <span data-t="private">No accounts. Your answers stay in your browser.</span> <span data-t="data">Recording: LIGO and Virgo, gwosc.org, CC BY 4.0.</span></p>
+</footer>
+<script src="assets/home.js"></script>
+</body>
+</html>

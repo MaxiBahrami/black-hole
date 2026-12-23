@@ -1,25 +1,48 @@
-# Black Hole
+<div align="center">
 
-**[Open the Black Hole Explorer](https://maxibahrami.github.io/black-hole/explorer/)**: fly to a black hole, fall in, and test ideas
-about it, live in your browser. For school, college and master's students.
-[How it works](explorer/README.md).
+<a href="https://maxibahrami.github.io/black-hole/"><img src="assets/hero-1440.webp" width="100%" alt="A black hole with a glowing disk of gas, bent by gravity"></a>
 
-**[Watch two black holes crash](https://maxibahrami.github.io/black-hole/explorer/merger.html)**: see and hear the
-gravitational waves, compare with crashes that LIGO measured, and solve a mystery signal.
+# Black Hole Explorer
 
-**[Find a real crash](https://maxibahrami.github.io/black-hole/explorer/signal.html)**: the real LIGO recording from 2015.
-Clean the noise, find the wave, and hear it.
+Fly to a black hole, fall in, and hear two of them crash.<br>
+Real physics, live in your browser. Free, in English, Swedish and French.
 
-**[Take a photo of a black hole](https://maxibahrami.github.io/black-hole/explorer/photo.html)**: build a telescope as big as the Earth,
-measure the ring, and weigh the black hole.
+**[Open the website](https://maxibahrami.github.io/black-hole/)** · [Start exploring](https://maxibahrami.github.io/black-hole/explorer/) · [For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html) · [What comes next](#what-comes-next-for-visitors)
 
-**[Go from the Sun to a torn star](https://maxibahrami.github.io/black-hole/explorer/sun.html)**: test Einstein with an eclipse like in 1919,
-then let a black hole tear a star apart.
+</div>
 
-**[Weigh our own black hole](https://maxibahrami.github.io/black-hole/explorer/galaxy.html)**: follow real stars at the centre of our galaxy,
-find 4.3 million Suns in the dark, and hear 350 real crashes.
+## New here? Start with this
 
-**[Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html)**: a new challenge every Monday. Measure, write it down,
+Nothing to install, no account, and it is free. Choose how much time you have:
+
+| You have | Do this |
+|---|---|
+| A minute or two | [Watch and hear two black holes crash](https://maxibahrami.github.io/black-hole/explorer/merger.html) |
+| About 5 minutes | Take a guided tour: [School](https://maxibahrami.github.io/black-hole/explorer/#tour=school), [College](https://maxibahrami.github.io/black-hole/explorer/#tour=college) or [Master's](https://maxibahrami.github.io/black-hole/explorer/#tour=master) |
+| A bit longer | [Find the real crash from 2015](https://maxibahrami.github.io/black-hole/explorer/signal.html) in the noise |
+| A whole lesson | [Worksheets and answers](https://maxibahrami.github.io/black-hole/explorer/teachers.html) for 45 minutes |
+| A question of your own | [Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html), and send it to a friend |
+
+**Jump to:** [all the labs](#all-the-labs) · [what comes next](#what-comes-next-for-visitors) · [how you can help](#how-you-can-help) · [the Python program](#the-python-program)
+
+## All the labs
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/"><img src="assets/cards/one.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/">One black hole</a></b><br>Fly there, fall in, and test ideas about it. For school, college and master's students.</td>
+<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/merger.html"><img src="assets/cards/two.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/merger.html">Two black holes crash</a></b><br>See and hear the gravitational waves, compare with crashes that LIGO measured, and solve a mystery signal.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/signal.html"><img src="assets/cards/signal.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/signal.html">Find a real crash</a></b><br>The real LIGO recording from 2015. Clean the noise, find the wave, and hear it.</td>
+<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/photo.html"><img src="assets/cards/photo.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/photo.html">Take the photo</a></b><br>Build a telescope as big as the Earth, measure the ring, and weigh the black hole.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/galaxy.html"><img src="assets/cards/galaxy.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/galaxy.html">Our own black hole</a></b><br>Follow real stars at the centre of our galaxy, find 4.3 million Suns in the dark, and hear 350 real crashes.</td>
+<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/sun.html"><img src="assets/cards/sun.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/sun.html">The Sun and a torn star</a></b><br>Test Einstein with an eclipse like in 1919, then let a black hole tear a star apart.</td>
+</tr>
+</table>
+
+**[The lab book](https://maxibahrami.github.io/black-hole/explorer/lab.html)**: a new challenge every Monday. Measure, write it down,
 and send your whole experiment to a friend in one link.
 
 **[For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html)**: a ready lesson of 45 minutes with worksheets and answers,
@@ -29,16 +52,61 @@ in English and Swedish.
 [1: falling](notebooks/1_falling.ipynb), [2: light](notebooks/2_light.ipynb), [3: the real wave from 2015](notebooks/3_waves.ipynb),
 [4: how long can you live after falling in?](notebooks/4_how_long.ipynb)
 
-The Explorer has guided tours, speaks English, Swedish and French, and opens without internet after the first visit.
+The Explorer has guided tours, and all labs open without internet after the first visit. [How it works](explorer/README.md).
 
-It grew out of the Python program below.
+## What comes next for visitors
+
+These are ideas for the future. **None of them is ready yet**, and there are no dates.
+
+**Easier to start**
+
+- [ ] **A word list:** tap a hard word, like *horizon* or *spin*, and read what it means in one sentence
+- [ ] **Guided tours in more labs.** Today only the first page has them
+- [ ] **A "What do I do now?" button** that shows the next small step when you are stuck
+
+**More to do**
+
+- [ ] **More weekly challenges.** Today there are eight, and then they start again
+- [ ] **A visitor's passport:** a stamp for every lab you finish, saved only in your own browser
+- [ ] **A quiz to play with friends:** the same questions for everybody, sent in one link
+- [ ] **Your size, your fall:** choose a black hole and see what it would do to you, your school or the Earth.
+  Today the first page shows the stretch only as a number
+
+**Easier to share**
+
+- [ ] **A postcard:** your own picture of the black hole, with your numbers on it
+- [ ] **A QR code** for each lab, for classrooms, museums and science fairs
+
+**For more people**
+
+- [ ] **The teacher's lesson in French.** Today it is in English and Swedish
+- [ ] **More languages.** Tell us which one you need
+- [ ] **A museum mode:** big buttons, and the page starts again by itself for the next visitor
+- [ ] **A tour that is read aloud**, for young children and for people who don't see the screen well
+
+## How you can help
+
+You don't have to write code. [Open an issue](https://github.com/MaxiBahrami/black-hole/issues/new)
+(you need a free GitHub account) and tell us one of these:
+
+- **Vote:** which idea from the list above do you want first, and why?
+- **Try it:** where did you get stuck? Write which page, and which phone or computer you used
+- **Correct the words:** is something wrong or strange in [Swedish](explorer/lang/sv.js) or [French](explorer/lang/fr.js)?
+- **Check the physics:** did you find a mistake? Write what you expected and what you saw
+- **Teach with it:** what did your class like, and what was missing?
+
+Issues are public, so don't write private things there, such as the names of pupils.
+
+## The Python program
+
+The Explorer grew out of this program.
 
 A black hole, computed from Einstein's theory of gravity in one Python file.
 No 3D engine and no graphics card: only NumPy, and Pillow to save the picture.
 
-<img src="black_hole.png" width="420" alt="A black hole with a glowing disk, bent by gravity">
+<img src="black_hole.png" width="420" alt="The picture that the program makes: a black hole with a glowing disk">
 
-## Run it
+### Run it
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MaxiBahrami/black-hole/blob/main/run.ipynb)
 
@@ -66,7 +134,7 @@ BLACK HOLE
   done in 7.3 seconds: black_hole.png
 ```
 
-## Einstein's idea
+### Einstein's idea
 
 Newton said gravity is a force that pulls things together. In 1915 Einstein
 said something stranger: **gravity is not a force. Mass bends space and time,
@@ -82,7 +150,7 @@ Near a black hole the bend is so strong that three things can happen to light:
 
 These paths are not drawn by hand. They come from the code in this project.
 
-## From the idea to one line of Python
+### From the idea to one line of Python
 
 For light near a black hole that does not spin, Einstein's theory gives
 this equation:
@@ -103,7 +171,7 @@ def einstein(u):
 `- u` alone gives a straight line. That is light without gravity.
 `1.5 * u**2` is Einstein's part. **It is what bends the light.**
 
-## How the code works around it
+### How the code works around it
 
 | Step | What happens | Where |
 |---|---|---|
@@ -114,13 +182,13 @@ def einstein(u):
 | 5 | **Colour the gas.** Hotter gas is whiter. Gas that races towards us looks brighter, so one side shines more. | `Disk`, `doppler` |
 | 6 | **Develop it** like a photograph, with a little glow. | `develop` |
 
-### Why is there an arch above the black hole?
+#### Why is there an arch above the black hole?
 
 The disk is flat, like the rings of Saturn. The arch is **the back of the
 disk**. Its light goes up, over the black hole, and down to the camera, so we
 see what is hidden behind.
 
-## Is it correct?
+### Is it correct?
 
 Each run first compares the code with known results:
 
@@ -135,11 +203,12 @@ The second one is famous. Astronomers tested it during the solar eclipse of
 **What is simplified:** the black hole does not spin, the disk is perfectly
 thin, and the gas clouds and stars are invented. The brightness of the gas is
 tuned to look good. The bending of the light is the real calculation.
+(In the Explorer, black holes can spin.)
 
-## Review it
+The Explorer has its own tests. [How they work](explorer/README.md#is-it-right).
 
-Did you find a mistake, or do you have an idea? Open an
-[issue](https://github.com/MaxiBahrami/black-hole/issues). Good places to start
-reading are `einstein`, `light_path` and `shade`.
+### Read the code
+
+Good places to start are `einstein`, `light_path` and `shade` in [black_hole.py](black_hole.py).
 
 Made by Maximilian.
