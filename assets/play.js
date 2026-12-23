@@ -35,7 +35,7 @@ HOME.path = path;
 /* ---------- the crash ---------- */
 { const c = $("#ripples"), box = $("#hear"), small = document.createElement("canvas"), EVENT = { m1: 34.6, m2: 30, s1: -.04, s2: -.04 }, FROM = -620, TO = 190, LONG = 17; let M = null, s = null, second = 1, begin = 0, audio = null, playing = null;
   const load = src => new Promise((ok, no) => { const e = document.createElement("script"); e.src = src; e.onload = ok; e.onerror = no; document.head.append(e); });
-  let ready = null; const need = () => ready = ready || (async () => { await load("explorer/phenom.js"); await load("explorer/merge.js"); M = window.BH.merge; second = M.earth({ m: EVENT.m1 + EVENT.m2 }, 470).second; s = M.solve(EVENT, 80, 4 / second); })();
+  let ready = null; const need = () => ready = ready || (async () => { await load("explorer/phenom.js?v=a70f914a"); await load("explorer/merge.js?v=14de1d40"); M = window.BH.merge; second = M.earth({ m: EVENT.m1 + EVENT.m2 }, 470).second; s = M.solve(EVENT, 80, 4 / second); })();
   /* the waves around the holes: each ring shows what the holes did when it left them */
   function picture(t) { const [g, w, h] = sharp(c), narrow = w < 700, k = w / (narrow ? 84 : 185), X = w * (narrow ? .5 : .68), Y = h * (narrow ? .29 : .46), W = 340, H = Math.max(40, Math.round(W * h / w)); if (small.width !== W || small.height !== H) { small.width = W; small.height = H; }
     const q = small.getContext("2d"), im = q.createImageData(W, H), step = .5, most = Math.ceil(Math.hypot(w, h) / k / step) + 2, amp = new Float32Array(most), ph = new Float32Array(most);
