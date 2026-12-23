@@ -187,6 +187,114 @@
 "This link was made with the list of {0}. The list here is from {1}, so some values may be different.":
   "Ce lien a été fait avec la liste du {0}. La liste ici date du {1}, donc certaines valeurs peuvent être différentes.",
 
+/* measure.html, app9.js */
+"Measure a crash":
+  "Mesurer une collision",
+"Measure a black hole crash":
+  "Mesurer une collision de trous noirs",
+"Measure two black holes from the real recording, with error bars, and compare your result with the official one.":
+  "Mesure deux trous noirs à partir du vrai enregistrement, avec barres d'erreur, et compare ton résultat au résultat officiel.",
+"How sure can we be?":
+  "À quel point peut-on être sûr ?",
+"This is the real recording of GW150914, the first crash ever heard. 160 walkers try one wave after the other and stay longest where the wave fits best.":
+  "Voici le vrai enregistrement de GW150914, la première collision jamais entendue. 160 marcheurs essaient une onde après l'autre et restent le plus longtemps là où l'onde correspond le mieux.",
+"What they agree on, we know. Where they spread out, we are not sure. That spread is the error bar.":
+  "Là où ils sont d'accord, on sait. Là où ils se dispersent, on n'est pas sûr. Cette dispersion, c'est la barre d'erreur.",
+"Recording from":
+  "Enregistrement de",
+"The holes may have":
+  "Les trous peuvent avoir",
+"How long they walk":
+  "Durée de la marche",
+"Start number":
+  "Numéro de départ",
+"The same start number gives the same walk again. Try another one: does the answer stay the same?":
+  "Le même numéro de départ redonne la même marche. Essaies-en un autre : la réponse reste-t-elle la même ?",
+"Measure":
+  "Mesurer",
+"What is simplified":
+  "Ce qui est simplifié",
+"The noise is measured from these 32 seconds only. The spins point along the orbit, and the wave is only its main tone. LIGO also tries tilted spins, more tones and several formulas, so small differences are normal.":
+  "Le bruit est mesuré sur ces 32 secondes seulement. Les rotations suivent l'orbite, et l'onde n'a que son ton principal. LIGO essaie aussi des rotations inclinées, plus de tons et plusieurs formules : de petites différences sont donc normales.",
+"Before looking, every pair of masses and every direction in the sky counts as equally likely.":
+  "Avant de regarder, toutes les paires de masses et toutes les directions du ciel comptent comme également probables.",
+"Take the wave away":
+  "Enlever l'onde",
+"Your runs":
+  "Tes essais",
+"Settings":
+  "Réglages",
+"Progress":
+  "Progression",
+"Measure it yourself":
+  "Mesure-la toi-même",
+"Both detectors":
+  "Les deux détecteurs",
+"Only Hanford":
+  "Hanford seulement",
+"Only Livingston":
+  "Livingston seulement",
+"Any spin":
+  "N'importe quelle rotation",
+"Short (seconds)":
+  "Courte (secondes)",
+"Long (more exact)":
+  "Longue (plus précise)",
+"1 of 3. Searching for the wave …":
+  "1 sur 3. Recherche de l'onde …",
+"2 of 3. The walkers spread out …":
+  "2 sur 3. Les marcheurs se dispersent …",
+"3 of 3. Measuring …":
+  "3 sur 3. Mesure …",
+"Done in {0} seconds.":
+  "Terminé en {0} secondes.",
+"Measure again":
+  "Mesurer encore",
+"This lab: how often the walkers were there":
+  "Ce labo : combien de fois les marcheurs y étaient",
+"This lab: every dot is a wave that fits":
+  "Ce labo : chaque point est une onde qui correspond",
+"Official result, with its error bar":
+  "Résultat officiel, avec sa barre d'erreur",
+"What is left of the recording":
+  "Ce qui reste de l'enregistrement",
+"The recording, cleaned":
+  "L'enregistrement, nettoyé",
+"The waves that fit, 90 of 100":
+  "Les ondes qui correspondent, 90 sur 100",
+"Bars: where the walkers were, for “{0}”.":
+  "Barres : où étaient les marcheurs, pour « {0} ».",
+"Dots: the waves that fit. “{0}” from left to right, “{1}” from bottom to top.":
+  "Points : les ondes qui correspondent. « {0} » de gauche à droite, « {1} » de bas en haut.",
+"The recording and the waves that fit, around the moment of the crash.":
+  "L'enregistrement et les ondes qui correspondent, autour du moment de la collision.",
+"{0}: without the wave, the rest is ordinary noise. {1} of 100 quiet moments are louder.":
+  "{0} : sans l'onde, le reste est du bruit ordinaire. {1} moments calmes sur 100 sont plus forts.",
+"{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder.":
+  "{0} : sans l'onde, il reste quelque chose. Seuls {1} moments calmes sur 100 sont plus forts.",
+"This lab":
+  "Ce labo",
+"Official":
+  "Officiel",
+"Four separate teams of walkers agree with each other.":
+  "Quatre équipes de marcheurs séparées sont d'accord entre elles.",
+"The four teams of walkers do not agree yet. Let them walk longer.":
+  "Les quatre équipes ne sont pas encore d'accord. Laisse-les marcher plus longtemps.",
+"The official value is outside our error bar for: {0}.":
+  "La valeur officielle est hors de notre barre d'erreur pour : {0}.",
+"Every official value lies inside our error bars.":
+  "Toutes les valeurs officielles sont dans nos barres d'erreur.",
+"start number {0}":
+  "numéro de départ {0}",
+"How often":
+  "Combien de fois",
+"New settings. Press the button to measure again.":
+  "Nouveaux réglages. Appuie sur le bouton pour mesurer encore.",
+"Stopped.":
+  "Arrêté.",
+"Saved: the waves that fit, one per line.":
+  "Enregistré : les ondes qui correspondent, une par ligne.",
+
 /* index.html */
 "Home page":
   "Page d'accueil",

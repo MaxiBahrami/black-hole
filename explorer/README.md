@@ -128,6 +128,7 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `lang.js`, `lang/sv.js`, `lang/fr.js` | the languages, calm mode and screen reader help. Corrections are welcome: each English text stands above its translation |
 | `words.js`, `explain.js` | the word list: 36 hard words, each explained in one sentence, with the three languages side by side. Corrections are welcome |
 | `tours.js`, `tour.js` | the guided tours: the words, and the guide that moves you |
+| `measure.js`, `app9.js` | measuring a crash from its recording, with error bars (Bayes). See "How a crash is measured" |
 | `atlas.js`, `app8.js`, `data/atlas.js` | the atlas: every crash of the official list GWTC with all values, 90% error bars and limits. `tools/atlas.js` makes the data file, and says how to update it |
 | `phenom.js` | the published wave formula IMRPhenomD, and the fast Fourier transform |
 | `merge.js` | how two holes spiral in, crash and ring |
@@ -174,6 +175,16 @@ node tests/class.test.js
 node tests/lang.test.js
 ```
 
+Measuring a crash (exact sum, LIGO's result, repeatable). The second one takes minutes and tests the error bars with invented crashes:
+
+```bash
+node tests/measure.test.js
+```
+
+```bash
+node tests/honest-check.js 200 6
+```
+
 The atlas (data, filters, download, link, comparison with the official list):
 
 ```bash
@@ -213,6 +224,18 @@ node tests/home.test.js
 The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, how the sky looks from inside, what LIGO and Virgo measured, and the rings that the Event Horizon Telescope measured.
 
 `tests/light-check.js` runs in the browser. It compares the picture of two holes with a separate, slower program.
+
+## How a crash is measured
+
+`measure.js` does in the browser what LIGO's own programs do on big computers, with a simpler wave.
+
+1. **Search.** Waves of about 200 chirp masses slide along both recordings (matched filter). The loudest match is the first guess. No published value is used.
+2. **What we believe before we look (prior).** Component masses as they arrive on Earth: uniform. Spins along the orbit: what spins of any size (up to 0.99) in any direction give. Direction and tilt: the same everywhere. Distance: even in comoving volume and time at the source, Planck 2015. LIGO starts in the same way.
+3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds, 20 Hz and up. Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. It differs from the exact sum by less than 0.05 in ln L.
+4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. The page compares the teams (Gelman and Rubin's R).
+5. **The result.** The middle value and the range that holds 90 of 100 walkers, in the same units as the official list.
+
+The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
 ## What is simplified
 
