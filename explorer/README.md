@@ -196,6 +196,12 @@ The speed on slow devices, and the copy for days without internet:
 node tests/speed.test.js && node tests/offline.test.js
 ```
 
+The home page: does it always ask for the newest style and programs? After a change to it, first run `node tools/home-page/stamp.js` in the main folder.
+
+```bash
+node tests/home.test.js
+```
+
 The tests compare the code with results that are known exactly: light circles, last stable orbits, light bending, the time to fall in, how the sky looks from inside, what LIGO and Virgo measured, and the rings that the Event Horizon Telescope measured.
 
 `tests/light-check.js` runs in the browser. It compares the picture of two holes with a separate, slower program.
