@@ -187,6 +187,114 @@
 "This link was made with the list of {0}. The list here is from {1}, so some values may be different.":
   "Länken gjordes med listan från {0}. Listan här är från {1}, så vissa värden kan skilja sig.",
 
+/* measure.html, app9.js */
+"Measure a crash":
+  "Mät en krock",
+"Measure a black hole crash":
+  "Mät en krock mellan svarta hål",
+"Measure two black holes from the real recording, with error bars, and compare your result with the official one.":
+  "Mät två svarta hål ur den riktiga inspelningen, med felstaplar, och jämför ditt resultat med det officiella.",
+"How sure can we be?":
+  "Hur säkra kan vi vara?",
+"This is the real recording of GW150914, the first crash ever heard. 160 walkers try one wave after the other and stay longest where the wave fits best.":
+  "Det här är den riktiga inspelningen av GW150914, den första krocken som någonsin hörts. 160 vandrare provar den ena vågen efter den andra och stannar längst där vågen passar bäst.",
+"What they agree on, we know. Where they spread out, we are not sure. That spread is the error bar.":
+  "Det de är överens om vet vi. Där de sprider ut sig är vi osäkra. Den spridningen är felstapeln.",
+"Recording from":
+  "Inspelning från",
+"The holes may have":
+  "Hålen får ha",
+"How long they walk":
+  "Hur länge de vandrar",
+"Start number":
+  "Startnummer",
+"The same start number gives the same walk again. Try another one: does the answer stay the same?":
+  "Samma startnummer ger samma vandring igen. Prova ett annat: blir svaret detsamma?",
+"Measure":
+  "Mät",
+"What is simplified":
+  "Vad som är förenklat",
+"The noise is measured from these 32 seconds only. The spins point along the orbit, and the wave is only its main tone. LIGO also tries tilted spins, more tones and several formulas, so small differences are normal.":
+  "Bruset mäts bara ur de här 32 sekunderna. Spinnen pekar längs banan, och vågen är bara sin huvudton. LIGO provar också lutande spinn, fler toner och flera formler, så små skillnader är normala.",
+"Before looking, every pair of masses and every direction in the sky counts as equally likely.":
+  "Innan vi tittar räknas alla par av massor och alla riktningar på himlen som lika troliga.",
+"Take the wave away":
+  "Ta bort vågen",
+"Your runs":
+  "Dina körningar",
+"Settings":
+  "Inställningar",
+"Progress":
+  "Förlopp",
+"Measure it yourself":
+  "Mät den själv",
+"Both detectors":
+  "Båda detektorerna",
+"Only Hanford":
+  "Bara Hanford",
+"Only Livingston":
+  "Bara Livingston",
+"Any spin":
+  "Vilket spinn som helst",
+"Short (up to a minute)":
+  "Kort (högst en minut)",
+"Long (more exact)":
+  "Lång (mer exakt)",
+"1 of 3. Searching for the wave …":
+  "1 av 3. Letar efter vågen …",
+"2 of 3. The walkers spread out …":
+  "2 av 3. Vandrarna sprider ut sig …",
+"3 of 3. Measuring …":
+  "3 av 3. Mäter …",
+"Done in {0} seconds.":
+  "Klart på {0} sekunder.",
+"Measure again":
+  "Mät igen",
+"This lab: how often the walkers were there":
+  "Det här labbet: hur ofta vandrarna var där",
+"This lab: every dot is a wave that fits":
+  "Det här labbet: varje prick är en våg som passar",
+"Official result, with its error bar":
+  "Officiellt resultat, med felstapel",
+"What is left of the recording":
+  "Det som är kvar av inspelningen",
+"The recording, cleaned":
+  "Inspelningen, rengjord",
+"The waves that fit, 90 of 100":
+  "Vågorna som passar, 90 av 100",
+"Bars: where the walkers were, for “{0}”.":
+  "Staplar: var vandrarna var, för ”{0}”.",
+"Dots: the waves that fit. “{0}” from left to right, “{1}” from bottom to top.":
+  "Prickar: vågorna som passar. ”{0}” från vänster till höger, ”{1}” nerifrån och upp.",
+"The recording and the waves that fit, around the moment of the crash.":
+  "Inspelningen och vågorna som passar, runt krockens ögonblick.",
+"{0}: without the wave, the rest is ordinary noise. {1} of 100 quiet moments are louder.":
+  "{0}: utan vågen är resten vanligt brus. {1} av 100 lugna ögonblick är starkare.",
+"{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder.":
+  "{0}: utan vågen finns något kvar. Bara {1} av 100 lugna ögonblick är starkare.",
+"This lab":
+  "Det här labbet",
+"Official":
+  "Officiellt",
+"Four separate teams of walkers agree with each other.":
+  "Fyra skilda lag av vandrare är överens med varandra.",
+"The four teams of walkers do not agree yet. Let them walk longer.":
+  "De fyra lagen av vandrare är inte överens än. Låt dem vandra längre.",
+"The official value is outside our error bar for: {0}.":
+  "Det officiella värdet ligger utanför vår felstapel för: {0}.",
+"Every official value lies inside our error bars.":
+  "Alla officiella värden ligger inom våra felstaplar.",
+"start number {0}":
+  "startnummer {0}",
+"How often":
+  "Hur ofta",
+"New settings. Press the button to measure again.":
+  "Nya inställningar. Tryck på knappen för att mäta igen.",
+"Stopped.":
+  "Stoppat.",
+"Saved: the waves that fit, one per line.":
+  "Sparat: vågorna som passar, en per rad.",
+
 /* index.html */
 "Home page":
   "Startsidan",
