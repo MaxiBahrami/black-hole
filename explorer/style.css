@@ -231,3 +231,11 @@ input[type=range]:disabled{opacity:.45;cursor:default}
 h1,h2,.score output,.live b,.photo #weight{font-family:var(--title);font-weight:400;font-synthesis:none}
 /* phone: the welcome already lists the tours, so the language button gets their room */
 @media (max-width:760px){.welcoming #tours,.welcoming #hide{display:none}}
+/* hard words: a dotted line, a small window, and the list */
+.word{cursor:pointer;text-decoration:underline dotted var(--hot) 1.5px;text-underline-offset:.24em;border-radius:3px}.word:hover,.word[aria-expanded=true]{color:var(--hot)}
+#word{position:fixed;z-index:7;width:min(330px,calc(100% - 24px));padding:14px 16px 10px;background:#0d0c0f;border-color:#ffffff30;box-shadow:0 18px 50px #000000a6;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:start}#word:focus{outline:none}#word h2{font-size:17px;line-height:1.3;margin:5px 0 0;overflow-wrap:anywhere}#word p{grid-column:1/-1;margin:0;font-size:16px;line-height:1.45;color:var(--ink)}#word>.quiet:last-child{justify-self:start;margin-left:-10px;color:var(--hot)}
+.cross{display:grid;place-items:center;width:36px;height:36px;padding:0;margin:-4px -8px 0 0}.cross svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#words{width:min(620px,calc(100% - 24px));max-height:min(760px,calc(100% - 24px));margin:auto;padding:0 24px 22px;overflow:auto;overscroll-behavior:contain;background:#0d0c0f;color:var(--ink);border:1px solid #ffffff30;border-radius:14px}#words::backdrop{background:#000000b3}#words .top{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:18px 0 10px;background:#0d0c0f}#words h2{font-size:22px;margin:0}#words .hint{margin:0 0 8px}
+#words dl{display:block;margin:0}#words dl div{padding:12px 0;border-top:1px solid var(--line)}#words dt{color:var(--ink);font-size:16px;font-weight:600}#words dd{margin:3px 0 0;text-align:left;font-size:16px;line-height:1.45;color:#cfc7bb}#words .now dt{color:var(--hot)}
+#pages nav button{order:9;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0 0 6px 6px;background:none;color:#ddd5c9;padding:12px;margin-top:4px;font-size:16px}#pages nav button:hover{background:#ffffff14}
+@media print{.word{text-decoration:none}#word{display:none}}

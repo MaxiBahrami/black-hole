@@ -126,6 +126,7 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `app.js` | travel, lab, map, graphs, missions |
 | `content.js` | all texts of the first page, at three levels |
 | `lang.js`, `lang/sv.js`, `lang/fr.js` | the languages, calm mode and screen reader help. Corrections are welcome: each English text stands above its translation |
+| `words.js`, `explain.js` | the word list: 36 hard words, each explained in one sentence, with the three languages side by side. Corrections are welcome |
 | `tours.js`, `tour.js` | the guided tours: the words, and the guide that moves you |
 | `phenom.js` | the published wave formula IMRPhenomD, and the fast Fourier transform |
 | `merge.js` | how two holes spiral in, crash and ring |

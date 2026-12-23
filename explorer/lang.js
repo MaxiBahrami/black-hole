@@ -1,4 +1,4 @@
-/* Languages, calm mode, and help for people who use a keyboard or a screen reader. Loaded first, on all three pages.
+/* Languages, calm mode, and help for people who use a keyboard or a screen reader. Loaded first, on all pages.
    The words are in lang/sv.js and lang/fr.js: the English text on the left, the translation on the right. */
 (function () {
 "use strict";
@@ -11,7 +11,7 @@ const calm = keep.get("bh-calm"); BH.calm = calm === null ? matchMedia("(prefers
 
 /* decimal comma, and the small spaces that Swedish and French want */
 const dec = BH.dec = s => lang === "en" ? String(s) : String(s).replace(/(\d)\.(?=\d)/g, "$1,").replace(/(\d) ?%/g, "$1\u00a0%");
-const neat = s => lang === "fr" ? s.replace(/ ([?!:;»])/g, "\u202f$1").replace(/« /g, "«\u202f") : s;
+const neat = BH.neat = s => lang === "fr" ? s.replace(/ ([?!:;»])/g, "\u202f$1").replace(/« /g, "«\u202f") : s;
 /* tr("At r = {0} M", 3): the text in the chosen language, with the numbers put in */
 const tr = BH.tr = (text, ...args) => { let s = text; if (lang !== "en" && text && text !== "{0}") { if (words[text] === undefined) missing.add(text); else s = neat(words[text]); } return args.length ? s.replace(/\{(\d)\}/g, (_, i) => dec(args[i])) : s; };
 
