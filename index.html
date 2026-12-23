@@ -17,6 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='black' stroke='%23ffb45e' stroke-width='3'/></svg>">
 <link rel="apple-touch-icon" href="explorer/icons/180.png">
+<link rel="preload" href="assets/fonts/michroma.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
@@ -25,6 +26,7 @@
   <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9.5"/><path d="M1.5 19.5C8 22 24 18.5 30.5 12.5"/></svg><span data-t="name">Black Hole Explorer</span></a>
   <nav aria-label="Main" data-l="main">
     <a href="#labs" data-t="labs">Labs</a>
+    <a href="#hear" data-t="sound">Sound</a>
     <a href="#proof" data-t="physics">The physics</a>
     <a href="explorer/teachers.html" data-t="teachers">For teachers</a>
     <a href="https://github.com/MaxiBahrami/black-hole">GitHub</a>
@@ -33,60 +35,80 @@
 </header>
 
 <main>
-<section class="hero">
-  <picture><source media="(max-width:760px)" srcset="assets/hero-tall.webp"><source media="(max-width:1440px) and (max-resolution:1.2dppx)" srcset="assets/hero-1440.webp"><img src="assets/hero.webp" width="2560" height="1440" fetchpriority="high" alt="A black hole with a glowing disk of gas. Gravity bends the light from the back of the disk up over the top." data-a="heroAlt"></picture>
-  <div class="say">
-    <h1 data-t="title">Fall into a black hole</h1>
-    <p data-t="lead">Fly there, orbit it, cross the edge, and hear two of them crash. Real physics, live in your browser.</p>
-    <div class="go"><a class="button" href="explorer/" data-t="start">Start exploring</a><a class="button ghost" href="explorer/#tour=school" data-t="tour">Take the 5-minute tour</a></div>
-    <p class="free" data-t="free">Free. No account, nothing to install.</p>
+<!-- the fall: the picture stays, the words scroll over it, and the scroll decides how close you are (assets/fall.js) -->
+<section class="fall" id="fall">
+  <div class="stage">
+    <picture><source media="(max-aspect-ratio:4/5)" srcset="assets/fall/0-tall.webp"><img class="still on" src="assets/fall/0.webp" fetchpriority="high" alt="A black hole with a glowing disk of gas. Gravity bends the light from the back of the disk up over the top." data-a="heroAlt"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <dl class="dials" hidden><div><dt data-t="distance">Distance to the edge</dt><dd id="far"></dd></div><div><dt data-t="hour">1 hour here, at home:</dt><dd id="home"></dd></div></dl>
+    <i class="depth" aria-hidden="true"><b></b></i>
   </div>
-  <p class="credit" data-t="credit">Not an artist's picture: the bent light is computed from Einstein's equation.</p>
-</section>
-
-<section id="labs" class="band">
-  <div class="intro"><h2 data-t="labsTitle">Six labs to get lost in</h2><p data-t="labsLead">Each one is a small experiment you do yourself. Choose School, College or Master's, and start anywhere.</p></div>
-  <div class="labs">
-    <a class="wide" href="explorer/"><img src="assets/one.webp" width="1400" height="875" loading="lazy" alt=""><h3 data-t="l1">One black hole</h3><p data-t="p1">Hover above the glowing gas, throw light at the hole, then switch off your rocket and fall in.</p></a>
-    <a href="explorer/merger.html"><img src="assets/two.webp" width="1400" height="875" loading="lazy" alt=""><h3 data-t="l2">Two black holes crash</h3><p data-t="p2">See the waves they send through space, and hear them at their real pitch.</p></a>
-    <a href="explorer/photo.html"><img src="assets/photo.webp" width="1040" height="950" loading="lazy" alt=""><h3 data-t="l3">Take the photo</h3><p data-t="p3">Build a telescope as big as the Earth, measure the ring, and weigh the hole.</p></a>
-    <a class="wide" href="explorer/signal.html"><img src="assets/signal.webp" width="1000" height="600" loading="lazy" alt=""><h3 data-t="l4">Find a real crash</h3><p data-t="p4">The real LIGO recording from 14 September 2015. Clean away the noise until the first crash ever measured appears.</p></a>
-    <a class="wide" href="explorer/galaxy.html"><img src="assets/galaxy.webp" width="1400" height="1202" loading="lazy" alt=""><h3 data-t="l5">Our own black hole</h3><p data-t="p5">Follow five real stars at the centre of our galaxy, and find out what they go around.</p></a>
-    <a href="explorer/sun.html"><img src="assets/sun.webp" width="1200" height="844" loading="lazy" alt=""><h3 data-t="l6">The Sun and a torn star</h3><p data-t="p6">Test Einstein with an eclipse, then send a star too close to a black hole.</p></a>
+  <div class="stops">
+    <div class="stop first"><h1 data-t="title">Fall into a black hole</h1>
+      <div class="lead"><p data-t="lead">Real physics, live in your browser. Scroll, and you fall.</p>
+      <div class="go"><a class="button" href="explorer/" data-t="start">Start exploring</a><a class="button ghost" href="explorer/#tour=school" data-t="tour">Take the 5-minute tour</a></div></div></div>
+    <div class="stop"><div><h2 data-t="f1">The arch is the back of the disk</h2><p data-t="g1">The gas lies flat, like the rings of Saturn. Gravity bends its light up and over the hole, so you see what is hidden behind.</p></div></div>
+    <div class="stop mid"><div><h2 data-t="f2">One side shines brighter</h2><p data-t="g2">There the gas races towards you, at up to half the speed of light.</p></div></div>
+    <div class="stop"><div><h2 data-t="f3">Here, light goes in circles</h2><p data-t="g3">You look sideways. In the right direction, you could see the back of your own head.</p></div></div>
+    <div class="stop"><div><h2 data-t="f4">Your clock runs at half speed</h2><p data-t="g4">Stay here for 3 years, and 6 years pass at home. The whole sky starts to shrink above you.</p></div></div>
+    <div class="stop last"><div><h2 data-t="f5">The sky closes</h2><p data-t="g5">You look back up. All the stars are in one small window, and it gets smaller. At the edge nothing special happens. You just can't get out any more.</p></div></div>
   </div>
 </section>
 
-<section id="proof" class="paper band">
-  <div class="proof">
-    <div>
-      <h2 data-t="proofTitle">Compare it with the real universe</h2>
-      <p data-t="proofLead">Light near a black hole follows one short equation. We solve it, and then compare the answers with what scientists have measured.</p>
-      <p class="eq" role="img" aria-label="d squared u by d phi squared equals three halves u squared minus u"><span class="frac"><span>d²u</span><span>dφ²</span></span> = <span class="frac"><span>3</span><span>2</span></span> u² − u</p>
-      <div class="scroll"><table>
-        <thead><tr><th scope="col" data-t="what">What</th><th scope="col" data-t="here">Here</th><th scope="col" data-t="known">Known value</th></tr></thead>
-        <tbody>
-          <tr><th scope="row" data-t="r1">How much the Sun bends starlight</th><td data-n>1.75″</td><td data-n>1.75″</td></tr>
-          <tr><th scope="row" data-t="r2">How close light can pass, in horizons</th><td data-n>2.598</td><td data-n>2.598</td></tr>
-          <tr><th scope="row" data-t="r3">The two holes of 2015, in Suns</th><td data-n>34 + 32</td><td data-n>34.6 + 30.0</td></tr>
-          <tr><th scope="row" data-t="r4">The hole in M87, in billion Suns</th><td data-n>6.4</td><td data-n>6.5 ± 0.7</td></tr>
-        </tbody>
-      </table></div>
-      <p class="more"><a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/README.md#what-is-simplified" data-t="simple">What is simplified, and why</a></p>
-    </div>
-    <figure><img src="assets/light-paths.webp" width="1080" height="1300" loading="lazy" alt="Rays of light passing a black hole: some bend, one circles it, and some never return." data-a="pathsAlt"><figcaption data-t="paths">Light passes a black hole. Far away it bends. Too close, it never returns.</figcaption></figure>
-  </div>
+<section class="aim" id="aim">
+  <div class="words"><h2 data-t="aimTitle">Throw some light</h2><p data-t="aimLead">Aim close and it is lost. Aim far and it bends. Somewhere in between there is an exact limit. Can you find it?</p></div>
+  <canvas id="rays" role="img" aria-label="Light flies past a black hole from left to right." data-l="raysAlt"></canvas>
+  <div class="aiming"><label for="b" data-t="aimAt">Aim</label><input id="b" type="range" min="-5" max="5" step="0.002" value="3.4"><p><output id="much" for="b"></output> <span id="fate" role="status"></span></p></div>
 </section>
 
-<section class="band use">
-  <div><h2 data-t="teachTitle">A lesson, ready to teach</h2><p data-t="teachLead">45 minutes with a one-page guide, two worksheets and the answers. Class mode shows one task at a time in big text.</p><p><a class="button ghost" href="explorer/teachers.html" data-t="teachGo">Open the lesson</a></p></div>
-  <div><h2 data-t="bookTitle">Your own research</h2><p data-t="bookLead">A new challenge every Monday. Measure, write it down, and send the whole experiment to a friend in one link.</p><p><a class="button ghost" href="explorer/lab.html" data-t="bookGo">Open the lab book</a></p></div>
+<section class="labs" id="labs">
+  <div class="words"><h2 data-t="labsTitle">Six labs. No one tells you the answer.</h2><p data-t="labsLead">Each one is a small experiment you do yourself. Choose School, College or Master's, and start anywhere.</p></div>
+  <ul>
+    <li class="on"><a href="explorer/"><img src="assets/one.webp" width="1400" height="875" loading="lazy" alt=""><h3 data-t="l1">One black hole</h3><p data-t="p1">Hover above the glowing gas, throw things in, then switch off your rocket.</p></a></li>
+    <li><a href="explorer/merger.html"><img src="assets/two.webp" width="1400" height="875" loading="lazy" alt=""><h3 data-t="l2">Two black holes crash</h3><p data-t="p2">Change the holes, and solve a mystery signal.</p></a></li>
+    <li><a href="explorer/signal.html"><img src="assets/signal.webp" width="1000" height="600" loading="lazy" alt=""><h3 data-t="l4">Find a real crash</h3><p data-t="p4">Clean the noise from the real LIGO recording of 2015.</p></a></li>
+    <li><a href="explorer/photo.html"><img src="assets/photo.webp" width="1040" height="950" loading="lazy" alt=""><h3 data-t="l3">Take the photo</h3><p data-t="p3">Build a telescope as big as the Earth, and weigh the hole.</p></a></li>
+    <li><a href="explorer/galaxy.html"><img src="assets/galaxy.webp" width="1400" height="1202" loading="lazy" alt=""><h3 data-t="l5">Our own black hole</h3><p data-t="p5">Follow five real stars at the centre of our galaxy.</p></a></li>
+    <li><a href="explorer/sun.html"><img src="assets/sun.webp" width="1200" height="844" loading="lazy" alt=""><h3 data-t="l6">The Sun and a torn star</h3><p data-t="p6">Test Einstein with an eclipse, then tear a star apart.</p></a></li>
+  </ul>
+</section>
+
+<section class="hear" id="hear">
+  <canvas id="ripples" aria-hidden="true"></canvas>
+  <div class="words"><h2 data-t="hearTitle">Hear two black holes crash</h2><p data-t="hearLead">On 14 September 2015 this wave went through the Earth, and through everybody on it. It was the first one ever measured.</p>
+    <div class="go"><button class="button" id="high" data-t="high">Play it, 4 times higher</button><button class="button ghost" id="real" data-t="real">Play the real pitch</button></div>
+    <p class="small" data-t="phones">The real pitch is very low. Use headphones.</p></div>
+  <p class="small slow" data-t="slow">The picture is computed, and about 60 times slower than the real crash.</p>
+</section>
+
+<section class="proof" id="proof">
+  <div class="words"><h2 data-t="proofTitle">Is it true?</h2><p data-t="proofLead">Light near a black hole follows one short equation. We solve it, and compare the answers with what scientists know.</p>
+    <p class="eq" role="img" aria-label="d squared u by d phi squared equals three halves u squared minus u"><span class="frac"><span>d²u</span><span>dφ²</span></span> = <span class="frac"><span>3</span><span>2</span></span> u² − u</p>
+    <p><a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/README.md#what-is-simplified" data-t="simple">What is simplified, and why</a></p></div>
+  <table>
+    <thead><tr><th scope="col"><span class="hide" data-t="what">What</span></th><th scope="col" data-t="here">Here</th><th scope="col" data-t="known">Known value</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-t="r1">How much the Sun bends starlight</th><td data-n>1.75″</td><td data-n>1.75″</td></tr>
+      <tr><th scope="row" data-t="r2">How close light can pass, in horizons</th><td data-n>2.598</td><td data-n>2.598</td></tr>
+      <tr><th scope="row" data-t="r3">The two holes of 2015, in Suns</th><td data-n>34 + 32</td><td data-n>34.6 + 30.0</td></tr>
+      <tr><th scope="row" data-t="r4">The hole in M87, in billion Suns</th><td data-n>6.4</td><td data-n>6.5 ± 0.7</td></tr>
+    </tbody>
+  </table>
+  <div class="use">
+    <a href="explorer/teachers.html"><h3 data-t="teachTitle">A lesson, ready to teach</h3><p data-t="teachLead">45 minutes with a one-page guide, two worksheets and the answers.</p></a>
+    <a href="explorer/lab.html"><h3 data-t="bookTitle">Your own research</h3><p data-t="bookLead">A new challenge every Monday. Send your whole experiment to a friend in one link.</p></a>
+  </div>
 </section>
 </main>
 
-<footer class="band">
-  <p><strong data-t="help">Did something confuse you? Do you miss something?</strong><br><a href="https://github.com/MaxiBahrami/black-hole/issues/new" data-t="tell">Tell us on GitHub</a> <span data-t="or">or see</span> <a href="https://github.com/MaxiBahrami/black-hole#what-comes-next-for-visitors" data-t="next">what comes next</a></p>
-  <p class="made"><span data-t="made">Made by Maximilian.</span> <span data-t="private">No accounts. Your answers stay in your browser.</span> <span data-t="data">Recording: LIGO and Virgo, gwosc.org, CC BY 4.0.</span></p>
+<footer>
+  <img src="assets/fall/end.webp" width="1920" height="1200" loading="lazy" alt="">
+  <h2 data-t="end">Now fly there yourself</h2>
+  <div class="go"><a class="button" href="explorer/" data-t="start">Start exploring</a></div>
+  <p class="free" data-t="free">Free. No account, nothing to install.</p>
+  <div class="foot"><p><span data-t="help">Did something confuse you?</span> <a href="https://github.com/MaxiBahrami/black-hole/issues/new" data-t="tell">Tell us on GitHub</a> <span data-t="or">or see</span> <a href="https://github.com/MaxiBahrami/black-hole#what-comes-next-for-visitors" data-t="next">what comes next</a></p>
+  <p><span data-t="made">Made by Maximilian.</span> <span data-t="private">Your answers stay in your browser.</span></p></div>
 </footer>
-<script src="assets/home.js"></script>
+<script src="assets/words.js"></script><script src="explorer/physics.js"></script><script src="explorer/render.js"></script><script src="assets/fall.js"></script><script src="assets/play.js"></script>
 </body>
 </html>
