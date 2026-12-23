@@ -232,11 +232,19 @@ The tests compare the code with results that are known exactly: light circles, l
 
 1. **Search.** Waves of many chirp masses, for similar and for very unequal pairs, slide along the recordings (matched filter), close to the moment on the official list. The loudest match is the first guess. No published value is used.
 2. **What we believe before we look (prior).** Component masses as they arrive on Earth: uniform. Spins along the orbit: what spins of any size (up to 0.99) in any direction give. Direction and tilt: the same everywhere. Distance: even in comoving volume and time at the source, Planck 2015. LIGO starts in the same way.
-3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds, 20 Hz and up (Livingston 30 Hz and up for GW190814, because of storms, [as LIGO did](https://arxiv.org/abs/2006.12611)). Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. It differs from the exact sum by less than 0.05 in ln L.
+3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds, 20 Hz and up (Livingston 30 Hz and up for GW190814, because of storms, [as LIGO did](https://arxiv.org/abs/2006.12611)). Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. For the five real crashes it differs from the exact sum by less than 0.1 in ln L. For weak invented crashes about 1 of 200 walkers was off by more than 0.3.
 4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. One kind of step follows the curve where mass ratio and spin make up for each other, because walkers got stuck there. The page compares the teams (Gelman and Rubin's R).
 5. **The result.** The middle value and the range that holds 90 of 100 walkers, in the same units as the official list.
 
-**Are the error bars honest?** We hid 402 invented crashes in noise as loud as LIGO's and measured them all. The truth was inside the 90% error bar in 91% of them for the heavier mass, 94% for the lighter one, 90% for the total mass, 91% for the chirp mass, 90% for the spin and 88% for the distance. Chance alone gives 90 ± 1.5%, so the bars are right, and a little too wide for the lighter mass. The noise in this test is perfectly regular. Real noise is not, and this test does not cover that.
+**Are the error bars honest?** We hid 720 invented crashes in noise as loud as in the real detectors and measured them all. Then we counted how often the truth was inside the 90% error bar. It should be 90 of 100, and chance alone gives ± 1.9.
+
+| Invented crashes | Heavier mass | Lighter mass | Both | Chirp mass | Spin | Distance | Tilt | Direction |
+|---|---|---|---|---|---|---|---|---|
+| 240 heavy (Hanford, Livingston) | 91 | 93 | 91 | 92 | 90 | 93 | 93 | 88 |
+| 240 light (with Virgo) | 93 | 92 | 92 | 93 | 90 | 93 | 89 | 91 |
+| 240 other light ones (with Virgo) | 93 | 94 | 93 | 93 | 93 | 95 | 92 | 95 |
+
+So the bars are right, or a little too long. We also check that the truth is spread evenly from one end of the walkers to the other. In the first group of light crashes the chirp mass failed this check (p = 0.005). That is why we measured the second group, and there it passed (p = 0.16). Among 24 checks, one such failure happens by chance about 1 time in 7. The noise in this test is perfectly regular. Real noise is not, and this test does not cover that. The invented crashes use the same wave formula as the measurement, so it does not test the formula either. You can repeat it with `node tests/honest-check.js`.
 
 The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
