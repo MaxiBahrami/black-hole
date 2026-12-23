@@ -1,6 +1,18 @@
 /* Swedish. Left: the English text, exactly as it is in the program. Right: the translation. {0} and {1} are numbers that the program puts in. */
 (window.BH_WORDS = window.BH_WORDS || {}).sv = {
 
+/* explain.js */
+"Word list":
+  "Ordlista",
+"All words":
+  "Alla ord",
+"Close the explanation":
+  "Stäng förklaringen",
+"Close the word list":
+  "Stäng ordlistan",
+"Tap a word with a dotted line to read what it means.":
+  "Tryck på ett ord med prickad linje för att läsa vad det betyder.",
+
 /* index.html */
 "Home page":
   "Startsidan",

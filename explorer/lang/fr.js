@@ -1,6 +1,18 @@
 /* French. Left: the English text, exactly as it is in the program. Right: the translation. {0} and {1} are numbers that the program puts in. */
 (window.BH_WORDS = window.BH_WORDS || {}).fr = {
 
+/* explain.js */
+"Word list":
+  "Lexique",
+"All words":
+  "Tous les mots",
+"Close the explanation":
+  "Fermer l'explication",
+"Close the word list":
+  "Fermer le lexique",
+"Tap a word with a dotted line to read what it means.":
+  "Touche un mot souligné en pointillé pour lire ce qu'il veut dire.",
+
 /* index.html */
 "Home page":
   "Page d'accueil",

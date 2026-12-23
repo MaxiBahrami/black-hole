@@ -11,7 +11,8 @@
 | A question of your own | [Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html), and send it to a friend |
 
 Everything is free, with no account and nothing to install. It speaks English, Swedish and French,
-and the labs open without internet after the first visit. [How it works](explorer/README.md).
+and the labs open without internet after the first visit. Tap a word with a dotted line, like *horizon* or *spin*,
+and read what it means in one sentence. [How it works](explorer/README.md).
 
 ## What comes next for visitors
 
@@ -22,7 +23,6 @@ These are ideas for the future. **None of them is ready yet**, and there are no 
 
 **Easier to start**
 
-- [ ] **A word list:** tap a hard word, like *horizon* or *spin*, and read what it means in one sentence
 - [ ] **Guided tours in more labs.** Today only the first page has them
 - [ ] **A "What do I do now?" button** that shows the next small step when you are stuck
 
