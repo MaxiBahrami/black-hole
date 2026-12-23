@@ -1,19 +1,6 @@
-<div align="center">
+<p><a href="https://maxibahrami.github.io/black-hole/"><picture><source media="(max-width: 600px)" srcset="assets/github/hero-phone.jpg"><img src="assets/github/hero.jpg" width="100%" align="top" alt="Black Hole Explorer: fly there, fall in, and hear two of them crash. Real physics, live in your browser. Open the website."></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/"><picture><source media="(max-width: 600px)" srcset="assets/github/go1-phone.jpg"><img src="assets/github/go1.jpg" width="33.33%" align="top" alt="Start exploring"></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/#tour=school"><picture><source media="(max-width: 600px)" srcset="assets/github/go2-phone.jpg"><img src="assets/github/go2.jpg" width="33.33%" align="top" alt="Take the 5-minute tour"></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/teachers.html"><picture><source media="(max-width: 600px)" srcset="assets/github/go3-phone.jpg"><img src="assets/github/go3.jpg" width="33.33%" align="top" alt="For teachers"></picture></a><a href="https://maxibahrami.github.io/black-hole/#labs"><picture><source media="(max-width: 600px)" srcset="assets/github/labs-phone.jpg"><img src="assets/github/labs.jpg" width="100%" align="top" alt="Six labs to get lost in"></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/"><picture><source media="(max-width: 600px)" srcset="assets/github/lab1-phone.jpg"><img src="assets/github/lab1.jpg" width="50%" align="top" alt="One black hole. Fly there, throw light at it, then fall in."></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/merger.html"><picture><source media="(max-width: 600px)" srcset="assets/github/lab2-phone.jpg"><img src="assets/github/lab2.jpg" width="50%" align="top" alt="Two black holes crash. See and hear the waves they send through space."></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/signal.html"><picture><source media="(max-width: 600px)" srcset="assets/github/lab3-phone.jpg"><img src="assets/github/lab3.jpg" width="50%" align="top" alt="Find a real crash, in the real LIGO recording from 2015."></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/photo.html"><picture><source media="(max-width: 600px)" srcset="assets/github/lab4-phone.jpg"><img src="assets/github/lab4.jpg" width="50%" align="top" alt="Take the photo. Build a telescope as big as the Earth, and weigh the hole."></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/galaxy.html"><picture><source media="(max-width: 600px)" srcset="assets/github/lab5-phone.jpg"><img src="assets/github/lab5.jpg" width="50%" align="top" alt="Our own black hole. Follow real stars at the centre of our galaxy."></picture></a><a href="https://maxibahrami.github.io/black-hole/explorer/sun.html"><picture><source media="(max-width: 600px)" srcset="assets/github/lab6-phone.jpg"><img src="assets/github/lab6.jpg" width="50%" align="top" alt="The Sun and a torn star. Test Einstein with an eclipse, then tear a star apart."></picture></a><a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/README.md#is-it-right"><picture><source media="(max-width: 600px)" srcset="assets/github/proof-phone.jpg"><img src="assets/github/proof.jpg" width="100%" align="top" alt="Compared with the real universe. The Sun bends starlight by 1.75 arc seconds, here and measured. The two holes of 2015: 34 and 32 Suns here, 34.6 and 30.0 from LIGO. The hole in M87: 6.4 billion Suns here, 6.5 plus or minus 0.7 measured."></picture></a><a href="#what-comes-next-for-visitors"><picture><source media="(max-width: 600px)" srcset="assets/github/next-phone.jpg"><img src="assets/github/next.jpg" width="100%" align="top" alt="What comes next: easier to start, more to do, easier to share, and for more people. The full list is below."></picture></a><a href="#the-python-program"><picture><source media="(max-width: 600px)" srcset="assets/github/python-phone.jpg"><img src="assets/github/python.jpg" width="100%" align="top" alt="One Python file: it all grew out of black_hole.py. Einstein's equation in one line."></picture></a></p>
 
-<a href="https://maxibahrami.github.io/black-hole/"><img src="assets/hero-1440.webp" width="100%" alt="A black hole with a glowing disk of gas, bent by gravity"></a>
-
-# Black Hole Explorer
-
-Fly to a black hole, fall in, and hear two of them crash.<br>
-Real physics, live in your browser. Free, in English, Swedish and French.
-
-**[Open the website](https://maxibahrami.github.io/black-hole/)** · [Start exploring](https://maxibahrami.github.io/black-hole/explorer/) · [For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html) · [What comes next](#what-comes-next-for-visitors)
-
-</div>
-
-## New here? Start with this
-
-Nothing to install, no account, and it is free. Choose how much time you have:
+## Start here
 
 | You have | Do this |
 |---|---|
@@ -23,40 +10,15 @@ Nothing to install, no account, and it is free. Choose how much time you have:
 | A whole lesson | [Worksheets and answers](https://maxibahrami.github.io/black-hole/explorer/teachers.html) for 45 minutes |
 | A question of your own | [Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html), and send it to a friend |
 
-**Jump to:** [all the labs](#all-the-labs) · [what comes next](#what-comes-next-for-visitors) · [how you can help](#how-you-can-help) · [the Python program](#the-python-program)
-
-## All the labs
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/"><img src="assets/cards/one.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/">One black hole</a></b><br>Fly there, fall in, and test ideas about it. For school, college and master's students.</td>
-<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/merger.html"><img src="assets/cards/two.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/merger.html">Two black holes crash</a></b><br>See and hear the gravitational waves, compare with crashes that LIGO measured, and solve a mystery signal.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/signal.html"><img src="assets/cards/signal.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/signal.html">Find a real crash</a></b><br>The real LIGO recording from 2015. Clean the noise, find the wave, and hear it.</td>
-<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/photo.html"><img src="assets/cards/photo.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/photo.html">Take the photo</a></b><br>Build a telescope as big as the Earth, measure the ring, and weigh the black hole.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/galaxy.html"><img src="assets/cards/galaxy.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/galaxy.html">Our own black hole</a></b><br>Follow real stars at the centre of our galaxy, find 4.3 million Suns in the dark, and hear 350 real crashes.</td>
-<td width="50%" valign="top"><a href="https://maxibahrami.github.io/black-hole/explorer/sun.html"><img src="assets/cards/sun.jpg" width="100%" alt=""></a><br><b><a href="https://maxibahrami.github.io/black-hole/explorer/sun.html">The Sun and a torn star</a></b><br>Test Einstein with an eclipse like in 1919, then let a black hole tear a star apart.</td>
-</tr>
-</table>
-
-**[The lab book](https://maxibahrami.github.io/black-hole/explorer/lab.html)**: a new challenge every Monday. Measure, write it down,
-and send your whole experiment to a friend in one link.
-
-**[For teachers](https://maxibahrami.github.io/black-hole/explorer/teachers.html)**: a ready lesson of 45 minutes with worksheets and answers,
-in English and Swedish.
-
-**Notebooks**: the physics in simple Python. Run them in your browser and change them.
-[1: falling](notebooks/1_falling.ipynb), [2: light](notebooks/2_light.ipynb), [3: the real wave from 2015](notebooks/3_waves.ipynb),
-[4: how long can you live after falling in?](notebooks/4_how_long.ipynb)
-
-The Explorer has guided tours, and all labs open without internet after the first visit. [How it works](explorer/README.md).
+Everything is free, with no account and nothing to install. It speaks English, Swedish and French,
+and the labs open without internet after the first visit. [How it works](explorer/README.md).
 
 ## What comes next for visitors
 
 These are ideas for the future. **None of them is ready yet**, and there are no dates.
+
+<details>
+<summary><b>Read about each idea</b></summary>
 
 **Easier to start**
 
@@ -84,6 +46,8 @@ These are ideas for the future. **None of them is ready yet**, and there are no 
 - [ ] **A museum mode:** big buttons, and the page starts again by itself for the next visitor
 - [ ] **A tour that is read aloud**, for young children and for people who don't see the screen well
 
+</details>
+
 ## How you can help
 
 You don't have to write code. [Open an issue](https://github.com/MaxiBahrami/black-hole/issues/new)
@@ -100,6 +64,10 @@ Issues are public, so don't write private things there, such as the names of pup
 ## The Python program
 
 The Explorer grew out of this program.
+
+**Notebooks**: the physics in simple Python. Run them in your browser and change them.
+[1: falling](notebooks/1_falling.ipynb), [2: light](notebooks/2_light.ipynb), [3: the real wave from 2015](notebooks/3_waves.ipynb),
+[4: how long can you live after falling in?](notebooks/4_how_long.ipynb)
 
 A black hole, computed from Einstein's theory of gravity in one Python file.
 No 3D engine and no graphics card: only NumPy, and Pillow to save the picture.
@@ -133,6 +101,9 @@ BLACK HOLE
   tracing 6,220,800 rays of light
   done in 7.3 seconds: black_hole.png
 ```
+
+<details>
+<summary><b>How it works: from Einstein's idea to one line of Python</b></summary>
 
 ### Einstein's idea
 
@@ -206,6 +177,8 @@ tuned to look good. The bending of the light is the real calculation.
 (In the Explorer, black holes can spin.)
 
 The Explorer has its own tests. [How they work](explorer/README.md#is-it-right).
+
+</details>
 
 ### Read the code
 
