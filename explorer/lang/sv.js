@@ -2,6 +2,8 @@
 (window.BH_WORDS = window.BH_WORDS || {}).sv = {
 
 /* index.html */
+"Home page":
+  "Startsidan",
 "Black Hole Explorer":
   "Utforska svarta hål",
 "Travel to a black hole, fall in, and test ideas about it. Real physics, live in your browser.":

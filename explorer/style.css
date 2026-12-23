@@ -1,4 +1,4 @@
-:root{--labs:2;--ink:#f3ede4;--soft:#b9b0a4;--line:#ffffff1f;--glass:#0d0c0fd9;--lift:#ffffff12;--hot:#ffb45e;--hot-ink:#241300;--blue:#6fb1ff;--good:#7fd6a0;color-scheme:dark}
+:root{--labs:3;--ink:#f3ede4;--soft:#b9b0a4;--line:#ffffff1f;--glass:#0d0c0fd9;--lift:#ffffff12;--hot:#ffb45e;--hot-ink:#241300;--blue:#6fb1ff;--good:#7fd6a0;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{margin:0;height:100%;overflow:hidden;background:#000;color:var(--ink);font:15px/1.45 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
@@ -204,3 +204,24 @@ header:has(#pages[open]){z-index:30}
 #note{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:8;margin:0;background:#1d1a17;color:#fff;border:1px solid #ffffff3a;border-radius:8px;padding:10px 16px;opacity:0;pointer-events:none;max-width:min(560px,90vw)}#note.on{opacity:1}
 @media (max-width:760px){.book #charts{position:static;padding:0}#sheet{padding:18px 16px}#rData{grid-template-columns:1fr}.book #bar{position:static;transform:none;flex-wrap:wrap;margin:8px;width:auto}.book #rows input{font-size:16px}}
 @media print{body.book>main#charts.g,body.book>main#charts{display:block!important;position:static;overflow:visible}body.book #sheet{max-width:none;padding:0;border-radius:0;background:#fff}body.book .noprint{display:none!important}body.book #sheet canvas{height:auto}body.book #rData{grid-template-columns:auto minmax(0,1fr);break-inside:avoid}}
+/* the finish: one look for all labs, the same as the home page */
+:root{--glass:#0b0a0ce6;--line:#ffffff1c;--lift:#ffffff0f}
+html,body{background:#09080a}
+h1{font-size:17px;letter-spacing:-.005em}h2{letter-spacing:-.012em}
+.panel,#bar{border-radius:12px}
+button{transition:background .15s,border-color .15s}button.main:hover:not(:disabled){border-color:#ffc684}
+button.quiet,header a,#pages summary{color:#ddd5c9}button.quiet:hover,header a:hover,#pages summary:hover{color:var(--ink)}
+#home{display:grid;place-items:center;flex:none;width:40px;height:40px;padding:0;margin-left:-6px}#home svg{width:29px;fill:none;stroke:var(--hot);stroke-width:2.6;stroke-linecap:round}#home:not([href]):hover{background:none}
+#pages nav{border-radius:12px;box-shadow:0 18px 50px #000000a6}
+select{appearance:none;-webkit-appearance:none;padding:9px 34px 9px 12px;background:#17151a url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23b9b0a4' stroke-width='1.6'><path d='M1.5 1.5 6 6l4.5-4.5'/></svg>") right 12px center/11px no-repeat;text-overflow:ellipsis}select:hover{border-color:#ffffff40}
+input[type=range]{appearance:none;-webkit-appearance:none;background:none;height:24px;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:#ffffff40}
+input[type=range]::-moz-range-track{height:3px;border-radius:2px;background:#ffffff40}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7.5px;border-radius:50%;background:var(--hot);border:3px solid #17151a;box-shadow:0 0 0 1px var(--hot)}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--hot);border:3px solid #17151a;box-shadow:0 0 0 1px var(--hot)}
+input[type=range]:disabled{opacity:.45;cursor:default}
+/* the welcome stands beside the hole, not in front of it */
+.welcoming #left,.welcoming #right,.welcoming #bar,.welcoming #say{display:none}
+@media (min-width:761px){#welcome{left:clamp(20px,5vw,84px);transform:translateY(-50%);width:min(380px,40vw);max-height:calc(100% - 140px);top:calc(50% + 22px);padding:24px}#welcome h2{font-size:30px;letter-spacing:-.02em}#welcome .list{gap:0}#welcome .list button{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:11px 4px}#welcome .list button:hover{background:var(--lift)}}
+@media (max-width:760px){#home{width:32px;height:36px;margin:0;order:0!important}#home svg{width:24px}}
+@media (forced-colors:active){input[type=range]{appearance:auto;-webkit-appearance:auto}}
