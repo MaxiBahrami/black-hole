@@ -1,7 +1,9 @@
-:root{--labs:3;--ink:#f3ede4;--soft:#b9b0a4;--line:#ffffff1f;--glass:#0d0c0fd9;--lift:#ffffff12;--hot:#ffb45e;--hot-ink:#241300;--blue:#6fb1ff;--good:#7fd6a0;color-scheme:dark}
+@font-face{font-family:Michroma;src:url(fonts/michroma.woff2) format("woff2");font-display:swap;size-adjust:80%}      /* a wide font: at 80% a title needs the same room as in the text font */
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 600;font-display:swap}
+:root{--labs:3;--title:Michroma,"Instrument Sans",sans-serif;--ink:#f3ede4;--soft:#b9b0a4;--line:#ffffff1f;--glass:#0d0c0fd9;--lift:#ffffff12;--hot:#ffb45e;--hot-ink:#241300;--blue:#6fb1ff;--good:#7fd6a0;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html,body{margin:0;height:100%;overflow:hidden;background:#000;color:var(--ink);font:15px/1.45 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+html,body{margin:0;height:100%;overflow:hidden;background:#000;color:var(--ink);font:15px/1.45 "Instrument Sans","Avenir Next","Segoe UI",system-ui,sans-serif}
 #view{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:none}
 #view:active{cursor:grabbing}
 button,select,input{font:inherit;color:inherit}
@@ -225,3 +227,7 @@ input[type=range]:disabled{opacity:.45;cursor:default}
 @media (min-width:761px){#welcome{left:clamp(20px,5vw,84px);transform:translateY(-50%);width:min(380px,40vw);max-height:calc(100% - 140px);top:calc(50% + 22px);padding:24px}#welcome h2{font-size:30px;letter-spacing:-.02em}#welcome .list{gap:0}#welcome .list button{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:11px 4px}#welcome .list button:hover{background:var(--lift)}}
 @media (max-width:760px){#home{width:32px;height:36px;margin:0;order:0!important}#home svg{width:24px}}
 @media (forced-colors:active){input[type=range]{appearance:auto;-webkit-appearance:auto}}
+/* titles and big numbers in the space font, the same as on the home page */
+h1,h2,.score output,.live b,.photo #weight{font-family:var(--title);font-weight:400;font-synthesis:none}
+/* phone: the welcome already lists the tours, so the language button gets their room */
+@media (max-width:760px){.welcoming #tours,.welcoming #hide{display:none}}
