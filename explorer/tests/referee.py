@@ -36,4 +36,26 @@ def whole():
                 except Exception as e: note(name, q, "failed:", e)
         out.append(one)
     return out
-print(json.dumps({"program": "lalsimulation " + sim.__version__, "tones": tones(), "whole": whole()}))
+def strong():
+    """the strongest crash, GW250114, with its official masses: how loud do three programs make each tone, and what does the whole wave look like?"""
+    out = []
+    for m1, m2, s, z, tilt in [(33.76, 32.26, -.03, .09, .5), (33.76, 32.26, -.03, .09, .8)]:
+        one = {"m1": m1, "m2": m2, "s": s, "z": z, "tilt": tilt, "waves": {}, "alone": {}}
+        for name in ("IMRPhenomHM", "IMRPhenomXHM", "SEOBNRv4HM"):
+            fd = name[0] == "I"; kind = sim.GetApproximantFromString(name)
+            def get(df, modes):
+                a = (m1 * (1 + z) * SUN, m2 * (1 + z) * SUN, 0., 0., s, 0., 0., s, 400 * MPC, tilt, 0., 0., 0., 0., df, 20. if fd else 14., 1024., 20.)
+                return sim.SimInspiralChooseFDWaveform(*a, modes, kind) if fd else sim.SimInspiralFD(*a, modes, kind)
+            try:
+                p, c = get(1 / 32, params(name == "IMRPhenomXHM")); n = slice(640, 32001)
+                one["waves"][name] = {k: [float("%.6g" % v) for v in x * 1e21] for k, x in (("pr", p.data.data[n].real), ("pi", p.data.data[n].imag), ("cr", c.data.data[n].real), ("ci", c.data.data[n].imag))}
+                for l, m in TONES:
+                    d = lal.CreateDict(); a = sim.SimInspiralCreateModeArray(); sim.SimInspiralModeArrayActivateMode(a, l, m)
+                    if name == "IMRPhenomXHM": sim.SimInspiralModeArrayActivateMode(a, l, -m)
+                    sim.SimInspiralWaveformParamsInsertModeArray(d, a); p, c = get(.125, d)
+                    one["alone"].setdefault(name, {})["%d,%d" % (l, m)] = [float("%.6g" % v) for v in np.abs(p.data.data[160:8001]) * 1e21]
+                note("strong", name, tilt, "ok", p.f0, p.deltaF)
+            except Exception as e: note("strong", name, "failed:", e)
+        out.append(one)
+    return out
+print(json.dumps({"program": "lalsimulation " + sim.__version__, "tones": tones(), "whole": whole(), "strong": strong()}))

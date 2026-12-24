@@ -212,8 +212,8 @@
   "Mesurer",
 "What is simplified":
   "Ce qui est simplifié",
-"The noise is measured from these 32 seconds only. The spins point along the orbit, and the wave is only its main tone. LIGO also tries tilted spins, more tones and several formulas, so small differences are normal.":
-  "Le bruit est mesuré sur ces 32 secondes seulement. Les rotations suivent l'orbite, et l'onde n'a que son ton principal. LIGO essaie aussi des rotations inclinées, plus de tons et plusieurs formules : de petites différences sont donc normales.",
+"The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has four tones: the main one and three higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.":
+  "Le bruit est mesuré sur ces 32 secondes seulement. Les rotations suivent l'orbite. L'onde a quatre tons : le ton principal et trois tons plus aigus. LIGO essaie aussi des rotations inclinées et plusieurs formules : de petites différences sont donc normales.",
 "Before looking, every pair of masses and every direction in the sky counts as equally likely.":
   "Avant de regarder, toutes les paires de masses et toutes les directions du ciel comptent comme également probables.",
 "Take the wave away":
