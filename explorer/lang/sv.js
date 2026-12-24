@@ -314,6 +314,28 @@
   "{0}: utan vågen finns något kvar. Bara {1} av 100 lugna ögonblick är starkare. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
 "{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0}: utan vågen finns något kvar. Det är starkare än alla lugna ögonblick. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
+"The result in your link":
+  "Resultatet i din länk",
+"Code of this result: {0}. The same code means exactly the same result.":
+  "Resultatets kod: {0}. Samma kod betyder exakt samma resultat.",
+"Somebody measured this. Press the button and see if you get the same.":
+  "Någon har mätt detta. Tryck på knappen och se om du får samma.",
+"You got exactly the same result, down to the last digit.":
+  "Du fick exakt samma resultat, ända till sista siffran.",
+"You got nearly the same result. The difference is as small as between two walks with other start numbers.":
+  "Du fick nästan samma resultat. Skillnaden är så liten som mellan två vandringar med olika startnummer.",
+"You got a different result.":
+  "Du fick ett annat resultat.",
+"The link was made with version {0} of the method, this page has version {1}.":
+  "Länken gjordes med version {0} av metoden, den här sidan har version {1}.",
+"The link was made with another copy of the recording.":
+  "Länken gjordes med en annan kopia av inspelningen.",
+"Some browsers round numbers in another way, and then the walkers take other steps.":
+  "Vissa webbläsare avrundar tal på ett annat sätt, och då tar vandrarna andra steg.",
+"The settings or numbers in the link may have been changed.":
+  "Inställningarna eller talen i länken kan ha ändrats.",
+"Link copied. Your result is in it, so others can check it.":
+  "Länken är kopierad. Ditt resultat finns i den, så andra kan kontrollera det.",
 
 /* index.html */
 "Home page":
