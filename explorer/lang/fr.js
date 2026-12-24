@@ -314,6 +314,28 @@
   "{0} : sans l'onde, il reste quelque chose. Seuls {1} moments calmes sur 100 sont plus forts. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
 "{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0} : sans l'onde, il reste quelque chose. C'est plus fort que tous les moments calmes. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
+"The result in your link":
+  "Le résultat dans ton lien",
+"Code of this result: {0}. The same code means exactly the same result.":
+  "Code de ce résultat : {0}. Le même code veut dire exactement le même résultat.",
+"Somebody measured this. Press the button and see if you get the same.":
+  "Quelqu'un a mesuré cela. Appuie sur le bouton et regarde si tu obtiens la même chose.",
+"You got exactly the same result, down to the last digit.":
+  "Tu as obtenu exactement le même résultat, jusqu'au dernier chiffre.",
+"You got nearly the same result. The difference is as small as between two walks with other start numbers.":
+  "Tu as obtenu presque le même résultat. La différence est aussi petite qu'entre deux marches avec d'autres numéros de départ.",
+"You got a different result.":
+  "Tu as obtenu un autre résultat.",
+"The link was made with version {0} of the method, this page has version {1}.":
+  "Le lien a été fait avec la version {0} de la méthode, cette page a la version {1}.",
+"The link was made with another copy of the recording.":
+  "Le lien a été fait avec une autre copie de l'enregistrement.",
+"Some browsers round numbers in another way, and then the walkers take other steps.":
+  "Certains navigateurs arrondissent les nombres autrement, et les marcheurs font alors d'autres pas.",
+"The settings or numbers in the link may have been changed.":
+  "Les réglages ou les nombres du lien ont peut-être été modifiés.",
+"Link copied. Your result is in it, so others can check it.":
+  "Lien copié. Ton résultat est dedans, les autres peuvent donc le vérifier.",
 
 /* index.html */
 "Home page":
