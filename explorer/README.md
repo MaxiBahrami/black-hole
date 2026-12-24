@@ -128,6 +128,8 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `lang.js`, `lang/sv.js`, `lang/fr.js` | the languages, calm mode and screen reader help. Corrections are welcome: each English text stands above its translation |
 | `words.js`, `explain.js` | the word list: 36 hard words, each explained in one sentence, with the three languages side by side. Corrections are welcome |
 | `tours.js`, `tour.js` | the guided tours: the words, and the guide that moves you |
+| `exact.js` | sines, logarithms and powers with the same digits in every browser |
+| `repeat.js` | a measurement as a link: versions, codes and the comparison |
 | `measure.js`, `app9.js` | measuring a crash from its recording, with error bars (Bayes). See "How a crash is measured" |
 | `atlas.js`, `app8.js`, `data/atlas.js` | the atlas: every crash of the official list GWTC with all values, 90% error bars and limits. `tools/atlas.js` makes the data file, and says how to update it |
 | `phenom.js` | the published wave formula IMRPhenomD, and the fast Fourier transform |
@@ -180,6 +182,8 @@ Measuring a crash (exact sum, LIGO's result, repeatable). The second one takes m
 ```bash
 node tests/measure.test.js
 node tests/crashes.test.js
+node tests/repeat.test.js
+node tests/exact.test.js
 ```
 
 ```bash
@@ -245,6 +249,22 @@ The tests compare the code with results that are known exactly: light circles, l
 | 240 other light ones (with Virgo) | 93 | 94 | 93 | 93 | 93 | 95 | 92 | 95 |
 
 So the bars are right, or a little too long. We also check that the truth is spread evenly from one end of the walkers to the other. In the first group of light crashes the chirp mass failed this check (p = 0.005). That is why we measured the second group, and there it passed (p = 0.16). Among 24 checks, one such failure happens by chance about 1 time in 7. The noise in this test is perfectly regular. Real noise is not, and this test does not cover that. The invented crashes use the same wave formula as the measurement, so it does not test the formula either. You can repeat it with `node tests/honest-check.js`.
+
+**Repeat a result.** After a measurement, *Copy link* gives a link with everything somebody else needs: the crash, the detectors, the settings, the start number, the version of the method, a code for the recording and the result itself. Whoever opens it presses *Measure* and sees one of three answers:
+
+- **Exactly the same:** every number of every walker is the same, to the last bit. The code of the result is the same too.
+- **Nearly the same:** the middle values and the ends of the error bars differ by less than 20% of the length of the bar. Two walks with other start numbers differ by up to 15%. This happens when the method has changed a little.
+- **Different:** and the page says if the method or the recording changed.
+
+Browsers do not round sines, exponentials and logarithms in the same way, and after thousands of steps one last digit changes the whole walk. So the measurement uses its own (`exact.js`), built from + - * / and square roots only. Those are the same everywhere. We compared the engines of Chrome, Node and Safari: every code was the same. Firefox is not checked yet.
+
+The code finds differences. It does not protect against a person who invents a link, but measuring again does. The downloaded file holds the same codes and the link.
+
+| Version of the method | Date | What changed |
+|---|---|---|
+| 1 | 23 December 2026 | First version, GW150914 only |
+| 2 | 24 December 2026 | Five crashes, Virgo, a wider search, a new kind of step, longer warm-up |
+| 3 | 24 December 2026 | The same digits in every browser (`exact.js`). Results move only as much as with another start number |
 
 The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
