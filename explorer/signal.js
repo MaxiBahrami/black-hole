@@ -15,8 +15,9 @@ const band = (f, low, high) => ramp(f, low * .85, low * 1.1) * (1 - ramp(f, high
 G.detector = text => { let x; if (typeof text === "string") { const s = atob(text), b = new Uint8Array(s.length); for (let i = 0; i < b.length; i++) b[i] = s.charCodeAt(i); x = Float64Array.from(new Float32Array(b.buffer)); } else x = text;
   const n = 4 * RATE, segs = [], win = new Float64Array(n); let power = 0; for (let i = 0; i < n; i++) { win[i] = .5 - .5 * Math.cos(2 * PI * i / n); power += Math.pow(win[i], 2); }
   for (let s = 0; s + n <= N; s += n / 2) { const re = new Float64Array(n), im = new Float64Array(n); let mean = 0; for (let i = 0; i < n; i++) mean += x[s + i] / n; for (let i = 0; i < n; i++) re[i] = (x[s + i] - mean) * win[i]; G.fft(re, im); segs.push(Float64Array.from({ length: n / 2 + 1 }, (_, i) => (Math.pow(re[i], 2) + Math.pow(im[i], 2)) * 2 / RATE / power)); }
-  // the middle value of all pieces, so the crash itself does not count as noise
-  const mid = Float64Array.from({ length: n / 2 + 1 }, (_, i) => { const v = segs.map(s => s[i]).sort((a, b) => a - b); return v[v.length >> 1] / Math.LN2; });
+  // the middle value of all pieces, so the crash itself does not count as noise. The middle of random loudness is smaller than its mean: for an odd number of pieces by 1 - 1/2 + 1/3 - ... + 1/pieces (for very many this is ln 2)
+  let small = 0; for (let i = 1; i <= segs.length; i++) small += (i % 2 ? 1 : -1) / i;
+  const mid = Float64Array.from({ length: n / 2 + 1 }, (_, i) => { const v = segs.map(s => s[i]).sort((a, b) => a - b); return v[v.length >> 1] / small; });
   const noise = new Float64Array(HALF + 1); for (let i = 0; i <= HALF; i++) { const u = i * n / N, k = Math.min(Math.floor(u), n / 2 - 1); noise[i] = mid[k] + (mid[k + 1] - mid[k]) * (u - k); }
   const re = Float64Array.from(x, (v, i) => v * ramp(Math.min(i, N - 1 - i), 0, RATE)), im = new Float64Array(N); G.fft(re, im);
   return { x, re, im, noise }; };
