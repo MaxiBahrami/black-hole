@@ -31,7 +31,7 @@ jobs:
           PART: ${{ matrix.part }}
         run: |
           mkdir out; pids=()
-          for i in 1 2 3 4; do seed=$((30000 + PART * 10 + i)); node tests/honest-check.js one "$seed" 10 "$KIND" > "out/$KIND-$seed.txt" & pids+=($!); done
+          for i in 1 2 3 4; do seed=$((40000 + PART * 10 + i)); node tests/honest-check.js one "$seed" 10 "$KIND" > "out/$KIND-$seed.txt" & pids+=($!); done
           for p in "${pids[@]}"; do wait "$p"; done
           test "$(cat out/*.txt | wc -l)" -eq 40
       - uses: actions/upload-artifact@v7
