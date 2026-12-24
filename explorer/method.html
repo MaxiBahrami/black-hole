@@ -2,6 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>/* a program file did not arrive: load the page once more, and if that does not help, say so */
+(() => { let missing = false; const KEY = "bh-again", kept = f => { try { return f(); } catch { return "1"; } };
+addEventListener("error", e => { const s = e.target; if (missing || !s || s.tagName !== "SCRIPT" || !s.src || document.readyState !== "loading") return; missing = true;
+  if (navigator.onLine && !kept(() => sessionStorage.getItem(KEY)) && kept(() => (sessionStorage.setItem(KEY, "1"), "")) === "") { location.reload(); return; }
+  addEventListener("DOMContentLoaded", () => { const T = { en: ["A part of this page did not arrive. Check your connection and load the page again.", "Load again"], sv: ["En del av sidan kom inte fram. Kontrollera din anslutning och ladda sidan igen.", "Ladda igen"], fr: ["Une partie de cette page n'est pas arrivée. Vérifie ta connexion et recharge la page.", "Recharger"] };
+    const l = [new URLSearchParams(location.search).get("lang"), kept(() => localStorage.getItem("bh-lang")), ...(navigator.languages || []).map(x => x.slice(0, 2))].find(x => Object.keys(T).includes(x)) || "en", d = document.createElement("div"), p = document.createElement("p"), b = document.createElement("button");
+    d.id = "missing"; d.lang = l; d.setAttribute("role", "alert"); d.style.cssText = "position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:20px;padding:32px;text-align:center;background:#000;color:#fff;font-size:18px"; b.style.cssText = "font:inherit;padding:12px 22px;min-height:44px;border:0;border-radius:10px;background:#ffb35c;color:#000;cursor:pointer"; p.style.margin = 0; [p.textContent, b.textContent] = T[l]; b.onclick = () => location.reload(); d.append(p, b); document.body.append(d); b.focus(); }); }, true);
+addEventListener("load", () => { if (!missing) kept(() => sessionStorage.removeItem(KEY)); }); })();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The method behind Measure a crash</title>
 <meta name="description" content="How this lab measures a black hole crash: data, noise, wave model, priors, likelihood, sampling, tests, and a comparison with the published LIGO, Virgo and KAGRA values.">
