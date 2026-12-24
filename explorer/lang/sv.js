@@ -337,6 +337,7 @@
 "Link copied. Your result is in it, so others can check it.":
   "Länken är kopierad. Ditt resultat finns i den, så andra kan kontrollera det.",
 
+"The whole method, for experts (in English)": "Hela metoden, för experter (på engelska)",
 /* index.html */
 "Home page":
   "Startsidan",

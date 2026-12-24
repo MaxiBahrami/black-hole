@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The method behind Measure a crash</title>
+<meta name="description" content="How this lab measures a black hole crash: data, noise, wave model, priors, likelihood, sampling, tests, and a comparison with the published LIGO, Virgo and KAGRA values.">
+<meta property="og:type" content="website"><meta property="og:title" content="The method behind Measure a crash"><meta property="og:description" content="How this lab measures a black hole crash: data, noise, wave model, priors, likelihood, sampling, tests, and a comparison with the published LIGO, Virgo and KAGRA values."><meta property="og:url" content="https://maxibahrami.github.io/black-hole/explorer/method.html"><meta property="og:image" content="https://maxibahrami.github.io/black-hole/assets/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/michroma.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Michroma;src:url(fonts/michroma.woff2) format("woff2");font-display:swap;size-adjust:80%}      /* a wide font: at 80% a title needs the same room as in the text font */
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 600;font-display:swap}
+:root{--ink:#1d1a17;--soft:#5e564d;--line:#cfc6ba;--hot:#a8500a}
+*{box-sizing:border-box}
+body{margin:0;background:#efe8dc;color:var(--ink);font:15px/1.45 "Instrument Sans","Avenir Next","Segoe UI",system-ui,sans-serif}
+nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;max-width:860px;margin:0 auto;padding:14px 16px}
+nav a{color:inherit;margin-right:auto}
+button{font:inherit;padding:7px 14px;min-height:38px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+.sheet{background:#fff;max-width:860px;margin:0 auto 18px;padding:40px 48px}
+h1{font-size:26px;line-height:1.2;margin:0 0 6px}h2{font-size:17px;margin:16px 0 4px;color:var(--hot)}
+p{margin:0 0 8px}ul,ol{margin:0;padding-left:22px}li{margin-bottom:4px}
+.lead{color:var(--soft);font-size:16px}.small{font-size:13px;color:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}caption{text-align:left;color:var(--soft);font-size:13px;padding:0 0 6px}th{text-align:left;font-weight:600;padding:5px 8px 5px 0;border-bottom:1px solid var(--ink);vertical-align:bottom}tbody th{border-bottom:1px solid var(--line);vertical-align:top}td{padding:5px 8px 5px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.tasks>li{margin-bottom:10px;padding-left:4px}.tasks>li::marker{font-weight:600}
+.write{display:block;border-bottom:1px solid var(--line);height:27px}
+.name{display:flex;gap:24px;margin:0 0 12px}.name span{flex:1;border-bottom:1px solid var(--line);padding-bottom:2px;color:var(--soft)}
+a{color:var(--hot)}
+[hidden]{display:none!important}
+@media (max-width:640px){.sheet{padding:22px 18px}.two{grid-template-columns:1fr}}
+@page{size:A4;margin:14mm 15mm}
+@media print{.write{height:32px}body{background:#fff;font-size:10.6pt;line-height:1.36}nav{display:none}.sheet{margin:0;padding:0;max-width:none;break-after:page}.sheet:last-child{break-after:auto}h1{font-size:19pt}h2{font-size:12.5pt;margin-top:10pt}.lead{font-size:11.5pt}.small{font-size:9.2pt}a{color:inherit;text-decoration:none}}
+h1{font-family:Michroma,"Instrument Sans",sans-serif;font-weight:400;font-synthesis:none}
+h2{font-size:19px;margin:28px 0 6px}h3{font-size:15px;margin:16px 0 4px}p{max-width:70ch}li{max-width:70ch}
+.wide{overflow-x:auto;margin:10px 0 14px}.wide table{min-width:560px}#numbers{min-width:760px;font-size:13.5px}
+.note{border-left:3px solid var(--hot);padding:2px 0 2px 14px;margin:14px 0}
+math{font-size:1.12em}.eq{margin:10px 0 12px;overflow-x:auto;max-width:none}
+figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
+#panels{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}#panels svg{width:100%;height:auto;display:block}#panels text{font:12px "Instrument Sans",system-ui,sans-serif;fill:var(--soft)}#panels .name{fill:var(--ink)}#panels .head{font-weight:600;font-size:13px;fill:var(--ink)}
+.key{display:flex;gap:18px;margin:0 0 8px;font-size:14px}.key i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:7px;vertical-align:middle;background:var(--hot)}.key .off i{background:#2a6fc9}
+.pm{white-space:nowrap}.pm+.pm{display:block;color:var(--soft)}code{font-size:.92em}
+@media (max-width:640px){#panels{grid-template-columns:1fr}}
+@media print{.sheet{break-after:auto}h2,h3{break-after:avoid}figure,table,.eq{break-inside:avoid}.wide{overflow:visible}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><meta name="theme-color" content="#000000">
+</head>
+<body>
+<nav><a href="measure.html">Measure a crash</a><button id="print">Print</button></nav>
+<main lang="en">
+<section class="sheet">
+<h1>The method behind Measure a crash</h1>
+<p class="lead">How a web page turns 32 seconds of detector data into the masses, spin and distance of two black holes, how we tested it, and where it differs from the published analysis.</p>
+<p class="small">Method version <b id="version"></b>. Author: Maximilian Bahrami. Code: <a href="https://github.com/MaxiBahrami/black-hole/tree/main/explorer">github.com/MaxiBahrami/black-hole</a>.</p>
+<p class="note"><b>Status: no physicist has reviewed this method yet.</b> Use it to learn, to explore and to check ideas. Do not cite its numbers as measurements. If you can review it, the last section lists the questions we would like to have answered.</p>
+
+<h2>1. Data</h2>
+<p>Public strain data from the Gravitational Wave Open Science Center: 32 seconds around each crash, 4096 samples per second, from Hanford and Livingston, and from Virgo for the four events of 2019 and 2020. The samples are not changed. The first and last second are faded out smoothly before the Fourier transform.</p>
+
+<h2>2. Noise</h2>
+<p>The power spectral density is estimated from the same 32 seconds: pieces of 4 seconds that overlap by half, Hann window, and the median at each frequency, so that a short disturbance hardly counts. The two pieces that contain the crash are left out, which leaves 13. The median of 13 exponentially distributed values is smaller than their mean by the factor 1 − 1/2 + 1/3 − … + 1/13 = 0.730, and we divide by it. Then each value is replaced by the mean of its neighbours within 2 Hz. Sharp lines, more than three times louder than the median of their neighbours, stay as they are and do not enter the mean. Between these frequencies the density is interpolated linearly.</p>
+<p>These details matter. Up to version 3 we had three of them wrong, and the tests in section 7 and this page brought it to light:</p>
+<ul>
+<li>We divided by ln 2 = 0.693, the value for infinitely many pieces. That made the noise 4.7% too loud.</li>
+<li>The pieces with the crash were included, so its own tones passed for noise. In a test with known signals they looked 5 to 6% too weak.</li>
+<li>Without smoothing, the errors of the noise curve made the likelihood too sharp: the variance of the filter output was 1.27 times what the likelihood assumes. With smoothing it is 1.00 to 1.03 in simulated noise.</li>
+</ul>
+<p>In the real recordings, away from the crash and with a noise curve from the other half of the recording, the mean squared filter output should be 1 per quadrature. It is 1.05 to 1.24. Without smoothing it was 1.65 to 2.45. The highest values belong to GW200129.</p>
+
+<h2>3. Wave model</h2>
+<p>IMRPhenomD: inspiral, merger and ringdown of two black holes on a circular orbit, spins along the orbit, and only the main tone (ℓ = 2, |m| = 2). Final mass and spin come from the fits of the same papers. The detector response is constant during the signal, and the arrival times at the detectors follow from the direction in the sky.</p>
+
+<h2>4. Priors</h2>
+<ul>
+<li><b>Masses:</b> uniform in both component masses as they arrive on Earth (redshifted), with a mass ratio q = m₂/m₁ of at least 0.05 and a redshifted chirp mass of 4 to 200 Suns.</li>
+<li><b>Spins:</b> the component along the orbit, for spin sizes uniform from 0 to 0.99 in any direction.</li>
+<li><b>Distance:</b> uniform in comoving volume and source time, in a flat universe with H₀ = 67.9 km/s/Mpc and Ωₘ = 0.3065, up to redshift 2.</li>
+<li><b>Direction, tilt, polarisation:</b> isotropic. <b>Time:</b> uniform within 0.1 s of the loudest match.</li>
+</ul>
+
+<h2>5. Likelihood</h2>
+<p>Gaussian, stationary noise, independent in each detector. With the usual inner product</p>
+<div class="eq"><math display="block"><mo stretchy="false">⟨</mo><mi>a</mi><mo>|</mo><mi>b</mi><mo stretchy="false">⟩</mo><mo>=</mo><mn>4</mn><msubsup><mo>∫</mo><msub><mi>f</mi><mi>low</mi></msub><msub><mi>f</mi><mi>high</mi></msub></msubsup><mfrac><mrow><msup><mi>a</mi><mo>*</mo></msup><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo><mspace width=".2em"/><mi>b</mi><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow><mrow><msub><mi>S</mi><mi>n</mi></msub><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mfrac><mi>d</mi><mi>f</mi></math></div>
+<p>and the phase of the wave averaged out exactly (I₀ is the modified Bessel function), the likelihood of a wave h in the data d is</p>
+<div class="eq"><math display="block"><mi>ln</mi><mspace width=".17em"/><mi>L</mi><mo>=</mo><mi>ln</mi><mspace width=".17em"/><msub><mi>I</mi><mn>0</mn></msub><mrow><mo>(</mo><mrow><mo>|</mo><munder><mo>∑</mo><mi>detectors</mi></munder><mo stretchy="false">⟨</mo><mi>h</mi><mo>|</mo><mi>d</mi><mo stretchy="false">⟩</mo><mo>|</mo></mrow><mo>)</mo></mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><munder><mo>∑</mo><mi>detectors</mi></munder><mo stretchy="false">⟨</mo><mi>h</mi><mo>|</mo><mi>h</mi><mo stretchy="false">⟩</mo></math></div>
+<p>The lowest frequency is 20 Hz (30 Hz in Livingston for GW190814, as in the published analysis). The highest is 1000 Hz or 0.15 c³/GM, whichever is lower. Relative binning replaces the sum over all frequencies by about 100 pieces. On the real events it differs from the full sum by less than 0.1 in ln L.</p>
+
+<h2>6. Sampling</h2>
+<p>A matched-filter search with waves of many chirp masses and mass ratios gives the starting point. It looks near the official time of the event, but uses no published mass, spin or distance. Then 160 walkers in four separate teams explore ten parameters: chirp mass, mass ratio, two spins, distance, tilt, polarisation, two for the direction, and time.</p>
+<p>The steps are differential evolution moves, jumps between equivalent directions and tilts, and a move along the curve where mass ratio and spin compensate each other, with its Jacobian. After two warm-ups of 1000 steps, which are thrown away, they walk 2000 or 10,000 steps. We compare the teams with Gelman and Rubin’s R and ask for R below 1.03.</p>
+
+<h2>7. Are the error bars honest?</h2>
+<p>We draw crashes from the prior, add them to Gaussian noise with the spectrum of the real detectors, let the program measure the noise and the crash, and count how often the true value lies inside the 90% interval. Only crashes with a signal-to-noise ratio of 11 or more count.</p>
+<div class="wide"><table><caption>How many of 100 true values lie inside the 90% interval. Chance alone gives 90 ± 1.5 for 400 crashes.</caption><thead><tr><th>Invented crashes</th><th>m₁</th><th>m₂</th><th>Total mass</th><th>Chirp mass</th><th>χ<sub>eff</sub></th><th>Distance</th><th>Tilt</th><th>Direction</th></tr></thead><tbody>
+<tr><td>400 heavy (Hanford, Livingston)</td><td>91</td><td>90</td><td>92</td><td>93</td><td>92</td><td>93</td><td>91</td><td>90</td></tr>
+<tr><td>400 light (with Virgo)</td><td>90</td><td>90</td><td>91</td><td>92</td><td>89</td><td>91</td><td>92</td><td>93</td></tr>
+</tbody></table></div>
+<p>Heavy means a redshifted chirp mass of 20 to 45 Suns and up to 1500 Mpc, light means 5 to 15 Suns and up to 500 Mpc. We also test that the truth is spread evenly from one end of the walkers to the other (Kolmogorov and Smirnov). The lowest of the 16 p-values is 0.06. The <a href="https://github.com/MaxiBahrami/black-hole/actions/runs/51580663527">whole run is public</a>.</p>
+<p>This is the third run. The first one failed for heavy crashes and showed that the crash was counted as noise. The second one passed, but light crashes were slightly shifted, and that led to the smoothing of the noise curve. Each run used new crashes. With the short walk of 2000 steps, the four teams had not fully agreed (R above 1.05) for 10 of the 400 light crashes. They are included in the table, and in such a case the measuring page tells you to let the walkers walk longer.</p>
+<p>What this test cannot show: errors of the wave model, because the invented crashes use the same one, and the effect of real noise, which is neither perfectly Gaussian nor stationary.</p>
+
+<h2>8. Five real crashes, beside the published values</h2>
+<figure><div class="key"><span><i></i>This lab</span><span class="off"><i></i>Published (GWTC)</span></div><div id="panels"></div><figcaption>Median and 90% interval. Masses and distance on a logarithmic scale. Masses are those at the source.</figcaption></figure>
+<div class="wide"><table id="numbers"><caption>First line: this lab. Second line: published. Walks of <span id="steps"></span> steps, start number <span id="seed"></span>, largest R <span id="agree"></span>.</caption><thead><tr><th>Event</th><th>m₁, Suns</th><th>m₂, Suns</th><th>Chirp mass, Suns</th><th>χ<sub>eff</sub></th><th>Distance, Mpc</th><th>Signal to noise</th></tr></thead><tbody></tbody></table></div>
+<p id="inside"></p>
+<p>That is a weak test: a wide interval contains the published value easily. The differences say more. Our signal-to-noise ratios are 1 to 8% lower than the published ones. Likely reasons are the simpler wave model and a noise spectrum from much less data.</p>
+<ul>
+<li><b>GW190814:</b> our intervals for the masses are about four times as long as the published ones, and our median distance is a fifth larger. For very unequal masses the higher tones carry much of the information, and our model has none.</li>
+<li><b>GW190521:</b> our intervals are shorter than the published ones. Only the last few cycles are audible, and a model without tilted spins cannot show the full uncertainty. Our intervals are probably too confident here.</li>
+<li><b>GW200129_065458:</b> a glitch overlapped the signal in Livingston. The published analysis used data with the glitch subtracted. Ours still contain it, so our result can be wrong in a way the interval does not show.</li>
+</ul>
+
+<h2>9. Differences from the published analysis</h2>
+<div class="wide"><table><thead><tr><th></th><th>This lab</th><th>GWTC-2.1 and GWTC-3</th></tr></thead><tbody>
+<tr><th>Wave model</th><td>IMRPhenomD: spins along the orbit, main tone</td><td>IMRPhenomXPHM and SEOBNRv4PHM: tilted spins and higher tones, both combined. For GW190412, GW190521 and GW190814 see the catalogue: some use only the first</td></tr>
+<tr><th>Mass, spin and distance priors</th><td>Uniform in redshifted component masses and spin sizes, uniform in comoving volume and source time</td><td>The same form and the same cosmology</td></tr>
+<tr><th>Noise spectrum</th><td>Median of 13 pieces from the 32 s around the event</td><td>Modelled from the data with BayesWave (as described in GWTC-2.1)</td></tr>
+<tr><th>Calibration errors</th><td>Ignored</td><td>Included as extra parameters and averaged out</td></tr>
+<tr><th>Lowest frequency</th><td>20 Hz</td><td>20 Hz, higher for some events</td></tr>
+<tr><th>Glitches</th><td>Not removed</td><td>Subtracted or avoided where needed</td></tr>
+<tr><th>Reported</th><td>Median, 90% interval</td><td>Median, 90% symmetric interval</td></tr>
+</tbody></table></div>
+
+<h2>10. Repeat it</h2>
+<p>Every result has a code, and “Copy link” on the measuring page puts the settings, the method version and the result into a link. All mathematical functions are our own, built from + − × ÷ and square roots, because browsers round sines and logarithms differently. For five events, the engines of Chrome, Node and Safari gave identical results to the last bit. Firefox has not been tested.</p>
+<p>The table above: <code>node tools/results.js</code>. The test of the error bars: <code>node tests/honest-check.js</code>. GitHub’s computers run it after every change of the method, and <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml">everybody can see the results</a>. The history of the method is in the <a href="https://github.com/MaxiBahrami/black-hole/tree/main/explorer#how-a-crash-is-measured">project notes</a>.</p>
+
+<h2>11. Questions for a reviewer</h2>
+<ol>
+<li>Is a noise spectrum from only 13 pieces of 4 seconds good enough at these signal strengths? How much does its own uncertainty widen the intervals?</li>
+<li>Is it right to stop at 0.15 c³/GM, or does that lose too much of the ringdown for the heaviest events?</li>
+<li>Is the prior for the spin along the orbit the right match for the published prior, when the model has no tilted spins?</li>
+<li>Are the Jacobian of the curved step and the averaging over the phase correct?</li>
+<li>Which test would you want to see before you trusted a number from this page?</li>
+</ol>
+<p>Please write in the <a href="https://github.com/MaxiBahrami/black-hole/issues">project’s list of issues</a>.</p>
+
+<h2>Sources</h2>
+<ul class="small">
+<li>Catalogues: GWTC-2.1, <a href="https://arxiv.org/abs/2108.01045">arXiv:2108.01045</a>. GWTC-3, <a href="https://arxiv.org/abs/2111.03606">arXiv:2111.03606</a>. GW190814, <a href="https://arxiv.org/abs/2006.12611">arXiv:2006.12611</a>.</li>
+<li>Glitch in GW200129: <a href="https://arxiv.org/abs/2206.11932">arXiv:2206.11932</a>.</li>
+<li>Wave model: S. Husa and others, <a href="https://arxiv.org/abs/1508.07006">arXiv:1508.07006</a>. S. Khan and others, <a href="https://arxiv.org/abs/1508.07253">arXiv:1508.07253</a>.</li>
+<li>Relative binning: B. Zackay and others, <a href="https://arxiv.org/abs/1806.08792">arXiv:1806.08792</a>.</li>
+<li>Sampling: C. ter Braak, <a href="https://doi.org/10.1007/s11222-006-8769-1">Statistics and Computing 16, 239 (2006)</a>.</li>
+<li>Data: <a href="https://gwosc.org">gwosc.org</a>, LIGO, Virgo and KAGRA, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA.</li>
+</ul>
+</section>
+</main>
+<script src="data/atlas.js"></script><script src="atlas.js"></script><script src="data/results.js"></script><script src="method.js"></script>
+<script>if ("serviceWorker" in navigator && (location.protocol === "https:" || new URLSearchParams(location.search).has("offline"))) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));</script>
+</body>
+</html>

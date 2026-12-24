@@ -337,6 +337,7 @@
 "Link copied. Your result is in it, so others can check it.":
   "Lien copié. Ton résultat est dedans, les autres peuvent donc le vérifier.",
 
+"The whole method, for experts (in English)": "Toute la méthode, pour les experts (en anglais)",
 /* index.html */
 "Home page":
   "Page d'accueil",

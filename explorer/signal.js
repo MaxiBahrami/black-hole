@@ -14,9 +14,13 @@ const band = (f, low, high) => ramp(f, low * .85, low * 1.1) * (1 - ramp(f, high
 /* one detector: the recording x, its tones, and how loud the noise is at every tone */
 G.detector = text => { let x; if (typeof text === "string") { const s = atob(text), b = new Uint8Array(s.length); for (let i = 0; i < b.length; i++) b[i] = s.charCodeAt(i); x = Float64Array.from(new Float32Array(b.buffer)); } else x = text;
   const n = 4 * RATE, segs = [], win = new Float64Array(n); let power = 0; for (let i = 0; i < n; i++) { win[i] = .5 - .5 * Math.cos(2 * PI * i / n); power += Math.pow(win[i], 2); }
-  for (let s = 0; s + n <= N; s += n / 2) { const re = new Float64Array(n), im = new Float64Array(n); let mean = 0; for (let i = 0; i < n; i++) mean += x[s + i] / n; for (let i = 0; i < n; i++) re[i] = (x[s + i] - mean) * win[i]; G.fft(re, im); segs.push(Float64Array.from({ length: n / 2 + 1 }, (_, i) => (Math.pow(re[i], 2) + Math.pow(im[i], 2)) * 2 / RATE / power)); }
-  // the middle value of all pieces, so the crash itself does not count as noise
-  const mid = Float64Array.from({ length: n / 2 + 1 }, (_, i) => { const v = segs.map(s => s[i]).sort((a, b) => a - b); return v[v.length >> 1] / Math.LN2; });
+  // the noise in pieces of 4 seconds. The two pieces with the crash (always between 14 and 16 seconds) don't count: otherwise the crash looks 5% weaker, because its own loud tones pass for noise
+  for (let s = 0; s + n <= N; s += n / 2) { if (s < 16 * RATE && s + n > 14 * RATE) continue; const re = new Float64Array(n), im = new Float64Array(n); let mean = 0; for (let i = 0; i < n; i++) mean += x[s + i] / n; for (let i = 0; i < n; i++) re[i] = (x[s + i] - mean) * win[i]; G.fft(re, im); segs.push(Float64Array.from({ length: n / 2 + 1 }, (_, i) => (Math.pow(re[i], 2) + Math.pow(im[i], 2)) * 2 / RATE / power)); }
+  // the middle value of the 13 other pieces, so a short disturbance hardly counts. The middle of random loudness is smaller than its mean: for an odd number of pieces by 1 - 1/2 + 1/3 - ... + 1/pieces (for very many this is ln 2)
+  let small = 0; for (let i = 1; i <= segs.length; i++) small += (i % 2 ? 1 : -1) / i;
+  const rough = Float64Array.from({ length: n / 2 + 1 }, (_, i) => { const v = segs.map(s => s[i]).sort((a, b) => a - b); return v[v.length >> 1] / small; });
+  /* 13 pieces give a jagged line, and jagged noise makes the measurement 27% too sure of itself. Real noise is smooth, except for a few sharp tones. So take the mean of all neighbours within 2 Hz, but leave the sharp tones (3 times louder than the middle of their neighbours) as they are, and out of the mean */
+  const mid = rough.map((v, i) => { const a = rough.slice(Math.max(0, i - 8), i + 9), top = 3 * a.slice().sort()[a.length >> 1]; if (v > top) return v; let sum = 0, count = 0; for (const u of a) if (u <= top) { sum += u; count++; } return sum / count; });
   const noise = new Float64Array(HALF + 1); for (let i = 0; i <= HALF; i++) { const u = i * n / N, k = Math.min(Math.floor(u), n / 2 - 1); noise[i] = mid[k] + (mid[k + 1] - mid[k]) * (u - k); }
   const re = Float64Array.from(x, (v, i) => v * ramp(Math.min(i, N - 1 - i), 0, RATE)), im = new Float64Array(N); G.fft(re, im);
   return { x, re, im, noise }; };

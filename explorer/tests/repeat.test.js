@@ -12,6 +12,6 @@ ok("another value for a mass is found, although the code is right", twist(o => o
 { const z = { ...a, got: { ...a.got, chi: [0, 0, 0], d: [1e-9, 0, 2e-9] } }; ok("no spin and tiny numbers survive", way(z) && way(z).got.chi.join() === "0,0,0" && R.compare(way(z), z).answer === "same"); }
 // the method: these codes are the same in every browser and on every computer. When they change, other numbers come out: raise METHOD in repeat.js, add a line to the table in README.md, and put the new codes here
 require("../data/gw190814.js"); const E = GW190814, D3 = Z.SITES.map((k, site) => Object.assign(Z.deaf(G.detector(E[k]), Z.DEAF.GW190814[k]), { site })), Q3 = Z.start(D3, { seed: 1, from: { mc: 6.42, q: .12, s1: 0, s2: 0, near: E.gps - E.start }, warm: 100, steps: 200, limit: { mc: [4, 200], d: Z.FAR } }); while (Q3.more(500));
-const now = [a.code, R.result(Q3.out), R.result([[Object.values(Z.search(Ds, { low: 28, high: 34 }))]])].join(" "), KNOWN = { 3: "8934ec4e70bcc214 3fd71d55c1d2bf9a d9546bffa2e0968f" };
+const now = [a.code, R.result(Q3.out), R.result([[Object.values(Z.search(Ds, { low: 28, high: 34 }))]])].join(" "), KNOWN = { 4: "1204ef533f8690c1 bc47ad653ea21cee 30bab51396d85bf0" };
 ok("the method did not change without a new version", KNOWN[R.METHOD] === now, "version " + R.METHOD + ", codes " + now); ok("the README has this version", fs.readFileSync(at("README.md"), "utf8").includes(`\n| ${R.METHOD} | `));
 console.log(failed ? `\n${failed} failed` : "\nall repeat checks passed"); process.exitCode = failed ? 1 : 0;
