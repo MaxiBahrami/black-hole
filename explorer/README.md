@@ -129,6 +129,7 @@ For every pixel, a ray of light is followed backwards from your eye through curv
 | `words.js`, `explain.js` | the word list: 36 hard words, each explained in one sentence, with the three languages side by side. Corrections are welcome |
 | `tours.js`, `tour.js` | the guided tours: the words, and the guide that moves you |
 | `exact.js` | sines, logarithms and powers with the same digits in every browser |
+| `method.html`, `method.js` | the method for experts, with our results beside the published ones (`data/results.js`, made by `tools/results.js`) |
 | `repeat.js` | a measurement as a link: versions, codes and the comparison |
 | `measure.js`, `app9.js` | measuring a crash from its recording, with error bars (Bayes). See "How a crash is measured" |
 | `atlas.js`, `app8.js`, `data/atlas.js` | the atlas: every crash of the official list GWTC with all values, 90% error bars and limits. `tools/atlas.js` makes the data file, and says how to update it |
@@ -184,6 +185,7 @@ node tests/measure.test.js
 node tests/crashes.test.js
 node tests/repeat.test.js
 node tests/exact.test.js
+node tests/method.test.js
 ```
 
 ```bash
@@ -232,23 +234,24 @@ The tests compare the code with results that are known exactly: light circles, l
 
 ## How a crash is measured
 
-`measure.js` does in the browser what LIGO's own programs do on big computers, with a simpler wave.
+`measure.js` does in the browser what LIGO's own programs do on big computers, with a simpler wave. The whole method, for experts: [method.html](https://maxibahrami.github.io/black-hole/explorer/method.html).
 
 1. **Search.** Waves of many chirp masses, for similar and for very unequal pairs, slide along the recordings (matched filter), close to the moment on the official list. The loudest match is the first guess. No published value is used.
 2. **What we believe before we look (prior).** Component masses as they arrive on Earth: uniform. Spins along the orbit: what spins of any size (up to 0.99) in any direction give. Direction and tilt: the same everywhere. Distance: even in comoving volume and time at the source, Planck 2015. LIGO starts in the same way.
-3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds, 20 Hz and up (Livingston 30 Hz and up for GW190814, because of storms, [as LIGO did](https://arxiv.org/abs/2006.12611)). Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. For the five real crashes it differs from the exact sum by less than 0.1 in ln L. For weak invented crashes about 1 of 200 walkers was off by more than 0.3.
+3. **How well a wave fits (likelihood).** Gaussian noise, its loudness measured from the same 32 seconds without the crash, 20 Hz and up (Livingston 30 Hz and up for GW190814, because of storms, [as LIGO did](https://arxiv.org/abs/2006.12611)). Ten numbers per wave: two masses, two spins, distance, tilt, turn, two for the direction, and the time. The phase is averaged out exactly. Relative binning ([Zackay and others](https://arxiv.org/abs/1806.08792)) makes one wave cost about 20 millionths of a second. For the five real crashes it differs from the exact sum by less than 0.1 in ln L. For weak invented crashes about 1 of 200 walkers was off by more than 0.3.
 4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. One kind of step follows the curve where mass ratio and spin make up for each other, because walkers got stuck there. The page compares the teams (Gelman and Rubin's R).
 5. **The result.** The middle value and the range that holds 90 of 100 walkers, in the same units as the official list.
 
-**Are the error bars honest?** We hid 720 invented crashes in noise as loud as in the real detectors and measured them all. Then we counted how often the truth was inside the 90% error bar. It should be 90 of 100, and chance alone gives ± 1.9.
+**Are the error bars honest?** We hid 800 invented crashes in noise as loud as in the real detectors, measured the noise and the crash each time, and counted how often the truth was inside the 90% error bar. It should be 90 of 100, and chance alone gives ± 1.5.
 
 | Invented crashes | Heavier mass | Lighter mass | Both | Chirp mass | Spin | Distance | Tilt | Direction |
 |---|---|---|---|---|---|---|---|---|
-| 240 heavy (Hanford, Livingston) | 91 | 93 | 91 | 92 | 90 | 93 | 93 | 88 |
-| 240 light (with Virgo) | 93 | 92 | 92 | 93 | 90 | 93 | 89 | 91 |
-| 240 other light ones (with Virgo) | 93 | 94 | 93 | 93 | 93 | 95 | 92 | 95 |
+| 400 heavy (Hanford, Livingston) | 91 | 90 | 92 | 93 | 92 | 93 | 91 | 90 |
+| 400 light (with Virgo) | 90 | 90 | 91 | 92 | 89 | 91 | 92 | 93 |
 
-So the bars are right, or a little too long. We also check that the truth is spread evenly from one end of the walkers to the other. In the first group of light crashes the chirp mass failed this check (p = 0.005). That is why we measured the second group, and there it passed (p = 0.16). Among 24 checks, one such failure happens by chance about 1 time in 7. The noise in this test is perfectly regular. Real noise is not, and this test does not cover that. The invented crashes use the same wave formula as the measurement, so it does not test the formula either. You can repeat it with `node tests/honest-check.js`.
+So the bars are right. The truth is also spread evenly from one end of the walkers to the other: the lowest of 16 p-values is 0.06. This is the third run. The first one failed and showed that the crash was counted as noise. The second one passed, but with a small shift that led to a smoother noise curve. Each run used new crashes.
+
+The noise in this test is perfectly regular. Real noise is not, and this test does not cover that. The invented crashes use the same wave formula as the measurement, so it does not test the formula either. GitHub's computers run the test after every change of the method, and [everybody can see the results](https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml).
 
 **Repeat a result.** After a measurement, *Copy link* gives a link with everything somebody else needs: the crash, the detectors, the settings, the start number, the version of the method, a code for the recording and the result itself. Whoever opens it presses *Measure* and sees one of three answers:
 
@@ -265,10 +268,11 @@ The code finds differences. It does not protect against a person who invents a l
 | 1 | 23 December 2026 | First version, GW150914 only |
 | 2 | 24 December 2026 | Five crashes, Virgo, a wider search, a new kind of step, longer warm-up |
 | 3 | 24 December 2026 | The same digits in every browser (`exact.js`). Results move only as much as with another start number |
+| 4 | 24 December 2026 | The noise is measured better: without the pieces that contain the crash, with the right factor for the middle of 13 pieces, and smoothed over neighbouring tones. Before, heavy crashes looked up to 6% too weak, and the error bars could be too short |
 
 The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
-**Five crashes.** GW150914 (two detectors) and GW190412, GW190521, GW190814 and GW200129_065458 (three detectors, with Virgo). For all five, every official value lies inside our error bars. For GW190814 our bars for the masses are about five times as long as the official ones, because the higher tones we leave out say much about very unequal pairs. Without them our distance is also a quarter too large (287 instead of 230 Mpc), and that makes the chirp mass 1.5% too small. In GW200129_065458 a disturbance hit Livingston during the crash. The official result removed it first ([more about it](https://arxiv.org/abs/2206.11932)), our recording still contains it.
+**Five crashes.** GW150914 (two detectors) and GW190412, GW190521, GW190814 and GW200129_065458 (three detectors, with Virgo). For all five, every official value lies inside our error bars. For GW190814 our bars for the masses are about four times as long as the official ones, because the higher tones we leave out say much about very unequal pairs. Without them our distance is also a fifth too large (276 instead of 230 Mpc), and that makes the chirp mass 1% too small. In GW200129_065458 a disturbance hit Livingston during the crash. The official result removed it first ([more about it](https://arxiv.org/abs/2206.11932)), our recording still contains it.
 
 ## What is simplified
 

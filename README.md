@@ -9,6 +9,7 @@
 | A bit longer | [Find the real crash from 2015](https://maxibahrami.github.io/black-hole/explorer/signal.html) in the noise |
 | A whole lesson | [Worksheets and answers](https://maxibahrami.github.io/black-hole/explorer/teachers.html) for 45 minutes |
 | Measure it yourself | [Five crashes from the real recordings, with error bars](https://maxibahrami.github.io/black-hole/explorer/measure.html), next to the official result. Your link lets others repeat it, digit by digit |
+| Check the method | [The whole method for experts](https://maxibahrami.github.io/black-hole/explorer/method.html), with our results beside the published ones. If you are a physicist: please review it |
 | Real data | [The atlas of all 492 measured crashes](https://maxibahrami.github.io/black-hole/explorer/atlas.html), with error bars, plots and a download |
 | A question of your own | [Do your own research](https://maxibahrami.github.io/black-hole/explorer/lab.html), and send it to a friend |
 
