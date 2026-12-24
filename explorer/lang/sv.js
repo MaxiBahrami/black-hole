@@ -212,8 +212,8 @@
   "Mät",
 "What is simplified":
   "Vad som är förenklat",
-"The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has four tones: the main one and three higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.":
-  "Bruset mäts bara ur de här 32 sekunderna. Spinnen pekar längs banan. Vågen har fyra toner: huvudtonen och tre högre toner. LIGO provar också lutande spinn och flera formler, så små skillnader är normala.",
+"The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has three tones: the main one and two higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.":
+  "Bruset mäts bara ur de här 32 sekunderna. Spinnen pekar längs banan. Vågen har tre toner: huvudtonen och två högre toner. LIGO provar också lutande spinn och flera formler, så små skillnader är normala.",
 "Before looking, every pair of masses and every direction in the sky counts as equally likely.":
   "Innan vi tittar räknas alla par av massor och alla riktningar på himlen som lika troliga.",
 "Take the wave away":
