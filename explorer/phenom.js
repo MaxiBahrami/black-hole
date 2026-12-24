@@ -42,9 +42,9 @@ BH.phenom = ({ m1, m2, s1, s2 }) => {
   const p50 = 5 / 9 * (772.9 / 8.4 - 13 * eta) * PI, p6 = 11583.231236531 / 4.69421568 - 640 / 3 * PI * PI - 684.8 / 2.1 * (.5772156649015329 + Math.log(4)) + eta * (-15737.765635 / 3.048192 + 225.5 / 1.2 * PI * PI) + e2 * 76.055 / 1.728 - e3 * 127.825 / 1.296 + PI * both(x => 1490 / 3 + x * 260);
   const p7 = PI * (770.96675 / 2.54016 + 378.515 / 1.512 * eta - 740.45 / 7.56 * e2) + both(x => -17097.8035 / 4.8384 + eta * 28764.25 / 6.72 + e2 * 47.35 / 1.44 + x * (-7189.233785 / 1.524096 + eta * 458.555 / 3.024 - e2 * 534.5 / 7.2));
   const early = f => { const v = Math.cbrt(PI * f), l = Math.log(v); return (Math.pow(v, -5) + p2 * Math.pow(v, -3) + p3 * Math.pow(v, -2) + p4 / v + (3 * (p50 + p5)) * l + p50 + p5 + (p6 - 684.8 / 2.1 * l) * v + p7 * v * v) * 3 / (128 * eta) - PI / 4 + (c[7] * f + .75 * c[8] * Math.pow(f, 4 / 3) + .6 * c[9] * Math.pow(f, 5 / 3) + .5 * c[10] * f * f) / eta; };
-  const middle = f => (c[11] * f + c[12] * Math.log(f) - c[13] * Math.pow(f, -3) / 3) / eta, last = f => (c[14] * f - c[15] / f + 4 / 3 * c[16] * Math.pow(f, .75) + c[17] * Math.atan((f - c[18] * fr) / fd)) / eta;
-  const slope = (g, f) => (g(f * 1.0001) - g(f * .9999)) / (f * .0002), f1 = .018, f2 = fr / 2, k1 = slope(early, f1) - slope(middle, f1), k0 = early(f1) - middle(f1) - k1 * f1, mid = f => middle(f) + k1 * f + k0, l1 = slope(mid, f2) - slope(last, f2), l0 = mid(f2) - last(f2) - l1 * f2;
-  const raw = f => f < f1 ? early(f) : f < f2 ? mid(f) : last(f) + l1 * f + l0;
+  const middle = f => (c[11] * f + c[12] * Math.log(f) - c[13] * Math.pow(f, -3) / 3) / eta, end = (R, T) => f => (c[14] * f - c[15] / f + 4 / 3 * c[16] * Math.pow(f, .75) + c[17] * R * Math.atan((f - c[18] * fr) / (R * fd * T))) / eta;   // R and T: for a higher tone, how much higher and shorter it rings (tones.js)
+  const slope = (g, f) => (g(f * 1.0001) - g(f * .9999)) / (f * .0002), f1 = .018, f2 = fr / 2, k1 = slope(early, f1) - slope(middle, f1), k0 = early(f1) - middle(f1) - k1 * f1, mid = f => middle(f) + k1 * f + k0;
+  const bent = (R, T) => { const last = end(R, T), l1 = slope(mid, f2) - slope(last, f2), l0 = mid(f2) - last(f2) - l1 * f2; return f => f < f1 ? early(f) : f < f2 ? mid(f) : last(f) + l1 * f + l0; }, raw = bent(1, 1);
   // how loud each tone is
   const q = [1, 0, (-969 + 1804 * eta) * Math.pow(PI, 2 / 3) / 672, (s1 * (81 * (1 + d) - 44 * eta) + s2 * (81 - 81 * d - 44 * eta)) * PI / 48,
     (-27312085 - 10287648 * s2 * s2 * (1 - d) - 10287648 * s1 * s1 * (1 + d) + 24 * (-1975055 + 857304 * s1 * s1 - 994896 * s1 * s2 + 857304 * s2 * s2) * eta + 35371056 * e2) * Math.pow(PI, 4 / 3) / 8.128512e6,
@@ -57,7 +57,7 @@ BH.phenom = ({ m1, m2, s1, s2 }) => {
   for (let i = 0; i < 5; i++) { let p = i; for (let r = i; r < 5; r++) if (Math.abs(rows[r][i]) > Math.abs(rows[p][i])) p = r; [rows[i], rows[p]] = [rows[p], rows[i]]; for (let r = 0; r < 5; r++) if (r !== i) { const z = rows[r][i] / rows[i][i]; for (let n = i; n < 6; n++) rows[r][n] -= z * rows[i][n]; } }
   const k = rows.map((r, i) => r[5] / r[i]), between = f => { const x = f / top; return k[0] + x * (k[1] + x * (k[2] + x * (k[3] + x * k[4]))); };
   const size = f => f > .2 ? 0 : PI * Math.sqrt(2 * eta / 3) * Math.pow(PI * f, -7 / 6) * (f < g1 ? quiet(f) : f < top ? between(f) : loud(f)), t0 = slope(raw, top);
-  return { eta, spin, lost, tone, damp: 1 / (2 * PI * fd), top, size, phase: f => raw(f) - t0 * f }; };   // wave = size * exp(-i phase); the loudest moment is close to time 0
+  return { eta, spin, lost, tone, damp: 1 / (2 * PI * fd), top, size, bent, t0, phase: f => raw(f) - t0 * f }; };   // wave = size * exp(-i phase); the loudest moment is close to time 0
 
 /* fast Fourier transform, in place. back = true: the other way (not divided by n) */
 const turns = {};

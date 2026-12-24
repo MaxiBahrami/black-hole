@@ -1,0 +1,39 @@
+"""Asks LIGO's own program LALSuite for the higher tones, so that our wave can be compared with it. It runs on GitHub's computers: .github/workflows/referee.yml
+   pip install lalsuite;  python referee.py > referee.json;  node referee.test.js referee.json"""
+import json, sys, numpy as np, lal, lalsimulation as sim
+SUN, MPC, TONES = lal.MSUN_SI, 1e6 * lal.PC_SI, [(2, 2), (3, 3), (4, 4), (2, 1)]
+note = lambda *a: print(*a, file=sys.stderr)
+def tones():
+    """each tone of IMRPhenomHM alone: its size and its phase at 40 places"""
+    out = []
+    for q, s1, s2 in [(1.0, .3, -.2), (.9, 0, 0), (.7, .3, .1), (.5, -.4, .5), (.3, .2, 0), (.25, .6, -.3), (.15, -.5, 0), (.11, 0, 0), (.08, .7, .2)]:
+        M = 60.; m1, m2 = M / (1 + q), M * q / (1 + q); sec = M * lal.MTSUN_SI; x = np.geomspace(.004, .2, 40); fs = lal.CreateREAL8Sequence(40); fs.data = x / sec
+        h = sim.SimIMRPhenomHMGethlmModes(fs, m1 * SUN, m2 * SUN, 0., 0., s1, 0., 0., s2, 0., 0., 20., None); one = {}
+        for l, m in TONES:
+            y = sim.SphHarmFrequencySeriesGetMode(h, l, m).data.data; one["%d,%d" % (l, m)] = {"re": y.real.tolist(), "im": y.imag.tolist()}
+        out.append({"q": q, "s1": s1, "s2": s2, "f": x.tolist(), "tones": one})
+    return out
+def params(both):
+    p = lal.CreateDict(); a = sim.SimInspiralCreateModeArray()
+    for l, m in TONES:
+        sim.SimInspiralModeArrayActivateMode(a, l, m)
+        if both: sim.SimInspiralModeArrayActivateMode(a, l, -m)
+    sim.SimInspiralWaveformParamsInsertModeArray(p, a); return p
+def whole():
+    """all tones together, from three programs: what a detector would feel for the two directions of stretching"""
+    out = []
+    for q, s1, s2, M, tilt in [(.25, .1, 0, 60., 1.0), (.5, .3, -.2, 70., .8), (.12, 0, 0, 40., 1.2), (.25, 0, 0, 60., 2.2)]:
+        m1, m2 = M / (1 + q), M * q / (1 + q); one = {"q": q, "s1": s1, "s2": s2, "M": M, "tilt": tilt, "df": .125, "from": 160, "waves": {}}
+        for name, both in (("IMRPhenomHM", False), ("IMRPhenomXHM", True), ("SEOBNRv4HM", False)):
+            for ref in ((20., 60.) if name == "IMRPhenomHM" else (20.,)):
+                try:
+                    a = (m1 * SUN, m2 * SUN, 0., 0., s1, 0., 0., s2, 400 * MPC, tilt, 0., 0., 0., 0., .125, 20. if name[0] == "I" else 14., 1024., ref)
+                    kind = sim.GetApproximantFromString(name)
+                    p, c = sim.SimInspiralChooseFDWaveform(*a, params(both), kind) if name[0] == "I" else sim.SimInspiralFD(*a, None, kind)
+                    # their time zero does not matter: the comparison looks for the best time
+                    n = slice(160, 4096); one["waves"][name + (" ref 60" if ref == 60 else "")] = {"pr": (p.data.data[n].real * 1e21).tolist(), "pi": (p.data.data[n].imag * 1e21).tolist(), "cr": (c.data.data[n].real * 1e21).tolist(), "ci": (c.data.data[n].imag * 1e21).tolist()}
+                    note(name, q, "ok", p.f0, p.deltaF, len(p.data.data))
+                except Exception as e: note(name, q, "failed:", e)
+        out.append(one)
+    return out
+print(json.dumps({"program": "lalsimulation " + sim.__version__, "tones": tones(), "whole": whole()}))
