@@ -302,6 +302,8 @@
   "L'une des collisions les plus lourdes. Son onde est si grave qu'on n'entend que les derniers instants.",
 "The lighter object has only 2.6 Suns. Nobody knows if it is a black hole or a neutron star. Storms disturbed Livingston, so its lowest tones do not count.":
   "L'objet le plus léger n'a que 2,6 masses solaires. Personne ne sait si c'est un trou noir ou une étoile à neutrons. Des orages ont perturbé Livingston, donc ses tons les plus graves ne comptent pas.",
+"The clearest crash in the whole list, on 14 January 2025. Two almost equal holes, and a signal three times as strong as in 2015.":
+  "La collision la plus nette de toute la liste, le 14 janvier 2025. Deux trous presque égaux, et un signal trois fois plus fort qu'en 2015.",
 "A loud crash. Livingston was disturbed at the same time, and scientists still discuss what that does to the result.":
   "Une collision forte. Livingston était perturbé au même moment, et les scientifiques discutent encore de l'effet sur le résultat.",
 "All detectors":

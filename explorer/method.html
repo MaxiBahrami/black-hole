@@ -107,22 +107,23 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 <p>This is the third run. The first one failed for heavy crashes and showed that the crash was counted as noise. The second one passed, but light crashes were slightly shifted, and that led to the smoothing of the noise curve. Each run used new crashes. With the short walk of 2000 steps, the four teams had not fully agreed (R above 1.05) for 10 of the 400 light crashes. They are included in the table, and in such a case the measuring page tells you to let the walkers walk longer.</p>
 <p>What this test cannot show: errors of the wave model, because the invented crashes use the same one, and the effect of real noise, which is neither perfectly Gaussian nor stationary.</p>
 
-<h2>8. Five real crashes, beside the published values</h2>
+<h2>8. Six real crashes, beside the published values</h2>
 <figure><div class="key"><span><i></i>This lab</span><span class="off"><i></i>Published (GWTC)</span></div><div id="panels"></div><figcaption>Median and 90% interval. Masses and distance on a logarithmic scale. Masses are those at the source.</figcaption></figure>
 <div class="wide"><table id="numbers"><caption>First line: this lab. Second line: published. Walks of <span id="steps"></span> steps, start number <span id="seed"></span>, largest R <span id="agree"></span>.</caption><thead><tr><th>Event</th><th>m₁, Suns</th><th>m₂, Suns</th><th>Chirp mass, Suns</th><th>χ<sub>eff</sub></th><th>Distance, Mpc</th><th>Signal to noise</th></tr></thead><tbody></tbody></table></div>
 <p id="inside"></p>
-<p>That is a weak test: a wide interval contains the published value easily. The differences say more. Our signal-to-noise ratios are 1 to 8% lower than the published ones. Likely reasons are the simpler wave model and a noise spectrum from much less data.</p>
+<p>That is a weak test: a wide interval contains the published value easily. The differences say more. For the first five events our signal-to-noise ratios are 1 to 8% lower than the published ones, and for GW250114 half a percent higher. Likely reasons are the simpler wave model and a noise spectrum from much less data.</p>
 <ul>
 <li><b>GW190814:</b> our intervals for the masses are about four times as long as the published ones, and our median distance is a fifth larger. For very unequal masses the higher tones carry much of the information, and our model has none.</li>
 <li><b>GW190521:</b> our intervals are shorter than the published ones. Only the last few cycles are audible, and a model without tilted spins cannot show the full uncertainty. Our intervals are probably too confident here.</li>
 <li><b>GW200129_065458:</b> a glitch overlapped the signal in Livingston. The published analysis used data with the glitch subtracted. Ours still contain it, so our result can be wrong in a way the interval does not show.</li>
+<li><b>GW250114:</b> the strongest signal in the catalogue, and the hardest test. When our wave is subtracted, both recordings are as quiet as at ordinary moments. Our interval for m₁ is more than twice as long as the published one, and our median for m₂ (30.7) lies just below the published interval (30.8 to 33.2). We measured eight invented crashes with the published masses and spin, our own wave and the noise of that day. They gave the same picture: a true m₂ of 32.3 came out as 29.9 to 31.5, with intervals as long as here. So this is what the main tone alone can say about two almost equal masses, and not a sign of an error in the data. The published analysis probably does better because of its higher tones, but we have not tested that.</li>
 </ul>
 
 <h2>9. Differences from the published analysis</h2>
-<div class="wide"><table><thead><tr><th></th><th>This lab</th><th>GWTC-2.1 and GWTC-3</th></tr></thead><tbody>
-<tr><th>Wave model</th><td>IMRPhenomD: spins along the orbit, main tone</td><td>IMRPhenomXPHM and SEOBNRv4PHM: tilted spins and higher tones, both combined. For GW190412, GW190521 and GW190814 see the catalogue: some use only the first</td></tr>
+<div class="wide"><table><thead><tr><th></th><th>This lab</th><th>GWTC-2.1, GWTC-3 and GWTC-5.0</th></tr></thead><tbody>
+<tr><th>Wave model</th><td>IMRPhenomD: spins along the orbit, main tone</td><td>IMRPhenomXPHM and SEOBNRv4PHM: tilted spins and higher tones, both combined. For GW190412, GW190521 and GW190814 see the catalogue: some use only the first. For GW250114: IMRPhenomXPHM-SpinTaylor, the values the catalogue prefers</td></tr>
 <tr><th>Mass, spin and distance priors</th><td>Uniform in redshifted component masses and spin sizes, uniform in comoving volume and source time</td><td>The same form and the same cosmology</td></tr>
-<tr><th>Noise spectrum</th><td>Median of 13 pieces from the 32 s around the event</td><td>Modelled from the data with BayesWave (as described in GWTC-2.1)</td></tr>
+<tr><th>Noise spectrum</th><td>Median of 13 pieces from the 32 s around the event</td><td>Modelled from the data with BayesWave (as described in GWTC-2.1; for GWTC-5.0 see its own papers)</td></tr>
 <tr><th>Calibration errors</th><td>Ignored</td><td>Included as extra parameters and averaged out</td></tr>
 <tr><th>Lowest frequency</th><td>20 Hz</td><td>20 Hz, higher for some events</td></tr>
 <tr><th>Glitches</th><td>Not removed</td><td>Subtracted or avoided where needed</td></tr>
@@ -130,7 +131,7 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 </tbody></table></div>
 
 <h2>10. Repeat it</h2>
-<p>Every result has a code, and “Copy link” on the measuring page puts the settings, the method version and the result into a link. All mathematical functions are our own, built from + − × ÷ and square roots, because browsers round sines and logarithms differently. For five events, the engines of Chrome, Node and Safari gave identical results to the last bit. Firefox has not been tested.</p>
+<p>Every result has a code, and “Copy link” on the measuring page puts the settings, the method version and the result into a link. All mathematical functions are our own, built from + − × ÷ and square roots, because browsers round sines and logarithms differently. For six events, the engines of Chrome, Node and Safari gave identical results to the last bit. Firefox has not been tested.</p>
 <p>The table above: <code>node tools/results.js</code>. The test of the error bars: <code>node tests/honest-check.js</code>. GitHub’s computers run it after every change of the method, and <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml">everybody can see the results</a>. The history of the method is in the <a href="https://github.com/MaxiBahrami/black-hole/tree/main/explorer#how-a-crash-is-measured">project notes</a>.</p>
 
 <h2>11. Questions for a reviewer</h2>
@@ -145,7 +146,7 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 
 <h2>Sources</h2>
 <ul class="small">
-<li>Catalogues: GWTC-2.1, <a href="https://arxiv.org/abs/2108.01045">arXiv:2108.01045</a>. GWTC-3, <a href="https://arxiv.org/abs/2111.03606">arXiv:2111.03606</a>. GW190814, <a href="https://arxiv.org/abs/2006.12611">arXiv:2006.12611</a>.</li>
+<li>Catalogues: GWTC-2.1, <a href="https://arxiv.org/abs/2108.01045">arXiv:2108.01045</a>. GWTC-3, <a href="https://arxiv.org/abs/2111.03606">arXiv:2111.03606</a>. GWTC-5.0, <a href="https://arxiv.org/abs/2605.27223">arXiv:2605.27223</a>. GW190814, <a href="https://arxiv.org/abs/2006.12611">arXiv:2006.12611</a>. GW250114, <a href="https://arxiv.org/abs/2509.08054">arXiv:2509.08054</a>.</li>
 <li>Glitch in GW200129: <a href="https://arxiv.org/abs/2206.11932">arXiv:2206.11932</a>.</li>
 <li>Wave model: S. Husa and others, <a href="https://arxiv.org/abs/1508.07006">arXiv:1508.07006</a>. S. Khan and others, <a href="https://arxiv.org/abs/1508.07253">arXiv:1508.07253</a>.</li>
 <li>Relative binning: B. Zackay and others, <a href="https://arxiv.org/abs/1806.08792">arXiv:1806.08792</a>.</li>

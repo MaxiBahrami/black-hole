@@ -302,6 +302,8 @@
   "En av de tyngsta krockarna. Vågen är så låg att bara de sista ögonblicken hörs.",
 "The lighter object has only 2.6 Suns. Nobody knows if it is a black hole or a neutron star. Storms disturbed Livingston, so its lowest tones do not count.":
   "Det lättare objektet har bara 2,6 solmassor. Ingen vet om det är ett svart hål eller en neutronstjärna. Oväder störde Livingston, så dess lägsta toner räknas inte.",
+"The clearest crash in the whole list, on 14 January 2025. Two almost equal holes, and a signal three times as strong as in 2015.":
+  "Den tydligaste krocken i hela listan, den 14 januari 2025. Två nästan lika tunga hål, och en signal som är tre gånger så stark som 2015.",
 "A loud crash. Livingston was disturbed at the same time, and scientists still discuss what that does to the result.":
   "En stark krock. Livingston stördes samtidigt, och forskare diskuterar fortfarande vad det gör med resultatet.",
 "All detectors":

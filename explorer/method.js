@@ -1,4 +1,4 @@
-/* The method page: our five results beside the published ones, as a picture and as a table. The numbers come from data/results.js (tools/results.js) and data/atlas.js, never by hand. */
+/* The method page: our six results beside the published ones, as a picture and as a table. The numbers come from data/results.js (tools/results.js) and data/atlas.js, never by hand. */
 (function () {
 "use strict";
 const W = window.RESULTS, LIST = BH.atlas.LIST, $ = q => document.querySelector(q), OURS = "#a8500a", THEIRS = "#2a6fc9", DIGITS = { m1: 1, m2: 1, mc: 1, chi: 2, d: 0 }, minus = s => String(s).replace("-", "−");
@@ -19,7 +19,7 @@ for (const [k, title, a, b, marks, log] of PANELS) { const h = TOP + events.leng
 const cell = (e, k) => { const td = document.createElement("td"); (k === "snr" ? e.snr : [say(e.ours[k], Math.max(DIGITS[k], e.theirs[k][3])), say(e.theirs[k], e.theirs[k][3])]).forEach(t => { const s = document.createElement("span"); s.className = "pm"; s.textContent = t; td.append(s); }); return td; };
 $("#numbers tbody").append(...events.map(e => { const r = document.createElement("tr"), th = document.createElement("th"); th.scope = "row"; th.textContent = e.short; r.append(th, ...["m1", "m2", "mc", "chi", "d", "snr"].map(k => cell(e, k))); return r; }));
 const out = events.flatMap(e => Object.keys(e.ours).filter(k => e.theirs[k][0] < e.ours[k][1] || e.theirs[k][0] > e.ours[k][2]).map(k => `${e.short} (${k})`)), all = events.length * Object.keys(events[0].ours).length;
-$("#inside").textContent = out.length ? `${all - out.length} of ${all} published medians lie inside our 90% intervals. Outside: ${out.join(", ")}.` : `All ${all} published medians (eight quantities for each of the five events) lie inside our 90% intervals.`;
+$("#inside").textContent = out.length ? `${all - out.length} of ${all} published medians lie inside our 90% intervals. Outside: ${out.join(", ")}.` : `All ${all} published medians (eight quantities for each of the six events) lie inside our 90% intervals.`;
 $("#version").textContent = W.method; $("#steps").textContent = W.steps.toLocaleString("en"); $("#seed").textContent = W.seed; $("#agree").textContent = Math.max(...events.map(e => e.agree)).toFixed(3);
 $("#print").onclick = () => print();
 })();
