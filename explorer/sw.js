@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-0e0697eb3d58", FILES = {
+const VERSION = "black-hole-a338aa342fcc", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -39,19 +39,19 @@ const VERSION = "black-hole-0e0697eb3d58", FILES = {
  "licences/michroma-OFL.txt": "33c39ce59a45",
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
- "measure.html": "4448f55bff03",
- "measure.js": "473bd79d6f33",
+ "measure.html": "ff9255d46b42",
+ "measure.js": "32fe312015a2",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
  "method.html": "b2026852819a",
  "method.js": "dfe251dd2222",
- "phenom.js": "e2bc46fc8d25",
+ "phenom.js": "b66b40ac2f93",
  "photo.html": "d1173c1ceb32",
  "photo.js": "ba1361444504",
  "physics.js": "b4cc139abe8f",
  "render.js": "49aa74e77378",
  "render2.js": "59fdf48c3e6e",
- "repeat.js": "8529934c849f",
+ "repeat.js": "13cf8783bc38",
  "signal.html": "6e4a43173599",
  "signal.js": "199914dc10f3",
  "speed.js": "b2742f587b96",
@@ -60,7 +60,7 @@ const VERSION = "black-hole-0e0697eb3d58", FILES = {
  "sun.js": "0eda14aa8f50",
  "tasks.js": "b2cfb6f89b5c",
  "teachers.html": "efe9e5403679",
- "tones.js": "32bce91f6101",
+ "tones.js": "6efc69a892ba",
  "tour.js": "28cc3dd7c97a",
  "tours.js": "93d6ae4acf5e",
  "words.js": "ae2e15a134f6"

@@ -27,22 +27,29 @@ const TABLE = [
   [-0.02989487384493607, 1.4022106448583738, -0.07356049468633846, 0.8337006542278661, 0.2240008282397391, -0.055202870001177226, 0.5667186343606578, 0.7186931973380503, -0.015507437354325743, 0.15750322779277187, 0.21076815715176228], // a4
   [0.9974408278363099, -0.007884449714907203, -0.059046901195591035, 1.3958712396764088, -4.516631601676276, -0.05585343136869692, 1.7516580039343603, -5.990208965347804, -0.017945336522161195, 0.5965097794825992, -2.0608879367971804], // a5
 ];
+/* how the last hole rings, its tone and its fading, for the main tone and three higher ones. Fits by L. London and E. Fauchon-Jones (arXiv:1810.03550): a sum of size * exp(i turn) * kappa^n, with n = 0, 1, 2 ... */
+const RING = { "2,2": [[1, 0], [1.557847, 2.903124], [1.95097051, 5.92097], [2.09971716, 2.760585], [1.4109466, 5.91434], [.41063923, 2.795235]],
+  "2,1": [[.589113, .043525], [.18896353, 2.289868], [1.15012965, 5.810057], [6.04585476, 2.741967], [11.12627777, 5.84413], [9.34711461, 2.669372], [3.03838318, 5.791518]],
+  "3,3": [[1.5, 0], [2.095657, 2.964973], [2.46964352, 5.996734], [2.66552551, 2.817591], [1.75836443, 5.932693], [.49905688, 2.781658]],
+  "4,4": [[2, 0], [2.658908, 3.002787], [2.97825567, 6.050955], [3.2184235, 2.877514], [2.12764967, 5.989669], [.60338186, 2.830031]] };
+const PARTS = Object.fromEntries(Object.entries(RING).map(([k, l]) => [k, l.map(([a, g]) => [a * Math.cos(g), a * Math.sin(g)])]));
+const ring = BH.ring = (l, m, spin) => { const u = Math.pow(Math.log(2 - spin) / Math.log(3), 1 / (2 + l - m)); let x = 0, y = 0; const P = PARTS[l + "," + m]; for (let i = P.length - 1; i >= 0; i--) { x = x * u + P[i][0]; y = y * u + P[i][1]; } return [x, y]; };
 BH.phenom = ({ m1, m2, s1, s2 }) => {
   const m = m1 + m2, a = m1 / m, b = m2 / m, eta = Math.min(a * b, .25), e2 = eta * eta, e3 = e2 * eta, d = Math.sqrt(Math.max(1 - 4 * eta, 0));
   const chi = (s1 + s2) / 2 * (1 - 76 * eta / 113) + d * (s1 - s2) / 2 - 1;
   const c = TABLE.map(t => t[0] + t[1] * eta + chi * (t[2] + t[3] * eta + t[4] * e2) + Math.pow(chi, 2) * (t[5] + t[6] * eta + t[7] * e2) + Math.pow(chi, 3) * (t[8] + t[9] * eta + t[10] * e2));
-  // the last hole, and its ringing (Berti and others 2006)
+  // the last hole, and its ringing 
   const S = a * a * s1 + b * b * s2, sh = S / (a * a + b * b);
   const spin = eta * (3.4641016151377544 - 4.399247300629289 * eta + 9.397292189321194 * e2 - 13.180949901606242 * e3 + S * ((1 / eta - .0850917821418767 - 5.837029316602263 * eta) + (.1014665242971878 - 2.0967746996832157 * eta) * S + (-1.3546806617824356 + 4.108962025369336 * eta) * S * S + (-.8676969352555539 + 2.064046835273906 * eta) * Math.pow(S, 3)));
   const lost = (.055974469826360077 * eta + .5809510763115132 * e2 - .9606726679372312 * e3 + 3.352411249771192 * e2 * e2) * (1 + (-.0030302335878845507 - 2.0066110851351073 * eta + 7.7050567802399215 * e2) * sh) / (1 + (-.6714403054720589 - 1.4756929437702908 * eta + 7.304676214885011 * e2) * sh);
-  const j = Math.min(Math.abs(spin), .99), tone = (spin < 0 ? .2951 + .0785 * Math.pow(1 - j, 1.17) : 1.5251 - 1.1568 * Math.pow(1 - j, .1292)) / (1 - lost), Q = .7 + 1.4187 * Math.pow(1 - j, -.499), fr = tone / (2 * PI), fd = fr / (2 * Q);
+  const [w, y] = ring(2, 2, spin), tone = w / (1 - lost), fr = tone / (2 * PI), fd = y / (2 * PI) / (1 - lost);
   // when each tone arrives
   const both = g => a * g(a) * s1 + b * g(b) * s2, p5 = both(x => -(1391.5 / 8.4 - x * (1 - x) * 10 / 3 + x * (1276 / 8.1 + x * (1 - x) * 170 / 9)));
   const p2 = 5 * (74.3 / 8.4 + 11 * eta) / 9, p3 = -16 * PI + both(x => 25 + 38 / 3 * x), p4 = 5 * (3058.673 / 7.056 + 5429 / 7 * eta + 617 * e2) / 72 + (247 - 721) / 4.8 * eta * s1 * s2 + (-720 + 1 + 240 - 7) / 9.6 * (a * a * s1 * s1 + b * b * s2 * s2);
   const p50 = 5 / 9 * (772.9 / 8.4 - 13 * eta) * PI, p6 = 11583.231236531 / 4.69421568 - 640 / 3 * PI * PI - 684.8 / 2.1 * (.5772156649015329 + Math.log(4)) + eta * (-15737.765635 / 3.048192 + 225.5 / 1.2 * PI * PI) + e2 * 76.055 / 1.728 - e3 * 127.825 / 1.296 + PI * both(x => 1490 / 3 + x * 260);
   const p7 = PI * (770.96675 / 2.54016 + 378.515 / 1.512 * eta - 740.45 / 7.56 * e2) + both(x => -17097.8035 / 4.8384 + eta * 28764.25 / 6.72 + e2 * 47.35 / 1.44 + x * (-7189.233785 / 1.524096 + eta * 458.555 / 3.024 - e2 * 534.5 / 7.2));
-  const early = f => { const v = Math.cbrt(PI * f), l = Math.log(v); return (Math.pow(v, -5) + p2 * Math.pow(v, -3) + p3 * Math.pow(v, -2) + p4 / v + (3 * (p50 + p5)) * l + p50 + p5 + (p6 - 684.8 / 2.1 * l) * v + p7 * v * v) * 3 / (128 * eta) - PI / 4 + (c[7] * f + .75 * c[8] * Math.pow(f, 4 / 3) + .6 * c[9] * Math.pow(f, 5 / 3) + .5 * c[10] * f * f) / eta; };
-  const middle = f => (c[11] * f + c[12] * Math.log(f) - c[13] * Math.pow(f, -3) / 3) / eta, end = (R, T) => f => (c[14] * f - c[15] / f + 4 / 3 * c[16] * Math.pow(f, .75) + c[17] * R * Math.atan((f - c[18] * fr) / (R * fd * T))) / eta;   // R and T: for a higher tone, how much higher and shorter it rings (tones.js)
+  const root = Math.cbrt(PI), early = f => { const u = Math.cbrt(f), v = root * u, l = Math.log(v), i = 1 / v, i2 = i * i; return ((i2 + p2) * i2 * i + p3 * i2 + p4 * i + (3 * (p50 + p5)) * l + p50 + p5 + (p6 - 684.8 / 2.1 * l) * v + p7 * v * v) * 3 / (128 * eta) - PI / 4 + (c[7] + .75 * c[8] * u + .6 * c[9] * u * u + .5 * c[10] * f) * f / eta; };
+  const middle = f => (c[11] * f + c[12] * Math.log(f) - c[13] / (3 * f * f * f)) / eta, end = (R, T) => f => (c[14] * f - c[15] / f + 4 / 3 * c[16] * Math.sqrt(f * Math.sqrt(f)) + c[17] * R * Math.atan((f - c[18] * fr) / (R * fd * T))) / eta;   // R and T: for a higher tone, how much higher and shorter it rings (tones.js)
   const slope = (g, f) => (g(f * 1.0001) - g(f * .9999)) / (f * .0002), f1 = .018, f2 = fr / 2, k1 = slope(early, f1) - slope(middle, f1), k0 = early(f1) - middle(f1) - k1 * f1, mid = f => middle(f) + k1 * f + k0;
   const bent = (R, T) => { const last = end(R, T), l1 = slope(mid, f2) - slope(last, f2), l0 = mid(f2) - last(f2) - l1 * f2; return f => f < f1 ? early(f) : f < f2 ? mid(f) : last(f) + l1 * f + l0; }, raw = bent(1, 1);
   // how loud each tone is
@@ -51,12 +58,12 @@ BH.phenom = ({ m1, m2, s1, s2 }) => {
     Math.pow(PI, 5 / 3) * (s2 * (-285197 * (d - 1) + 4 * (-91902 + 1579 * d) * eta - 35632 * e2) + s1 * (285197 * (1 + d) - 4 * (91902 + 1579 * d) * eta - 35632 * e2) + 42840 * (4 * eta - 1) * PI) / 32256,
     -PI * PI * (-336 * (-3248849057 + 2943675504 * s1 * s1 - 3339284256 * s1 * s2 + 2943675504 * s2 * s2) * e2 - 324322727232 * e3 - 7 * (-177520268561 + 107414046432 * s2 * s2 * (1 - d) + 107414046432 * s1 * s1 * (1 + d) + 11087290368 * (s1 + s2 + s1 * d - s2 * d) * PI) + 12 * eta * (-545384828789 - 176491177632 * s1 * s2 + 202603761360 * s2 * s2 + 77616 * s1 * s1 * (2610335 + 995766 * d) - 77287373856 * s2 * s2 * d + 5841690624 * (s1 + s2) * PI + 21384760320 * PI * PI)) / 6.0085960704e10,
     c[0], c[1], c[2]];
-  const quiet = f => { let s = 0; const u = Math.cbrt(f); for (let i = 9; i >= 0; i--) s = s * u + q[i]; return s; }, w = fd * c[6], loud = f => Math.exp(-(f - fr) * c[5] / w) * w * c[4] / (Math.pow(f - fr, 2) + w * w);
-  const top = Math.abs(c[5] >= 1 ? fr - w / c[5] : fr + w * (Math.sqrt(1 - Math.pow(c[5], 2)) - 1) / c[5]), g1 = .014, g2 = (g1 + top) / 2;   // a curve of 4th degree joins the two
+  const quiet = (f, u = Math.cbrt(f)) => { let s = 0; for (let i = 9; i >= 0; i--) s = s * u + q[i]; return s; }, wide = fd * c[6], loud = f => Math.exp(-(f - fr) * c[5] / wide) * wide * c[4] / (Math.pow(f - fr, 2) + wide * wide);
+  const top = Math.abs(c[5] >= 1 ? fr - wide / c[5] : fr + wide * (Math.sqrt(1 - Math.pow(c[5], 2)) - 1) / c[5]), g1 = .014, g2 = (g1 + top) / 2;   // a curve of 4th degree joins the two
   const rows = [[g1, 0, quiet(g1)], [g2, 0, c[3]], [top, 0, loud(top)], [g1, 1, slope(quiet, g1)], [top, 1, slope(loud, top)]].map(([f, k, v]) => [...[0, 1, 2, 3, 4].map(n => { const x = f / top; return k ? n * Math.pow(x, Math.max(n - 1, 0)) / top : Math.pow(x, n); }), v]);
   for (let i = 0; i < 5; i++) { let p = i; for (let r = i; r < 5; r++) if (Math.abs(rows[r][i]) > Math.abs(rows[p][i])) p = r; [rows[i], rows[p]] = [rows[p], rows[i]]; for (let r = 0; r < 5; r++) if (r !== i) { const z = rows[r][i] / rows[i][i]; for (let n = i; n < 6; n++) rows[r][n] -= z * rows[i][n]; } }
   const k = rows.map((r, i) => r[5] / r[i]), between = f => { const x = f / top; return k[0] + x * (k[1] + x * (k[2] + x * (k[3] + x * k[4]))); };
-  const size = f => f > .2 ? 0 : PI * Math.sqrt(2 * eta / 3) * Math.pow(PI * f, -7 / 6) * (f < g1 ? quiet(f) : f < top ? between(f) : loud(f)), t0 = slope(raw, top);
+  const big = PI * Math.sqrt(2 * eta / 3) * Math.pow(PI, -7 / 6), size = f => { if (f > .2) return 0; const u = Math.cbrt(f); return big / (f * Math.sqrt(u)) * (f < g1 ? quiet(f, u) : f < top ? between(f) : loud(f)); }, t0 = slope(raw, top);
   return { eta, spin, lost, tone, damp: 1 / (2 * PI * fd), top, size, bent, t0, phase: f => raw(f) - t0 * f }; };   // wave = size * exp(-i phase); the loudest moment is close to time 0
 
 /* fast Fourier transform, in place. back = true: the other way (not divided by n) */

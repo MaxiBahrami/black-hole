@@ -3,7 +3,7 @@ name: Is our wave right?
 on:
   push:
     branches-ignore: [main]
-    paths: [explorer/tones.js, explorer/phenom.js, explorer/exact.js, explorer/tests/referee.py, explorer/tests/referee.test.js, .github/workflows/referee.yml]
+    paths: [explorer/tones.js, explorer/phenom.js, explorer/exact.js, explorer/measure.js, explorer/tests/referee.py, explorer/tests/referee.test.js, .github/workflows/referee.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,11 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install lalsuite==8.0.2
       - run: python explorer/tests/referee.py > referee.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: referee, path: referee.json }
       - run: node explorer/tests/referee.test.js referee.json

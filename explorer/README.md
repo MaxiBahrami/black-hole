@@ -269,6 +269,7 @@ The code finds differences. It does not protect against a person who invents a l
 | 2 | 24 December 2026 | Five crashes, Virgo, a wider search, a new kind of step, longer warm-up |
 | 3 | 24 December 2026 | The same digits in every browser (`exact.js`). Results move only as much as with another start number |
 | 4 | 24 December 2026 | The noise is measured better: without the pieces that contain the crash, with the right factor for the middle of 13 pieces, and smoothed over neighbouring tones. Before, heavy crashes looked up to 6% too weak, and the error bars could be too short |
+| 5 | 25 December 2026 | Three higher tones besides the main one (`tones.js`, IMRPhenomHM), and a more exact fit for how the last hole rings |
 
 The wave formula is IMRPhenomD: spins along the orbit, main tone only. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
