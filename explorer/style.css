@@ -112,6 +112,7 @@ header a:hover{background:var(--lift)}
   .two #right{top:96px;width:122px;max-height:calc(56% - 212px)}.two #left{max-height:34%}#wave{left:8px;right:8px;bottom:calc(34% + 84px);padding:4px 6px}#wave canvas{height:84px}.two #say{top:auto;bottom:calc(34% + 190px);right:140px;font-size:14px}}
 /* the page with the real recording */
 .hint a{color:var(--hot)}
+#longer{margin:10px 0 12px}
 .stack{display:flex;flex-direction:column;gap:12px}
 .data #charts{position:fixed;left:362px;right:16px;top:64px;bottom:106px;display:flex;flex-direction:column;gap:12px}
 .data figure{flex:1;min-height:0;display:flex;flex-direction:column;padding:10px 12px}

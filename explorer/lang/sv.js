@@ -270,6 +270,10 @@
   "Officiellt",
 "Four separate teams of walkers agree with each other.":
   "Fyra skilda lag av vandrare är överens med varandra.",
+"The four teams of walkers do not agree, even after the long walk. Do not trust these error bars yet. Try another start number.":
+  "De fyra lagen av vandrare är inte överens, inte ens efter den långa vandringen. Lita inte på felstaplarna än. Prova ett annat startnummer.",
+"Walk longer":
+  "Vandra längre",
 "The four teams of walkers do not agree yet. Let them walk longer.":
   "De fyra lagen av vandrare är inte överens än. Låt dem vandra längre.",
 "The official value is outside our error bar for: {0}.":

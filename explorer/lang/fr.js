@@ -270,6 +270,10 @@
   "Officiel",
 "Four separate teams of walkers agree with each other.":
   "Quatre équipes de marcheurs séparées sont d'accord entre elles.",
+"The four teams of walkers do not agree, even after the long walk. Do not trust these error bars yet. Try another start number.":
+  "Les quatre équipes ne sont pas d'accord, même après la longue marche. Ne te fie pas encore à ces barres d'erreur. Essaie un autre numéro de départ.",
+"Walk longer":
+  "Marcher plus longtemps",
 "The four teams of walkers do not agree yet. Let them walk longer.":
   "Les quatre équipes ne sont pas encore d'accord. Laisse-les marcher plus longtemps.",
 "The official value is outside our error bar for: {0}.":

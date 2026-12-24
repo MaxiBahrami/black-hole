@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-5c11f3416d37", FILES = {
+const VERSION = "black-hole-84a381953dea", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -9,7 +9,7 @@ const VERSION = "black-hole-5c11f3416d37", FILES = {
  "app6.js": "b108a9b14857",
  "app7.js": "16d245a3d361",
  "app8.js": "4c68efb2a354",
- "app9.js": "ff7a725e2fad",
+ "app9.js": "90ce416e385c",
  "atlas.html": "1aa8926d9e34",
  "atlas.js": "ed207efc1852",
  "class.js": "8fb4c79af6ed",
@@ -32,14 +32,14 @@ const VERSION = "black-hole-5c11f3416d37", FILES = {
  "index.html": "7f762780dd5d",
  "lab.html": "62d16cde5d0f",
  "lab.js": "286c54790d0d",
- "lang/fr.js": "5ad5fb84d910",
- "lang/sv.js": "35aa0b17feb6",
+ "lang/fr.js": "e23e1a372db5",
+ "lang/sv.js": "660ffc224539",
  "lang.js": "d783f08e43e3",
  "licences/instrument-sans-OFL.txt": "9e27a72ed30e",
  "licences/michroma-OFL.txt": "33c39ce59a45",
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
- "measure.html": "b84fb8647e21",
+ "measure.html": "927b933fea22",
  "measure.js": "473bd79d6f33",
  "merge.js": "14de1d40b810",
  "merger.html": "c32af000a32d",
@@ -55,7 +55,7 @@ const VERSION = "black-hole-5c11f3416d37", FILES = {
  "signal.html": "2e31097b4f14",
  "signal.js": "199914dc10f3",
  "speed.js": "b2742f587b96",
- "style.css": "c55f196b1e55",
+ "style.css": "cb6742280540",
  "sun.html": "cf3724321a2e",
  "sun.js": "0eda14aa8f50",
  "tasks.js": "b2cfb6f89b5c",
