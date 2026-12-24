@@ -39,7 +39,7 @@ def whole():
 def strong():
     """the strongest crash, GW250114, with its official masses: how loud do three programs make each tone, and what does the whole wave look like?"""
     out = []
-    for m1, m2, s, z, tilt in [(33.76, 32.26, -.03, .09, .5), (33.76, 32.26, -.03, .09, .8)]:
+    for m1, m2, s, z, tilt in [(33.76, 32.26, -.03, .09, .5), (33.76, 32.26, -.03, .09, .8), (36., 24., .1, .09, .8), (40., 14., 0., .09, .8)]:
         one = {"m1": m1, "m2": m2, "s": s, "z": z, "tilt": tilt, "waves": {}, "alone": {}}
         for name in ("IMRPhenomHM", "IMRPhenomXHM", "SEOBNRv4HM"):
             fd = name[0] == "I"; kind = sim.GetApproximantFromString(name)
@@ -53,7 +53,7 @@ def strong():
                     d = lal.CreateDict(); a = sim.SimInspiralCreateModeArray(); sim.SimInspiralModeArrayActivateMode(a, l, m)
                     if name == "IMRPhenomXHM": sim.SimInspiralModeArrayActivateMode(a, l, -m)
                     sim.SimInspiralWaveformParamsInsertModeArray(d, a); p, c = get(.125, d)
-                    one["alone"].setdefault(name, {})["%d,%d" % (l, m)] = [float("%.6g" % v) for v in np.abs(p.data.data[160:8001]) * 1e21]
+                    one["alone"].setdefault(name, {})["%d,%d" % (l, m)] = {k: [float("%.6g" % v) for v in x[160:8001:4] * 1e21] for k, x in (("re", p.data.data.real), ("im", p.data.data.imag))}   # every 0.5 Hz from 20 Hz
                 note("strong", name, tilt, "ok", p.f0, p.deltaF)
             except Exception as e: note("strong", name, "failed:", e)
         out.append(one)
