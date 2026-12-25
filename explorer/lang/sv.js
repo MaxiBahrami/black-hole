@@ -212,8 +212,8 @@
   "Mät",
 "What is simplified":
   "Vad som är förenklat",
-"The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has three tones: the main one and two higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.":
-  "Bruset mäts bara ur de här 32 sekunderna. Spinnen pekar längs banan. Vågen har tre toner: huvudtonen och två högre toner. LIGO provar också lutande spinn och flera formler, så små skillnader är normala.",
+"The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has four tones: the main one and three higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.":
+  "Bruset mäts bara ur de här 32 sekunderna. Spinnen pekar längs banan. Vågen har fyra toner: huvudtonen och tre högre toner. LIGO provar också lutande spinn och flera formler, så små skillnader är normala.",
 "Before looking, every pair of masses and every direction in the sky counts as equally likely.":
   "Innan vi tittar räknas alla par av massor och alla riktningar på himlen som lika troliga.",
 "Take the wave away":
@@ -292,8 +292,8 @@
   "Sparat: vågorna som passar, en per rad.",
 "160 walkers try one wave after the other on the real recording. They stay longest where the wave fits best.":
   "160 vandrare provar den ena vågen efter den andra på den riktiga inspelningen. De stannar längst där vågen passar bäst.",
-"The higher tones help most with very unequal pairs. For the strongest crash, GW250114, our formula is not exact enough: our middle distance is probably too large.":
-  "De högre tonerna hjälper mest när hålen är mycket olika. För den starkaste krocken, GW250114, är vår formel inte tillräckligt exakt: vårt mittvärde för avståndet är troligen för stort.",
+"The higher tones help most with very unequal pairs and with strong crashes. For the strongest one, GW250114, our values are now very close to the official ones.":
+  "De högre tonerna hjälper mest när hålen är mycket olika och när krocken är stark. För den starkaste, GW250114, ligger våra värden nu mycket nära de officiella.",
 "The first crash ever heard, on 14 September 2015.":
   "Den första krocken som någonsin hörts, den 14 september 2015.",
 "A very unequal pair: one hole is about three times as heavy as the other.":
