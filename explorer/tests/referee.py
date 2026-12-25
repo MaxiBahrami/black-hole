@@ -4,13 +4,15 @@ import json, sys, numpy as np, lal, lalsimulation as sim
 SUN, MPC, TONES = lal.MSUN_SI, 1e6 * lal.PC_SI, [(2, 2), (3, 3), (4, 4), (2, 1)]
 note = lambda *a: print(*a, file=sys.stderr)
 def tones():
-    """each tone of IMRPhenomHM alone: its size and its phase at 40 places"""
-    out = []
-    for q, s1, s2 in [(1.0, .3, -.2), (.9, 0, 0), (.7, .3, .1), (.5, -.4, .5), (.3, .2, 0), (.25, .6, -.3), (.15, -.5, 0), (.11, 0, 0), (.08, .7, .2)]:
-        M = 60.; m1, m2 = M / (1 + q), M * q / (1 + q); sec = M * lal.MTSUN_SI; x = np.geomspace(.004, .2, 40); fs = lal.CreateREAL8Sequence(40); fs.data = x / sec
-        h = sim.SimIMRPhenomHMGethlmModes(fs, m1 * SUN, m2 * SUN, 0., 0., s1, 0., 0., s2, 0., 0., 20., None); one = {}
+    """each tone of IMRPhenomXHM alone, for 400 crashes with chance masses and spins: its size and its phase at 40 places"""
+    out = []; r = np.random.default_rng(1)
+    some = [(1.0, .3, -.2), (1.0, .4, .4), (.999, 0, 0), (.9, 0, 0), (.5, -.4, .5), (.11, 0, 0), (.05, .7, .2), (.8, .98, .98), (.3, -.98, -.98), (.12, .97, -.9)]
+    for q, s1, s2 in some + [(float(np.exp(-3 * a)), float(b), float(c)) for a, b, c in zip(r.random(390), r.uniform(-.99, .99, 390), r.uniform(-.99, .99, 390))]:
+        M = 60.; m1, m2 = M / (1 + q), M * q / (1 + q); sec = M * lal.MTSUN_SI; x = np.geomspace(.004, .2, 40); fs = lal.CreateREAL8Sequence(40); fs.data = x / sec; one = {}
         for l, m in TONES:
-            y = sim.SphHarmFrequencySeriesGetMode(h, l, m).data.data; one["%d,%d" % (l, m)] = {"re": y.real.tolist(), "im": y.imag.tolist()}
+            if m == 2: h = sim.SimIMRPhenomXASFrequencySequence(fs, m1 * SUN, m2 * SUN, s1, s2, 1e6 * lal.PC_SI, 0., 20., lal.CreateDict())
+            else: h = sim.SimIMRPhenomXHMFrequencySequenceOneMode(fs, m1 * SUN, m2 * SUN, s1, s2, l, m, 1e6 * lal.PC_SI, 0., 20., lal.CreateDict())
+            y = h.data.data / (M * lal.MRSUN_SI * sec / (1e6 * lal.PC_SI)); one["%d,%d" % (l, m)] = {"size": np.abs(y).tolist(), "phase": np.angle(y).tolist()}
         out.append({"q": q, "s1": s1, "s2": s2, "f": x.tolist(), "tones": one})
     return out
 def params(both):

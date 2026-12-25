@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-5ad51b23ef7f", FILES = {
+const VERSION = "black-hole-c4d0d114113b", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -17,7 +17,7 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "data/atlas.js": "124c5c691e4b",
  "data/crashes.js": "a7b05f00685b",
  "data/gw150914.js": "2ce7a1c3835d",
- "data/results.js": "4691b7d912ba",
+ "data/results.js": "1c529fedb126",
  "data/star.js": "bff2332fe073",
  "draw.js": "fc69c313c1ef",
  "exact.js": "410a9be0c872",
@@ -39,8 +39,8 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "licences/michroma-OFL.txt": "33c39ce59a45",
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
- "measure.html": "4dbdc8c5adb6",
- "measure.js": "4b0a3bb44d82",
+ "measure.html": "793ea50f8a57",
+ "measure.js": "03b65f94db3a",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
  "method.html": "146403033244",
@@ -51,7 +51,7 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "physics.js": "b4cc139abe8f",
  "render.js": "49aa74e77378",
  "render2.js": "59fdf48c3e6e",
- "repeat.js": "13cf8783bc38",
+ "repeat.js": "b4bf4fb58c0d",
  "signal.html": "6e4a43173599",
  "signal.js": "199914dc10f3",
  "speed.js": "b2742f587b96",
@@ -60,10 +60,10 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "sun.js": "0eda14aa8f50",
  "tasks.js": "b2cfb6f89b5c",
  "teachers.html": "efe9e5403679",
- "tones.js": "6efc69a892ba",
  "tour.js": "28cc3dd7c97a",
  "tours.js": "93d6ae4acf5e",
- "words.js": "ae2e15a134f6"
+ "words.js": "ae2e15a134f6",
+ "xhm.js": "179723af5cee"
 };
 const short = async b => [...new Uint8Array(await crypto.subtle.digest("SHA-256", b))].map(v => v.toString(16).padStart(2, "0")).join("").slice(0, 12);
 // Take every file fresh and check it, so that old and new files never get mixed

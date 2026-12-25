@@ -1,0 +1,5 @@
+/* Does the short formula (explorer/xhm.js) give the same as the complete translation? 1500 invented crashes, 4 tones, 20 places each.   XHM_RAW=... XHM_SRC=... node check.js */
+globalThis.BH = {}; require("../../explorer/xhm.js"); const X = require("./full.js"); let r = 5, size = 0, phase = 0; const u = () => (r = r * 16807 % 2147483647) / 2147483647;
+for (let i = 0; i < 1500; i++) { const q = Math.exp(-3.5 * u()), a = [60 / (1 + q), 60 * q / (1 + q), 1.98 * u() - .99, 1.98 * u() - .99], O = X(...a, .01 / (60 * 4.925490947641266978e-6), 0), N = BH.tones({ m1: a[0], m2: a[1], s1: a[2], s2: a[3] });
+  for (const n of N.list) { const t = O.tone(n.l, n.m); for (let k = 0; k < 20; k++) { const x = .004 * Math.pow(70, u()); size = Math.max(size, Math.abs(Math.abs(n.size(x)) / Math.abs(t.size(x) / O.W.amp0) - 1)); phase = Math.max(phase, Math.abs(n.phase(x) + t.phase(x))); } } }
+const good = size < 1e-6 && phase < 1e-8; console.log(`${good ? "ok  " : "FAIL"} largest difference: size ${size.toExponential(1)}, phase ${phase.toExponential(1)}`); process.exitCode = good ? 0 : 1;
