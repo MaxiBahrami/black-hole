@@ -212,8 +212,8 @@
   "Mesurer",
 "What is simplified":
   "Ce qui est simplifié",
-"The noise is measured from these 32 seconds only. The spins point along the orbit, and the wave is only its main tone. LIGO also tries tilted spins, more tones and several formulas, so small differences are normal.":
-  "Le bruit est mesuré sur ces 32 secondes seulement. Les rotations suivent l'orbite, et l'onde n'a que son ton principal. LIGO essaie aussi des rotations inclinées, plus de tons et plusieurs formules : de petites différences sont donc normales.",
+"The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has three tones: the main one and two higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.":
+  "Le bruit est mesuré sur ces 32 secondes seulement. Les rotations suivent l'orbite. L'onde a trois tons : le ton principal et deux tons plus aigus. LIGO essaie aussi des rotations inclinées et plusieurs formules : de petites différences sont donc normales.",
 "Before looking, every pair of masses and every direction in the sky counts as equally likely.":
   "Avant de regarder, toutes les paires de masses et toutes les directions du ciel comptent comme également probables.",
 "Take the wave away":
@@ -292,8 +292,8 @@
   "Enregistré : les ondes qui correspondent, une par ligne.",
 "160 walkers try one wave after the other on the real recording. They stay longest where the wave fits best.":
   "160 marcheurs essaient une onde après l'autre sur le vrai enregistrement. Ils restent le plus longtemps là où l'onde correspond le mieux.",
-"For very unequal pairs our error bars are longer than the official ones, because our simple wave leaves out the higher tones. They would make the error bars shorter.":
-  "Pour les paires très inégales, nos barres d'erreur sont plus longues que les officielles, car notre onde simple laisse de côté les tons plus aigus. Ils raccourciraient les barres d'erreur.",
+"The higher tones help most with very unequal pairs. For the strongest crash, GW250114, our formula is not exact enough: our middle distance is probably too large.":
+  "Les tons plus aigus aident surtout quand les trous sont très inégaux. Pour la collision la plus forte, GW250114, notre formule n'est pas assez exacte : notre distance médiane est probablement trop grande.",
 "The first crash ever heard, on 14 September 2015.":
   "La première collision jamais entendue, le 14 septembre 2015.",
 "A very unequal pair: one hole is about three times as heavy as the other.":

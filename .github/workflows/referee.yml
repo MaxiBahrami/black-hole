@@ -1,0 +1,28 @@
+# Compares our wave with higher tones (explorer/tones.js) with LIGO's own program LALSuite, after every change of the wave
+name: Is our wave right?
+on:
+  push:
+    branches-ignore: [main]
+    paths: [explorer/tones.js, explorer/phenom.js, explorer/exact.js, explorer/measure.js, explorer/tests/referee.py, explorer/tests/referee.test.js, explorer/tests/other-waves.js, .github/workflows/referee.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install lalsuite==8.0.2
+      - run: python explorer/tests/referee.py > referee.json
+      - uses: actions/upload-artifact@v7
+        with: { name: referee, path: referee.json }
+      - run: node explorer/tests/referee.test.js referee.json
+      - name: What do we find when another program invents the crash? With our three tones, and with the tone (4,4) that we leave out
+        run: |
+          pids=()
+          for m in IMRPhenomXHM SEOBNRv4HM; do for w in three four; do node explorer/tests/other-waves.js referee.json $m $w > $m-$w.txt & pids+=($!); done; done
+          bad=0; for p in "${pids[@]}"; do wait "$p" || bad=1; done
+          cat ./*-three.txt ./*-four.txt; exit $bad

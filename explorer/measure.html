@@ -41,8 +41,8 @@ if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = f
   <div class="row"><button id="go" class="main">Measure</button></div>
   <p id="stage" role="status"></p><progress id="how" max="1" value="0" aria-label="Progress" hidden></progress>
   <details class="fold" open><summary>What is simplified</summary><div>
-  <p class="plain">The noise is measured from these 32 seconds only. The spins point along the orbit, and the wave is only its main tone. LIGO also tries tilted spins, more tones and several formulas, so small differences are normal.</p>
-  <p class="plain">For very unequal pairs our error bars are longer than the official ones, because our simple wave leaves out the higher tones. They would make the error bars shorter.</p>
+  <p class="plain">The noise is measured from these 32 seconds only. The spins point along the orbit. The wave has three tones: the main one and two higher ones. LIGO also tries tilted spins and several formulas, so small differences are normal.</p>
+  <p class="plain">The higher tones help most with very unequal pairs. For the strongest crash, GW250114, our formula is not exact enough: our middle distance is probably too large.</p>
   <p class="plain">Before looking, every pair of masses and every direction in the sky counts as equally likely.</p>
   <p class="plain"><a href="method.html">The whole method, for experts (in English)</a></p>
   </div></details>
@@ -57,6 +57,6 @@ if (navigator.serviceWorker && navigator.serviceWorker.controller) { let old = f
 <p id="credit">Data: <a href="https://gwosc.org">LIGO, Virgo and KAGRA</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 <p id="note" role="status"></p>
 <div id="fail" hidden></div>
-<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="words.js"></script><script src="explain.js"></script><script src="draw.js"></script><script src="physics.js"></script><script src="exact.js"></script><script src="phenom.js"></script><script src="merge.js"></script><script src="signal.js"></script><script src="measure.js"></script><script src="repeat.js"></script><script src="data/atlas.js"></script><script src="atlas.js"></script><script src="app9.js"></script>
+<script src="lang/sv.js"></script><script src="lang/fr.js"></script><script src="lang.js"></script><script src="words.js"></script><script src="explain.js"></script><script src="draw.js"></script><script src="physics.js"></script><script src="exact.js"></script><script src="phenom.js"></script><script src="tones.js"></script><script src="merge.js"></script><script src="signal.js"></script><script src="measure.js"></script><script src="repeat.js"></script><script src="data/atlas.js"></script><script src="atlas.js"></script><script src="app9.js"></script>
 </body>
 </html>
