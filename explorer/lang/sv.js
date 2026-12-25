@@ -292,8 +292,8 @@
   "Sparat: vågorna som passar, en per rad.",
 "160 walkers try one wave after the other on the real recording. They stay longest where the wave fits best.":
   "160 vandrare provar den ena vågen efter den andra på den riktiga inspelningen. De stannar längst där vågen passar bäst.",
-"For very unequal pairs our error bars are longer than the official ones, because our simple wave leaves out the higher tones. They would make the error bars shorter.":
-  "För mycket olika par är våra felstaplar längre än de officiella, för vår enkla våg utelämnar de högre tonerna. De skulle göra felstaplarna kortare.",
+"The higher tones help most with very unequal pairs. For the strongest crash, GW250114, our formula is not exact enough: our middle distance is probably too large.":
+  "De högre tonerna hjälper mest när hålen är mycket olika. För den starkaste krocken, GW250114, är vår formel inte tillräckligt exakt: vårt mittvärde för avståndet är troligen för stort.",
 "The first crash ever heard, on 14 September 2015.":
   "Den första krocken som någonsin hörts, den 14 september 2015.",
 "A very unequal pair: one hole is about three times as heavy as the other.":
