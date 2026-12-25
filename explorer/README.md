@@ -185,6 +185,7 @@ Measuring a crash (exact sum, LIGO's result, repeatable). The second one takes m
 node tests/measure.test.js
 node tests/crashes.test.js
 node tests/repeat.test.js
+node tests/shortcut.test.js
 node tests/exact.test.js
 node tests/method.test.js
 ```
@@ -274,12 +275,13 @@ The code finds differences. It does not protect against a person who invents a l
 | 4 | 24 December 2026 | The noise is measured better: without the pieces that contain the crash, with the right factor for the middle of 13 pieces, and smoothed over neighbouring tones. Before, heavy crashes looked up to 6% too weak, and the error bars could be too short |
 | 5 | 25 December 2026 | Two higher tones besides the main one (`tones.js`, IMRPhenomHM), and a more exact fit for how the last hole rings |
 | 6 | 25 December 2026 | A better wave formula, IMRPhenomXHM with four tones (`xhm.js`). The distance of GW250114 is no longer too large. And a whole team of walkers can no longer get stuck on a wrong answer |
+| 7 | 25 December 2026 | A mistake repaired that only very heavy crashes had (chirp mass above 45 Suns on Earth). Our quick comparison of two waves was not exact enough when they were very different. GW231123 moved by up to a fifth of its error bar, GW190521 and GW231028 hardly at all, all others not at all. A new test (`tests/shortcut.test.js`) compares with a sum over every tone |
 
 The wave formula is IMRPhenomXHM with four tones and spins along the orbit. The official values also use tilted spins and more tones, so differences of a fraction of the error bar are normal.
 
 **Six crashes.** GW150914 and GW250114_082203 (two detectors) and GW190412, GW190521, GW190814 and GW200129_065458 (three detectors, with Virgo). For all six, every official value lies inside our error bars. For GW190814 the higher tones help most: with the main tone alone our distance was a fifth too large (276 Mpc), now it is 236, beside the official 230. Our bars for its two masses are still more than twice as long as the official ones. For GW190412, GW190521 and GW200129_065458 our bars for the masses are only 50 to 75% as long as the official ones: without tilted spins the lab is probably too sure of itself. In GW200129_065458 a disturbance hit Livingston during the crash. The official result removed it first ([more about it](https://arxiv.org/abs/2206.11932)), our recording still contains it. GW250114 is the strongest signal in the list, so strong that errors of the formula matter. With the older formula our distance was 471 Mpc, now it is 400, beside the official 405. Its recording was cut out of a file of 4096 seconds with `tools/recording.py`.
 
-**Twenty newer crashes.** They were chosen by a rule before we measured any of them (`tools/twenty.txt`). GitHub's computers fetched the recordings (`tools/many.py`), found the exact moment (`tools/when.js`) and measured each crash twice (`tools/results.js`). 148 of 158 official values lie inside our error bars. The other 10 belong to three crashes, and the [method page](https://maxibahrami.github.io/black-hole/explorer/method.html) explains each one: for GW250207 LIGO also used Hanford, and for GW241127 and GW231123 the answer depends on the formula, even in LIGO's own results.
+**Twenty newer crashes.** They were chosen by a rule before we measured any of them (`tools/twenty.txt`). GitHub's computers fetched the recordings (`tools/many.py`), found the exact moment (`tools/when.js`) and measured each crash twice (`tools/results.js`). 146 of 158 official values lie inside our error bars. The other 12 belong to three crashes, and the [method page](https://maxibahrami.github.io/black-hole/explorer/method.html) explains each one: for GW250207 LIGO also used Hanford, and for GW241127 and GW231123 the answer depends on the formula, even in LIGO's own results.
 
 ## What is simplified
 

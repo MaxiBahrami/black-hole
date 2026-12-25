@@ -3,7 +3,7 @@
 "use strict";
 const BH = root.BH = root.BH || {}, R = BH.repeat = {};
 /* raise this number whenever measure.js, signal.js, phenom.js, xhm.js or exact.js change what comes out (tests/repeat.test.js finds out). The README says what changed */
-R.METHOD = 6;
+R.METHOD = 7;
 /* the values that travel in the link: middle, lower end and upper end of each */
 R.KEYS = ["m1", "m2", "chi", "d"];
 
