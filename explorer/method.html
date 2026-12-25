@@ -41,7 +41,7 @@ a{color:var(--hot)}
 @media print{.write{height:32px}body{background:#fff;font-size:10.6pt;line-height:1.36}nav{display:none}.sheet{margin:0;padding:0;max-width:none;break-after:page}.sheet:last-child{break-after:auto}h1{font-size:19pt}h2{font-size:12.5pt;margin-top:10pt}.lead{font-size:11.5pt}.small{font-size:9.2pt}a{color:inherit;text-decoration:none}}
 h1{font-family:Michroma,"Instrument Sans",sans-serif;font-weight:400;font-synthesis:none}
 h2{font-size:19px;margin:28px 0 6px}h3{font-size:15px;margin:16px 0 4px}p{max-width:70ch}li{max-width:70ch}
-.wide{overflow-x:auto;margin:10px 0 14px}.wide table{min-width:560px}#numbers{min-width:760px;font-size:13.5px}
+.wide{overflow-x:auto;margin:10px 0 14px}.wide table{min-width:560px}#numbers,#newer{min-width:760px;font-size:13.5px}
 .note{border-left:3px solid var(--hot);padding:2px 0 2px 14px;margin:14px 0}
 math{font-size:1.12em}.eq{margin:10px 0 12px;overflow-x:auto;max-width:none}
 figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
@@ -63,7 +63,7 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 <p class="note"><b>Status: no physicist has reviewed this method yet.</b> Use it to learn, to explore and to check ideas. Do not cite its numbers as measurements. If you can review it, the last section lists the questions we would like to have answered.</p>
 
 <h2>1. Data</h2>
-<p>Public strain data from the Gravitational Wave Open Science Center: 32 seconds around each crash, 4096 samples per second, from Hanford and Livingston, and from Virgo for the four events of 2019 and 2020. The samples are not changed. The first and last second are faded out smoothly before the Fourier transform.</p>
+<p>Public strain data from the Gravitational Wave Open Science Center: 32 seconds around each crash, 4096 samples per second, from Hanford and Livingston, and from Virgo for the four events of 2019 and 2020 and for 12 of the 20 newer ones. The samples are not changed. The first and last second are faded out smoothly before the Fourier transform.</p>
 
 <h2>2. Noise</h2>
 <p>The power spectral density is estimated from the same 32 seconds: pieces of 4 seconds that overlap by half, Hann window, and the median at each frequency, so that a short disturbance hardly counts. The two pieces that contain the crash are left out, which leaves 13. The median of 13 exponentially distributed values is smaller than their mean by the factor 1 − 1/2 + 1/3 − … + 1/13 = 0.730, and we divide by it. Then each value is replaced by the mean of its neighbours within 2 Hz. Sharp lines, more than three times louder than the median of their neighbours, stay as they are and do not enter the mean. Between these frequencies the density is interpolated linearly.</p>
@@ -115,7 +115,16 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 <li>In the same first run, the true direction of light crashes lay inside the interval too often, 94 of 100 times. A closer look at GW190814 showed the likely reason: after the warm-up, some walkers were left in a wrong part of the sky. We changed the end of the warm-up. In <a href="https://github.com/MaxiBahrami/black-hole/actions/runs/51693492828">1600 new crashes</a> the direction was at 91.</li>
 <li>With the better wave model (method version 6), two runs of 800 crashes each passed all tests (<a href="https://github.com/MaxiBahrami/black-hole/actions/runs/51703312783">first</a>, <a href="https://github.com/MaxiBahrami/black-hole/actions/runs/51707616902">second</a>). But the teams still disagreed (R above 1.05) for 21 of the 1600 crashes, and in the worst case (R = 2.19) two of the four teams were stuck on a wrong answer, with 53 Suns for the heavier mass instead of 192. The coverage did not show it. The reason: after the warm-up, walkers were compared only with their own team. Now they are compared with the best walker of all teams (section 6). The table above is from after that change, with 1600 new crashes.</li>
 </ul>
-<p>What this test cannot show: errors of the wave model, because the invented crashes use the same one (for that, see GW250114 in section 8), and the effect of real noise, which is neither perfectly Gaussian nor stationary.</p>
+<p>What this test cannot show: errors of the wave model, because the invented crashes use the same one (for that, see GW250114 in section 8).</p>
+<h3>The same test in real noise</h3>
+<p>Real noise is neither perfectly Gaussian nor stationary. So we also added invented crashes to 400 quiet pieces of real recordings from 2023 to 2025: 20 pieces around each of the 20 events of section 9, all more than a minute away from every known event. No piece was taken out afterwards. We did this twice with different crashes in the same pieces: 1600 crashes in all.</p>
+<div class="wide"><table><caption>How many of 100 true values lie inside the 90% interval, in real noise. Chance alone gives 90 ± 1.1.</caption><thead><tr><th>Invented crashes</th><th>m₁</th><th>m₂</th><th>Total mass</th><th>Chirp mass</th><th>χ<sub>eff</sub></th><th>Distance</th><th>Tilt</th><th>Direction</th></tr></thead><tbody>
+<tr><td>800 heavy</td><td>90</td><td>92</td><td>92</td><td>91</td><td>89</td><td>91</td><td>89</td><td>91</td></tr>
+<tr><td>800 light</td><td>89</td><td>90</td><td>88</td><td>89</td><td>88</td><td>90</td><td>89</td><td>91</td></tr>
+</tbody></table></div>
+<p>All 16 tests passed in both rounds (<a href="https://github.com/MaxiBahrami/black-hole/actions/runs/51795503135">first</a>, <a href="https://github.com/MaxiBahrami/black-hole/actions/runs/51808851764">second</a>). The lowest p-value was 0.07 in the first and 0.007 in the second, close to our limit of 0.006. For both rounds together it is 0.025. But the averages hide a weakness: in the first round, 6 of the 800 answers were completely wrong (at least 4 of 8 values far outside), and their intervals were short and confident. Each time, a detector was disturbed somewhere in the 32 seconds, at least 3 times as loud as usual, sometimes 6 seconds before the crash. The program had no way to notice.</p>
+<p>So the measuring page now takes the best wave away, looks at every quarter of a second of the recording, and warns when one of them is more than twice as loud as usual. We chose that limit on the first round, where it catches all 6. In the second round 8 answers were completely wrong, and it caught all 8. That is not a fully independent proof, because the noise was the same. The warning is careful: it appears for 23 of the 400 pieces, and most answers there are fine. In the recordings of section 9 no moment is more than 1.25 times as loud as usual.</p>
+<p>A smaller weakness remains, and we have no cure for it. Where no moment was too loud, 23 of 1508 crashes still had at least one value that almost no walker had reached (fewer than 1 in 2000). In computed noise that happened to 21 of 2400. So in real noise, a single value is far off almost twice as often.</p>
 
 <h2>8. Six real crashes, beside the published values</h2>
 <figure><div class="key"><span><i></i>This lab</span><span class="off"><i></i>Published (GWTC)</span></div><div id="panels"></div><figcaption>Median and 90% interval. Masses and distance on a logarithmic scale. Masses are those at the source.</figcaption></figure>
@@ -129,8 +138,19 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 <li><b>GW250114:</b> the strongest signal in the catalogue, and the hardest test. When our wave is subtracted, both recordings are as quiet as at ordinary moments. This signal is so strong that errors of the wave model matter more than the noise. With the older model (method version 5) our median distance was 471 Mpc instead of the published 405, and with its tone (4, 4) even 499. Now it is 400 Mpc, and all our intervals except the one for the spin are about as long as the published ones (0.9 to 1.05 times). We also let SEOBNRv4HM invent the same crash without noise and measured it: the true distance was 419 Mpc, we found 433 (360 to 513). With version 5 it was 497. The <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/referee.yml">test is public</a>.</li>
 </ul>
 
-<h2>9. Differences from the published analysis</h2>
-<div class="wide"><table><thead><tr><th></th><th>This lab</th><th>GWTC-2.1, GWTC-3 and GWTC-5.0</th></tr></thead><tbody>
+<h2>9. Twenty newer crashes</h2>
+<p>These were chosen by a rule, written down before any of them was measured: every pair in the official list since May 2023 with a lighter object of at least 3 Suns, a published signal-to-noise ratio of 20 or more, and at least two detectors. GW250114 fits too and is in section 8. We use the detectors that the official list names.</p>
+<div class="wide"><table id="newer"><caption>First line: this lab. Second line: published. Largest R <span id="agree2"></span>. A second walk with another start number moved the medians by up to <span id="apart2"></span>% of an interval, and the ends of the intervals by up to <span id="apart3"></span>%.</caption><thead><tr><th>Event</th><th>m₁, Suns</th><th>m₂, Suns</th><th>Chirp mass, Suns</th><th>χ<sub>eff</sub></th><th>Distance, Mpc</th><th>Signal to noise</th></tr></thead><tbody></tbody></table></div>
+<p id="inside2"></p>
+<ul>
+<li><b>GW250207_115645:</b> our distance is too large and very uncertain, and so are the redshift and the masses at the source. The mass on Earth agrees. The reason is the data: we use Livingston and Virgo, as the list says. The published values also rest on Hanford, which was not stable at that time and had to be calibrated with the signal itself (<a href="https://arxiv.org/abs/2605.11703">arXiv:2605.11703</a>). With it the signal-to-noise ratio is 69, without it 48.</li>
+<li><b>GW241127_061008:</b> this pair has tilted spins, which our model leaves out. The published values depend on the model too. The preferred one gives 63.8 Suns for m₁, the other three give 59.0, 58.1 and 58.1. Ours is 58.1.</li>
+<li><b>GW231123_135430:</b> one of the heaviest events, with fast and tilted spins. Five published models give 92 to 110 Suns for m₂ and a chirp mass above 100, a sixth one (IMRPhenomXO4a) gives 55 and 75. Our 50 and 76 lie beside the sixth. We cannot say which is right, and a model without tilted spins should not be trusted here.</li>
+<li><b>GW240920_124024 and GW241011_233834:</b> after our wave is subtracted, Hanford is louder than in all other pieces of the 32 seconds, so the page warns. In the test with real noise this happened to 21 of 800 crashes. Among 20 events we expect it 0.5 times, and twice or more happens by chance in 1 of 10 cases. GW241011 also has tilted spins. All published values of both events lie inside our intervals.</li>
+</ul>
+
+<h2>10. Differences from the published analysis</h2>
+<div class="wide"><table><thead><tr><th></th><th>This lab</th><th>GWTC-2.1 to GWTC-6.0</th></tr></thead><tbody>
 <tr><th>Wave model</th><td>IMRPhenomXHM: spins along the orbit, four tones</td><td>IMRPhenomXPHM and SEOBNRv4PHM: tilted spins and higher tones, both combined. For GW190412, GW190521 and GW190814 see the catalogue: some use only the first. For GW250114: IMRPhenomXPHM-SpinTaylor, the values the catalogue prefers</td></tr>
 <tr><th>Mass, spin and distance priors</th><td>Uniform in redshifted component masses and spin sizes, uniform in comoving volume and source time</td><td>The same form and the same cosmology</td></tr>
 <tr><th>Noise spectrum</th><td>Median of 13 pieces from the 32 s around the event</td><td>Modelled from the data with BayesWave (as described in GWTC-2.1; for GWTC-5.0 see its own papers)</td></tr>
@@ -140,11 +160,11 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 <tr><th>Reported</th><td>Median, 90% interval</td><td>Median, 90% symmetric interval</td></tr>
 </tbody></table></div>
 
-<h2>10. Repeat it</h2>
+<h2>11. Repeat it</h2>
 <p>Every result has a code, and “Copy link” on the measuring page puts the settings, the method version and the result into a link. All mathematical functions are our own, built from + − × ÷ and square roots, because browsers round sines and logarithms differently. For six events, the engines of Node (the one in Chrome) and Safari gave identical results to the last bit, and so did Chrome itself for GW250114. Firefox has not been tested.</p>
-<p>The table above: <code>node tools/results.js</code>. The test of the error bars: <code>node tests/honest-check.js</code>. GitHub’s computers run it after every change of the method, and <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml">everybody can see the results</a>. The history of the method is in the <a href="https://github.com/MaxiBahrami/black-hole/tree/main/explorer#how-a-crash-is-measured">project notes</a>.</p>
+<p>The table of section 8: <code>node tools/results.js</code>. The one of section 9 comes from <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/twenty.yml">GitHub’s computers</a>. The test of the error bars: <code>node tests/honest-check.js</code>. GitHub’s computers run it after every change of the method, and <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml">everybody can see the results</a>. The history of the method is in the <a href="https://github.com/MaxiBahrami/black-hole/tree/main/explorer#how-a-crash-is-measured">project notes</a>.</p>
 
-<h2>11. Questions for a reviewer</h2>
+<h2>12. Questions for a reviewer</h2>
 <ol>
 <li>Is a noise spectrum from only 13 pieces of 4 seconds good enough at these signal strengths? How much does its own uncertainty widen the intervals?</li>
 <li>Is it right to stop at 0.15 c³/GM, or does that lose too much of the ringdown for the heaviest events?</li>
@@ -166,7 +186,7 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 </ul>
 </section>
 </main>
-<script src="data/atlas.js"></script><script src="atlas.js"></script><script src="data/results.js"></script><script src="method.js"></script>
+<script src="data/atlas.js"></script><script src="atlas.js"></script><script src="data/results.js"></script><script src="data/twenty.js"></script><script src="method.js"></script>
 <script>if ("serviceWorker" in navigator && (location.protocol === "https:" || new URLSearchParams(location.search).has("offline"))) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));</script>
 </body>
 </html>

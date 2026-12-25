@@ -1,0 +1,41 @@
+# Fetches the recordings of the crashes in explorer/tools/twenty.txt from gwosc.org (files of up to 130 MB) and cuts out the short pieces that the lab needs. The pieces are on the page of the run.
+name: Recordings
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths: [.github/workflows/recordings.yml, explorer/tools/twenty.txt, explorer/tools/many.py, explorer/tools/recording.py]
+permissions:
+  contents: read
+concurrency:
+  group: recordings-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.names.outputs.names }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: names
+        run: echo "names=$(grep -v '^#' explorer/tools/twenty.txt | cut -d' ' -f1 | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+  fetch:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        name: ${{ fromJSON(needs.list.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fetch and cut
+        env:
+          NAME: ${{ matrix.name }}
+        run: python3 explorer/tools/many.py "$NAME" out | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.name }}
+          path: out
+          if-no-files-found: error
