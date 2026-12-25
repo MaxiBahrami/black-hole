@@ -187,4 +187,8 @@ The Explorer has its own tests. [How they work](explorer/README.md#is-it-right).
 
 Good places to start are `einstein`, `light_path` and `shade` in [black_hole.py](black_hole.py).
 
+### Licence
+
+The code is free software under the [GNU General Public License, version 3](LICENSE) or later: use it, change it, share it, and keep it open. The recordings and the list of crashes belong to LIGO, Virgo and KAGRA and are under CC BY 4.0. [All sources](explorer/README.md#sources).
+
 Made by Maximilian.

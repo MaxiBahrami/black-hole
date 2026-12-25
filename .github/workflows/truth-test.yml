@@ -8,7 +8,7 @@ on:
       parts: { description: "Which parts of 40 crashes each. A part always has the same crashes, so take new numbers for new ones", default: "[1,2,3,4,5,6,7,8,9,10]" }
   push:
     branches-ignore: [main]
-    paths: [.github/workflows/truth-test.yml, explorer/measure.js, explorer/signal.js, explorer/phenom.js, explorer/tones.js, explorer/exact.js, explorer/tests/honest-check.js]
+    paths: [.github/workflows/truth-test.yml, explorer/measure.js, explorer/signal.js, explorer/phenom.js, explorer/xhm.js, explorer/exact.js, explorer/tests/honest-check.js]
 permissions:
   contents: read
 concurrency:

@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-5ad51b23ef7f", FILES = {
+const VERSION = "black-hole-45524e4d4cd9", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -9,7 +9,7 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "app6.js": "b108a9b14857",
  "app7.js": "16d245a3d361",
  "app8.js": "6a34d3cdfd51",
- "app9.js": "923184ceed2d",
+ "app9.js": "57be60802ac3",
  "atlas.html": "161facbf9cf9",
  "atlas.js": "ed207efc1852",
  "class.js": "8fb4c79af6ed",
@@ -17,7 +17,7 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "data/atlas.js": "124c5c691e4b",
  "data/crashes.js": "a7b05f00685b",
  "data/gw150914.js": "2ce7a1c3835d",
- "data/results.js": "4691b7d912ba",
+ "data/results.js": "3da4063df1a1",
  "data/star.js": "bff2332fe073",
  "draw.js": "fc69c313c1ef",
  "exact.js": "410a9be0c872",
@@ -32,26 +32,26 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "index.html": "16db70b60490",
  "lab.html": "535c703acffb",
  "lab.js": "286c54790d0d",
- "lang/fr.js": "483d699c7cb3",
- "lang/sv.js": "db3a7644649d",
+ "lang/fr.js": "b2b032756863",
+ "lang/sv.js": "76476601a402",
  "lang.js": "d783f08e43e3",
  "licences/instrument-sans-OFL.txt": "9e27a72ed30e",
  "licences/michroma-OFL.txt": "33c39ce59a45",
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
- "measure.html": "4dbdc8c5adb6",
- "measure.js": "4b0a3bb44d82",
+ "measure.html": "c6add845c34e",
+ "measure.js": "034132be3a02",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
- "method.html": "146403033244",
+ "method.html": "07c67c7b1e63",
  "method.js": "dfe251dd2222",
- "phenom.js": "b66b40ac2f93",
+ "phenom.js": "5cf4016d2fcc",
  "photo.html": "d1173c1ceb32",
  "photo.js": "ba1361444504",
  "physics.js": "b4cc139abe8f",
  "render.js": "49aa74e77378",
  "render2.js": "59fdf48c3e6e",
- "repeat.js": "13cf8783bc38",
+ "repeat.js": "b4bf4fb58c0d",
  "signal.html": "6e4a43173599",
  "signal.js": "199914dc10f3",
  "speed.js": "b2742f587b96",
@@ -60,10 +60,10 @@ const VERSION = "black-hole-5ad51b23ef7f", FILES = {
  "sun.js": "0eda14aa8f50",
  "tasks.js": "b2cfb6f89b5c",
  "teachers.html": "efe9e5403679",
- "tones.js": "6efc69a892ba",
  "tour.js": "28cc3dd7c97a",
  "tours.js": "93d6ae4acf5e",
- "words.js": "ae2e15a134f6"
+ "words.js": "ae2e15a134f6",
+ "xhm.js": "179723af5cee"
 };
 const short = async b => [...new Uint8Array(await crypto.subtle.digest("SHA-256", b))].map(v => v.toString(16).padStart(2, "0")).join("").slice(0, 12);
 // Take every file fresh and check it, so that old and new files never get mixed
