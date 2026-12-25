@@ -247,10 +247,10 @@ The tests compare the code with results that are known exactly: light circles, l
 
 | Invented crashes | Heavier mass | Lighter mass | Both | Chirp mass | Spin | Distance | Tilt | Direction |
 |---|---|---|---|---|---|---|---|---|
-| 800 heavy (Hanford, Livingston) | 91 | 91 | 90 | 90 | 91 | 90 | 91 | 93 |
-| 800 light (with Virgo) | 92 | 92 | 91 | 91 | 90 | 91 | 90 | 91 |
+| 800 heavy (Hanford, Livingston) | 89 | 91 | 89 | 91 | 90 | 93 | 90 | 90 |
+| 800 light (with Virgo) | 92 | 91 | 93 | 90 | 92 | 91 | 91 | 89 |
 
-So the bars are right. The truth is also spread evenly from one end of the walkers to the other: all 16 tests of that passed, and the lowest p-value is 0.15 ([the run](https://github.com/MaxiBahrami/black-hole/actions/runs/51693492828)). Earlier runs did not all pass. The first one of all showed that the crash was counted as noise, another one led to a smoother noise curve, and the first one with three tones helped us find walkers that were left in a wrong part of the sky after the warm-up. The [method page](https://maxibahrami.github.io/black-hole/explorer/method.html) tells the whole story. Each run used new crashes.
+So the bars are right. The truth is also spread evenly from one end of the walkers to the other: all 16 tests of that passed, and the lowest p-value is 0.07 ([the run](https://github.com/MaxiBahrami/black-hole/actions/runs/51781273712)). The four teams of walkers agreed for every crash. Earlier runs were not all so good. The first one of all showed that the crash was counted as noise, another one led to a smoother noise curve, and the first one with three tones helped us find walkers that were left in a wrong part of the sky after the warm-up. The first runs with the better wave formula passed, but in one crash two whole teams were stuck on a wrong answer, and that is repaired too. The [method page](https://maxibahrami.github.io/black-hole/explorer/method.html) tells the whole story. Each run used new crashes.
 
 The noise in this test is perfectly regular. Real noise is not, and this test does not cover that. The invented crashes use the same wave formula as the measurement, so it does not test the formula either. For that there is a second test: GitHub's computers install LIGO's own program LALSuite, compare our wave with it tone by tone, and let two official programs invent a crash for our lab ([results](https://github.com/MaxiBahrami/black-hole/actions/workflows/referee.yml), `tests/referee.py`, `tests/referee.test.js`, `tests/other-waves.js`). GitHub's computers run the test after every change of the method, and [everybody can see the results](https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml).
 
