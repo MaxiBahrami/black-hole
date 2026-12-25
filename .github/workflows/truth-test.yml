@@ -8,6 +8,7 @@ on:
       parts: { description: "Which parts of 40 crashes each. A part always has the same crashes, so take new numbers for new ones", default: "[1,2,3,4,5,6,7,8,9,10]" }
       recordings: { description: "For real noise: the number of a run of Recordings. The parts are then names of crashes, and their quiet pieces are used", default: "" }
       tone: { description: "For real noise: how strong the invented tone (3,3) is, a number or any. Then its strength is measured too", default: "" }
+      tilted: { description: "For real noise and like: tilted = LIGO's program invents the crashes with tilted spins, level = the same without tilt", default: "" }
       round: { description: "For real noise: another number hides other crashes in the same quiet pieces", default: "0" }
   push:
     branches-ignore: [main]
@@ -16,7 +17,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: truth-test-${{ github.ref }}-${{ inputs.recordings || 'computed' }}-${{ inputs.tone }}-${{ inputs.round }}-${{ inputs.kinds }}
+  group: truth-test-${{ github.ref }}-${{ inputs.recordings || 'computed' }}-${{ inputs.tone }}-${{ inputs.round }}-${{ inputs.kinds }}-${{ inputs.tilted }}
   cancel-in-progress: true
 jobs:
   measure:
@@ -38,6 +39,21 @@ jobs:
           run-id: ${{ inputs.recordings }}
           github-token: ${{ github.token }}
           path: explorer/real
+      - if: inputs.tilted
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: LIGO's own program invents the crashes
+        if: inputs.tilted
+        working-directory: explorer
+        env:
+          KIND: ${{ matrix.kind }}
+          ROUND: ${{ inputs.round }}
+          TILTED: ${{ inputs.tilted }}
+        run: |
+          pip install -q lalsuite==8.0.2
+          for i in 0 1 2 3; do WAVES=ask node tests/honest-check.js real "$PWD/real/quiet" $((i * 5)) 5 "$KIND" "$ROUND" 1; done > asked.txt
+          head -2 asked.txt > two.txt; python tests/tilted.py two.txt level level; node tests/tilted-check.js two.txt level
+          python tests/tilted.py asked.txt waves "$TILTED"; echo "WAVES=$PWD/waves" >> "$GITHUB_ENV"
       - name: Measure one invented crash in every quiet piece of a real recording
         if: inputs.recordings
         working-directory: explorer
