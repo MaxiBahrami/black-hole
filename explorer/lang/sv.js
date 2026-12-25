@@ -319,13 +319,27 @@
 "{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0}: utan vågen finns något kvar. Bara {1} av 100 lugna ögonblick är starkare. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
 "{0}: careful. {1} seconds before the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
-  "{0}: var försiktig. {1} sekunder före kraschen är detektorn {2} gånger starkare än vanligt. En sådan störning kan förstöra hela mätningen.",
+  "{0}: var försiktig. {1} sekunder före krocken är detektorn {2} gånger starkare än vanligt. En sådan störning kan förstöra hela mätningen.",
 "{0}: careful. {1} seconds after the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
-  "{0}: var försiktig. {1} sekunder efter kraschen är detektorn {2} gånger starkare än vanligt. En sådan störning kan förstöra hela mätningen.",
+  "{0}: var försiktig. {1} sekunder efter krocken är detektorn {2} gånger starkare än vanligt. En sådan störning kan förstöra hela mätningen.",
 "{0}: careful. Around the crash, the detector is {2} times louder than usual, even without the wave. Such a disturbance can spoil the whole measurement.":
-  "{0}: var försiktig. Runt kraschen är detektorn {2} gånger starkare än vanligt, även utan vågen. En sådan störning kan förstöra hela mätningen.",
+  "{0}: var försiktig. Runt krocken är detektorn {2} gånger starkare än vanligt, även utan vågen. En sådan störning kan förstöra hela mätningen.",
 "{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0}: utan vågen finns något kvar. Det är starkare än alla lugna ögonblick. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
+"One of the heaviest crashes. The answer depends on the wave formula: with LIGO’s own formulas, the lighter hole has between 55 and 111 Suns.":
+  "En av de tyngsta krockarna. Svaret beror på vågformeln: med LIGO:s egna formler har det lättare hålet mellan 55 och 111 solar.",
+"A very unequal pair. Livingston was not listening, so there are only two recordings: Hanford and Virgo.":
+  "Ett mycket olika par. Livingston lyssnade inte, så det finns bara två inspelningar: Hanford och Virgo.",
+"An unequal pair with tilted spins, which our wave leaves out. LIGO’s own formulas disagree here too: 58 to 64 Suns for the heavier hole.":
+  "Ett olika par med lutande spinn, som vår våg utelämnar. LIGO:s egna formler är inte heller överens här: 58 till 64 solar för det tyngre hålet.",
+"Hanford was not stable at that time, so it is missing here. LIGO corrected its recording and used it. That is why our distance is much less sure.":
+  "Hanford var inte stabil just då och saknas därför här. LIGO rättade dess inspelning och använde den. Därför är vårt avstånd mycket osäkrare.",
+"One of the 20 clearest crashes since May 2023. They were chosen by a fixed rule, before we measured any of them.":
+  "En av de 20 tydligaste krockarna sedan maj 2023. De valdes med en fast regel, innan vi hade mätt någon av dem.",
+"Well-known crashes":
+  "Välkända krockar",
+"The 20 clearest newer ones":
+  "De 20 tydligaste nyare",
 "The result in your link":
   "Resultatet i din länk",
 "Code of this result: {0}. The same code means exactly the same result.":

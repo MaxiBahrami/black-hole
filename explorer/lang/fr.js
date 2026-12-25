@@ -319,13 +319,27 @@
 "{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0} : sans l'onde, il reste quelque chose. Seuls {1} moments calmes sur 100 sont plus forts. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
 "{0}: careful. {1} seconds before the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
-  "{0} : attention. {1} secondes avant la collision, le détecteur est {2} fois plus bruyant que d’habitude. Une telle perturbation peut fausser toute la mesure.",
+  "{0} : attention. {1} secondes avant la collision, le détecteur est {2} fois plus bruyant que d'habitude. Une telle perturbation peut fausser toute la mesure.",
 "{0}: careful. {1} seconds after the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
-  "{0} : attention. {1} secondes après la collision, le détecteur est {2} fois plus bruyant que d’habitude. Une telle perturbation peut fausser toute la mesure.",
+  "{0} : attention. {1} secondes après la collision, le détecteur est {2} fois plus bruyant que d'habitude. Une telle perturbation peut fausser toute la mesure.",
 "{0}: careful. Around the crash, the detector is {2} times louder than usual, even without the wave. Such a disturbance can spoil the whole measurement.":
-  "{0} : attention. Autour de la collision, le détecteur est {2} fois plus bruyant que d’habitude, même sans l’onde. Une telle perturbation peut fausser toute la mesure.",
+  "{0} : attention. Autour de la collision, le détecteur est {2} fois plus bruyant que d'habitude, même sans l'onde. Une telle perturbation peut fausser toute la mesure.",
 "{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0} : sans l'onde, il reste quelque chose. C'est plus fort que tous les moments calmes. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
+"One of the heaviest crashes. The answer depends on the wave formula: with LIGO’s own formulas, the lighter hole has between 55 and 111 Suns.":
+  "L'une des collisions les plus lourdes. La réponse dépend de la formule de l'onde : avec les formules de LIGO, le trou le plus léger a entre 55 et 111 soleils.",
+"A very unequal pair. Livingston was not listening, so there are only two recordings: Hanford and Virgo.":
+  "Une paire très inégale. Livingston n'écoutait pas : il n'y a que deux enregistrements, Hanford et Virgo.",
+"An unequal pair with tilted spins, which our wave leaves out. LIGO’s own formulas disagree here too: 58 to 64 Suns for the heavier hole.":
+  "Une paire inégale avec des spins inclinés, que notre onde laisse de côté. Les formules de LIGO ne sont pas d'accord non plus : 58 à 64 soleils pour le trou le plus lourd.",
+"Hanford was not stable at that time, so it is missing here. LIGO corrected its recording and used it. That is why our distance is much less sure.":
+  "Hanford n'était pas stable à ce moment-là, il manque donc ici. LIGO a corrigé son enregistrement et l'a utilisé. C'est pourquoi notre distance est beaucoup moins sûre.",
+"One of the 20 clearest crashes since May 2023. They were chosen by a fixed rule, before we measured any of them.":
+  "L'une des 20 collisions les plus nettes depuis mai 2023. Elles ont été choisies par une règle fixe, avant que nous en mesurions une seule.",
+"Well-known crashes":
+  "Collisions célèbres",
+"The 20 clearest newer ones":
+  "Les 20 plus nettes parmi les récentes",
 "The result in your link":
   "Le résultat dans ton lien",
 "Code of this result: {0}. The same code means exactly the same result.":

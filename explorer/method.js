@@ -2,7 +2,7 @@
 (function () {
 "use strict";
 const W = window.RESULTS, LIST = BH.atlas.LIST, $ = q => document.querySelector(q), OURS = "#a8500a", THEIRS = "#2a6fc9", DIGITS = { m1: 1, m2: 1, mc: 1, chi: 2, d: 0 }, minus = s => String(s).replace("-", "−");
-const events = Object.entries(W.list).map(([name, o]) => { const v = LIST.find(c => c.name === name).v; return { name, short: name.split("_")[0], ours: o.got, theirs: Object.fromEntries(Object.keys(o.got).map(k => [k, [v[k][0], v[k][0] + v[k][1], v[k][0] + v[k][2], v[k][3]]])), agree: o.agree, snr: [Math.hypot(...o.snr).toFixed(1), v.snr[0].toFixed(v.snr[3])] }; });
+const read = all => Object.entries(all.list).map(([name, o]) => { const v = LIST.find(c => c.name === name).v; return { name, short: name.split("_")[0], ours: o.got, theirs: Object.fromEntries(Object.keys(o.got).map(k => [k, v[k] && [v[k][0], v[k][0] + v[k][1], v[k][0] + v[k][2], v[k][3]]])), agree: o.agree, snr: [Math.hypot(...o.snr).toFixed(1), v.snr[0].toFixed(v.snr[3])] }; }), events = read(W), T = window.TWENTY, newer = read(T);
 const say = ([m, lo, hi], n) => `${minus(m.toFixed(n))} +${(hi - m).toFixed(n)} −${(m - lo).toFixed(n)}`;
 
 /* ---------- the picture: four small graphs, one quantity each ---------- */
@@ -16,10 +16,11 @@ for (const [k, title, a, b, marks, log] of PANELS) { const h = TOP + events.leng
   $("#panels").append(box); }
 
 /* ---------- the table ---------- */
-const cell = (e, k) => { const td = document.createElement("td"); (k === "snr" ? e.snr : [say(e.ours[k], Math.max(DIGITS[k], e.theirs[k][3])), say(e.theirs[k], e.theirs[k][3])]).forEach(t => { const s = document.createElement("span"); s.className = "pm"; s.textContent = t; td.append(s); }); return td; };
-$("#numbers tbody").append(...events.map(e => { const r = document.createElement("tr"), th = document.createElement("th"); th.scope = "row"; th.textContent = e.short; r.append(th, ...["m1", "m2", "mc", "chi", "d", "snr"].map(k => cell(e, k))); return r; }));
-const out = events.flatMap(e => Object.keys(e.ours).filter(k => e.theirs[k][0] < e.ours[k][1] || e.theirs[k][0] > e.ours[k][2]).map(k => `${e.short} (${k})`)), all = events.length * Object.keys(events[0].ours).length;
+const cell = (e, k) => { const td = document.createElement("td"); (k === "snr" ? e.snr : [say(e.ours[k], Math.max(DIGITS[k], e.theirs[k] ? e.theirs[k][3] : 0)), e.theirs[k] ? say(e.theirs[k], e.theirs[k][3]) : "not given"]).forEach(t => { const s = document.createElement("span"); s.className = "pm"; s.textContent = t; td.append(s); }); return td; };
+for (const [id, l] of [["#numbers", events], ["#newer", newer]]) $(id + " tbody").append(...l.map(e => { const r = document.createElement("tr"), th = document.createElement("th"); th.scope = "row"; th.textContent = e.short; r.append(th, ...["m1", "m2", "mc", "chi", "d", "snr"].map(k => cell(e, k))); return r; }));
+const outside = l => l.flatMap(e => Object.keys(e.ours).filter(k => e.theirs[k] && (e.theirs[k][0] < e.ours[k][1] || e.theirs[k][0] > e.ours[k][2])).map(k => `${e.short} (${k})`)), out = outside(events), all = events.length * Object.keys(events[0].ours).length;
 $("#inside").textContent = out.length ? `${all - out.length} of ${all} published medians lie inside our 90% intervals. Outside: ${out.join(", ")}.` : `All ${all} published medians (eight quantities for each of the six events) lie inside our 90% intervals.`;
 $("#version").textContent = W.method; $("#steps").textContent = W.steps.toLocaleString("en"); $("#seed").textContent = W.seed; $("#agree").textContent = Math.max(...events.map(e => e.agree)).toFixed(3);
+{ const n = newer.reduce((s, e) => s + Object.values(e.theirs).filter(Boolean).length, 0), o = outside(newer); $("#inside2").textContent = `${n - o.length} of ${n} published medians lie inside our 90% intervals. The other ${o.length} belong to ${new Set(o.map(t => t.split(" ")[0])).size} events: ${o.join(", ")}.`; $("#agree2").textContent = Math.max(...newer.map(e => e.agree)).toFixed(3); T.apart.forEach((v, i) => $("#apart" + (2 + i)).textContent = Math.round(100 * v)); }
 $("#print").onclick = () => print();
 })();
