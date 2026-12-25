@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-cabeafa9e46e", FILES = {
+const VERSION = "black-hole-7d0abd7930f4", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -17,7 +17,7 @@ const VERSION = "black-hole-cabeafa9e46e", FILES = {
  "data/atlas.js": "124c5c691e4b",
  "data/crashes.js": "a7b05f00685b",
  "data/gw150914.js": "2ce7a1c3835d",
- "data/results.js": "1c529fedb126",
+ "data/results.js": "3da4063df1a1",
  "data/star.js": "bff2332fe073",
  "draw.js": "fc69c313c1ef",
  "exact.js": "410a9be0c872",
@@ -40,12 +40,12 @@ const VERSION = "black-hole-cabeafa9e46e", FILES = {
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
  "measure.html": "c6add845c34e",
- "measure.js": "03b65f94db3a",
+ "measure.js": "034132be3a02",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
- "method.html": "13126303a451",
+ "method.html": "a59d07b4cc60",
  "method.js": "dfe251dd2222",
- "phenom.js": "b66b40ac2f93",
+ "phenom.js": "5cf4016d2fcc",
  "photo.html": "d1173c1ceb32",
  "photo.js": "ba1361444504",
  "physics.js": "b4cc139abe8f",
