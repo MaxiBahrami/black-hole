@@ -1,6 +1,6 @@
 // Writes sw.js, the part that lets the page open without internet. Run it before every publish:  node tools/offline.js
 const fs = require("fs"), path = require("path"), crypto = require("crypto"), root = path.join(__dirname, "..");
-const files = []; (function walk(d) { for (const f of fs.readdirSync(path.join(root, d)).sort()) { const p = path.posix.join(d, f); if (/^(\.|_)/.test(f) || ["tests", "tools", "sw.js", "README.md"].includes(p) || /^data\/gw(?!150914)/.test(p)) continue;   // the other recordings are big: only when somebody asks for them
+const files = []; (function walk(d) { for (const f of fs.readdirSync(path.join(root, d)).sort()) { const p = path.posix.join(d, f); if (/^(\.|_)/.test(f) || ["tests", "tools", "sw.js", "README.md", "HIGHER-TONES-RULES.md"].includes(p) || /^data\/gw(?!150914)/.test(p)) continue;   // the other recordings are big: only when somebody asks for them
     if (fs.statSync(path.join(root, p)).isDirectory()) walk(p); else files.push(p); } })("");
 const hash = b => crypto.createHash("sha256").update(b).digest("hex").slice(0, 12), list = Object.fromEntries(files.map(f => [f, hash(fs.readFileSync(path.join(root, f)))])), version = hash(JSON.stringify(list));
 const code = `/* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
