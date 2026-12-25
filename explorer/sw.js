@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-1436268b7140", FILES = {
+const VERSION = "black-hole-a7aaeda04147", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -41,7 +41,7 @@ const VERSION = "black-hole-1436268b7140", FILES = {
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
  "measure.html": "c6add845c34e",
- "measure.js": "22e2dacf5ea1",
+ "measure.js": "33c866e5e979",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
  "method.html": "a549eb3e0784",
