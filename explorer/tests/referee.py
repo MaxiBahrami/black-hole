@@ -12,7 +12,9 @@ def tones():
         for l, m in TONES:
             if m == 2: h = sim.SimIMRPhenomXASFrequencySequence(fs, m1 * SUN, m2 * SUN, s1, s2, 1e6 * lal.PC_SI, 0., 20., lal.CreateDict())
             else: h = sim.SimIMRPhenomXHMFrequencySequenceOneMode(fs, m1 * SUN, m2 * SUN, s1, s2, l, m, 1e6 * lal.PC_SI, 0., 20., lal.CreateDict())
-            y = h.data.data / (M * lal.MRSUN_SI * sec / (1e6 * lal.PC_SI)); one["%d,%d" % (l, m)] = {"size": np.abs(y).tolist(), "phase": np.angle(y).tolist()}
+            y = h.data.data / (M * lal.MRSUN_SI * sec / (1e6 * lal.PC_SI))
+            if m != 2: y = np.conj(y)   # LALSuite gives a single higher tone mirrored: as the tone -m
+            one["%d,%d" % (l, m)] = {"size": np.abs(y).tolist(), "phase": np.angle(y).tolist()}
         out.append({"q": q, "s1": s1, "s2": s2, "f": x.tolist(), "tones": one})
     return out
 def params(both):
