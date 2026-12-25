@@ -318,6 +318,12 @@
   "Inspelningen kunde inte laddas. Är du uppkopplad? GW150914 fungerar också utan internet.",
 "{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0}: utan vågen finns något kvar. Bara {1} av 100 lugna ögonblick är starkare. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
+"{0}: careful. {1} seconds before the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
+  "{0}: var försiktig. {1} sekunder före kraschen är detektorn {2} gånger starkare än vanligt. En sådan störning kan förstöra hela mätningen.",
+"{0}: careful. {1} seconds after the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
+  "{0}: var försiktig. {1} sekunder efter kraschen är detektorn {2} gånger starkare än vanligt. En sådan störning kan förstöra hela mätningen.",
+"{0}: careful. Around the crash, the detector is {2} times louder than usual, even without the wave. Such a disturbance can spoil the whole measurement.":
+  "{0}: var försiktig. Runt kraschen är detektorn {2} gånger starkare än vanligt, även utan vågen. En sådan störning kan förstöra hela mätningen.",
 "{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0}: utan vågen finns något kvar. Det är starkare än alla lugna ögonblick. Det kan vara en störning i detektorn, eller något som vår enkla våg utelämnar.",
 "The result in your link":

@@ -7,6 +7,7 @@ on:
       kinds: { description: "Which crashes", default: '["heavy","light"]' }
       parts: { description: "Which parts of 40 crashes each. A part always has the same crashes, so take new numbers for new ones", default: "[1,2,3,4,5,6,7,8,9,10]" }
       recordings: { description: "For real noise: the number of a run of Recordings. The parts are then names of crashes, and their quiet pieces are used", default: "" }
+      round: { description: "For real noise: another number hides other crashes in the same quiet pieces", default: "0" }
   push:
     branches-ignore: [main]
     paths: [.github/workflows/truth-test.yml, explorer/measure.js, explorer/signal.js, explorer/phenom.js, explorer/xhm.js, explorer/exact.js, explorer/tests/honest-check.js]
@@ -42,9 +43,10 @@ jobs:
         env:
           KIND: ${{ matrix.kind }}
           PART: ${{ matrix.part }}
+          ROUND: ${{ inputs.round }}
         run: |
           mkdir out; pids=()
-          for i in 0 1 2 3; do node tests/honest-check.js real "$PWD/real/quiet" $((i * 5)) 5 "$KIND" > "out/$KIND-$PART-$i.txt" & pids+=($!); done
+          for i in 0 1 2 3; do node tests/honest-check.js real "$PWD/real/quiet" $((i * 5)) 5 "$KIND" "$ROUND" > "out/$KIND-$PART-$i.txt" & pids+=($!); done
           for p in "${pids[@]}"; do wait "$p"; done
           test "$(cat out/*.txt | wc -l)" -eq "$(ls real/quiet | cut -d- -f2 | sort -u | wc -l)"
       - name: Measure 40 invented crashes, 10 in each of 4 programs

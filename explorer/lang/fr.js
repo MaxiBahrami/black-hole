@@ -318,6 +318,12 @@
   "Cet enregistrement n'a pas pu être chargé. Es-tu en ligne ? GW150914 marche aussi sans internet.",
 "{0}: without the wave, something is left. Only {1} of 100 quiet moments are louder. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0} : sans l'onde, il reste quelque chose. Seuls {1} moments calmes sur 100 sont plus forts. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
+"{0}: careful. {1} seconds before the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
+  "{0} : attention. {1} secondes avant la collision, le détecteur est {2} fois plus bruyant que d’habitude. Une telle perturbation peut fausser toute la mesure.",
+"{0}: careful. {1} seconds after the crash, the detector is {2} times louder than usual. Such a disturbance can spoil the whole measurement.":
+  "{0} : attention. {1} secondes après la collision, le détecteur est {2} fois plus bruyant que d’habitude. Une telle perturbation peut fausser toute la mesure.",
+"{0}: careful. Around the crash, the detector is {2} times louder than usual, even without the wave. Such a disturbance can spoil the whole measurement.":
+  "{0} : attention. Autour de la collision, le détecteur est {2} fois plus bruyant que d’habitude, même sans l’onde. Une telle perturbation peut fausser toute la mesure.",
 "{0}: without the wave, something is left. It is louder than every quiet moment. It can be a disturbance in the detector, or something our simple wave leaves out.":
   "{0} : sans l'onde, il reste quelque chose. C'est plus fort que tous les moments calmes. C'est peut-être une perturbation du détecteur, ou quelque chose que notre onde simple laisse de côté.",
 "The result in your link":
