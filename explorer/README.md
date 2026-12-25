@@ -243,14 +243,15 @@ The tests compare the code with results that are known exactly: light circles, l
 4. **The walk.** 160 walkers in four separate teams (differential evolution, [ter Braak 2006](https://doi.org/10.1007/s11222-006-8769-1)). They first move freely, then settle. One kind of step follows the curve where mass ratio and spin make up for each other, because walkers got stuck there. The page compares the teams (Gelman and Rubin's R).
 5. **The result.** The middle value and the range that holds 90 of 100 walkers, in the same units as the official list.
 
-**Are the error bars honest?** We hid 800 invented crashes in noise as loud as in the real detectors, measured the noise and the crash each time, and counted how often the truth was inside the 90% error bar. It should be 90 of 100, and chance alone gives ± 1.5.
+**Are the error bars honest?** We hid 1600 invented crashes in noise as loud as in the real detectors, measured the noise and the crash each time, and counted how often the truth was inside the 90% error bar. It should be 90 of 100, and chance alone gives ± 1.5 for 400 crashes and ± 1.1 for 800.
 
 | Invented crashes | Heavier mass | Lighter mass | Both | Chirp mass | Spin | Distance | Tilt | Direction |
 |---|---|---|---|---|---|---|---|---|
-| 400 heavy (Hanford, Livingston) | 91 | 90 | 92 | 93 | 92 | 93 | 91 | 90 |
-| 400 light (with Virgo) | 90 | 90 | 91 | 92 | 89 | 91 | 92 | 93 |
+| 400 heavy (Hanford, Livingston) | 89 | 90 | 91 | 92 | 88 | 92 | 91 | 92 |
+| 800 new heavy, second run | 92 | 90 | 91 | 90 | 91 | 92 | 90 | 92 |
+| 400 light (with Virgo) | 91 | 92 | 92 | 90 | 92 | 91 | 93 | 94 |
 
-So the bars are right. The truth is also spread evenly from one end of the walkers to the other: the lowest of 16 p-values is 0.06. This is the third run. The first one failed and showed that the crash was counted as noise. The second one passed, but with a small shift that led to a smoother noise curve. Each run used new crashes.
+So the bars have the right length. We also test that the truth is spread evenly from one end of the walkers to the other, and there one of the 24 tests failed: in the [first run](https://github.com/MaxiBahrami/black-hole/actions/runs/51685141732) our lighter mass of heavy crashes was a little too high (p = 0.004, the limit is 0.006). Before we looked further we wrote down a rule: a real shift must appear again, and more clearly, in 800 new crashes. The [second run](https://github.com/MaxiBahrami/black-hole/actions/runs/51690537808) passed all its tests, so most of it was chance. A shift of up to about a tenth of an error bar may be left. Earlier versions of the method had their own runs: the first of all failed and showed that the crash was counted as noise, and another one led to a smoother noise curve.
 
 The noise in this test is perfectly regular. Real noise is not, and this test does not cover that. The invented crashes use the same wave formula as the measurement, so it does not test the formula either. For that there is a second test: GitHub's computers install LIGO's own program LALSuite, compare our wave with it tone by tone, and let two newer programs invent a crash for our lab ([results](https://github.com/MaxiBahrami/black-hole/actions/workflows/referee.yml), `tests/referee.py`, `tests/referee.test.js`, `tests/other-waves.js`). GitHub's computers run the test after every change of the method, and [everybody can see the results](https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml).
 
