@@ -35,3 +35,9 @@ So the main answer may be used. The answer from all 20 is only shown as a warnin
 The bars are wider than the rules expected: about ± 0.9 for the 17 crashes, not ± 0.3 to 0.5. In the tests with A = 1, 0 was outside the 99.7% bar in 28 of 40 groups. With A = 2, 1 was outside the 99.7% bar in 12 of 20 groups. With A = 0, it was in only 2 of 20. **So we would miss many real differences.** "Einstein fits" will mean "within a wide bar".
 
 The runs: [A = 1](https://github.com/MaxiBahrami/black-hole/actions/runs/51847235371), [A = 1 again](https://github.com/MaxiBahrami/black-hole/actions/runs/51847244120), [A = 0](https://github.com/MaxiBahrami/black-hole/actions/runs/51847247552), [A = 2](https://github.com/MaxiBahrami/black-hole/actions/runs/51847251358), [tilted spins](https://github.com/MaxiBahrami/black-hole/actions/runs/51847239724), [any strength](https://github.com/MaxiBahrami/black-hole/actions/runs/51847259236), [like the known crashes](https://github.com/MaxiBahrami/black-hole/actions/runs/51847255601).
+
+## Added later on 26 December 2026: the tests run once more
+
+Still nobody has looked. While testing very heavy crashes we found a real mistake in the walk: one kind of step could not always be undone, and that is not allowed (`Z.there` in `measure.js`, `tests/walk.test.js`). The four tests above used this step. So they are repeated with the repaired walk and new crashes. **The pass marks stay the same:** with A = 1 the truth is inside the 90% bar in at least 31 of 40 groups and there is at most 1 false hint. With A = 0 and A = 2 it is inside in at least 15 of 20 groups. Tilted spins move the answer by at most half of the bar's half-width. The two known crashes agree with Einstein.
+
+If the main answer fails now, nobody looks, even though it passed before.
