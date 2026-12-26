@@ -186,6 +186,7 @@ node tests/measure.test.js
 node tests/crashes.test.js
 node tests/repeat.test.js
 node tests/shortcut.test.js
+node tests/walk.test.js
 node tests/exact.test.js
 node tests/method.test.js
 ```
