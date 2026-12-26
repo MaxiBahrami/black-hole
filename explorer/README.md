@@ -285,6 +285,8 @@ The wave formula is IMRPhenomXHM with four tones and spins along the orbit. The 
 
 **Twenty newer crashes.** They were chosen by a rule before we measured any of them (`tools/twenty.txt`). GitHub's computers fetched the recordings (`tools/many.py`), found the exact moment (`tools/when.js`) and measured each crash twice (`tools/results.js`). 147 of 158 official values lie inside our error bars. The other 11 belong to three crashes, and the [method page](https://maxibahrami.github.io/black-hole/explorer/method.html) explains each one: for GW250207 LIGO also used Hanford, and for GW241127 and GW231123 the answer depends on the formula, even in LIGO's own results.
 
+**Are the higher tones as strong as Einstein's theory says?** We asked 17 newer crashes together, with [rules](HIGHER-TONES-RULES.md) that were public before we looked. The [result](HIGHER-TONES-RESULT.md) is no clear answer: 0.34 times as strong as the theory says, but with a 90% error bar from 0 to 0.93 and a 99.7% bar from 0 to 2.13. To combine the crashes again: `node tools/together.js tools/tones`.
+
 ## What is simplified
 
 - The gas disk is thin, and its clouds are an artist's texture. Its speed, colour shift and brightness shift are computed.

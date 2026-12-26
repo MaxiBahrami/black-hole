@@ -1,0 +1,1 @@
+The four tests of HIGHER-TONES-RULES.md passed on 26 December 2026. The results are in HIGHER-TONES-CHOICES.md. From now on tools/strength.js may measure the 20 newer crashes.
