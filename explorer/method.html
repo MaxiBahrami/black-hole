@@ -164,11 +164,17 @@ figure{margin:16px 0}figcaption{color:var(--soft);font-size:13px;margin-top:6px}
 <tr><th>Reported</th><td>Median, 90% interval</td><td>Median, 90% symmetric interval</td></tr>
 </tbody></table></div>
 
-<h2>11. Repeat it</h2>
+<h2>11. Are the higher tones as strong as Einstein's theory says?</h2>
+<p>A crash has one main tone and weaker, higher ones. We let the strength A of the tone (3, 3) be free: 1 is what the theory says, 0 means the tone is not there. Before looking, every value from 0 to 5 counts the same. We wrote the <a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/HIGHER-TONES-RULES.md">rules</a> and <a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/HIGHER-TONES-CHOICES.md">all choices</a> before anybody looked at the 20 newer crashes, and tested the program with invented crashes in real noise first. The main answer comes from 17 of them. Three were left out from the start, because published papers report tilted spins.</p>
+<div class="wide"><table><caption>The main answer, and GW190814 with GW190412, which others tested before.</caption><tr><th>Crashes</th><th>A</th><th>90% interval</th><th>99.7% interval</th></tr>
+<tr><td>17 crashes</td><td>0.34</td><td>0.00 to 0.93</td><td>0.00 to 2.13</td></tr>
+<tr><td>2 known</td><td>1.61</td><td>0.89 to 2.77</td><td>0.75 to 4.84</td></tr></table></div>
+<p><b>By our rules this is no clear answer.</b> 1 lies outside the 90% interval but inside the 99.7% interval. So we neither confirm the theory with these 17 crashes nor have a hint against it, and we cannot say that we hear this tone in them. Seen afterwards, the number is low: of 100 invented groups with A = 1, only 1 had the 1 as far out. Of 40 groups without the tone it was 16. But the two known crashes, where the tone is loudest, do show it, and all 19 together give 1.13 (0.78 to 1.51). Chance is the most likely explanation. The whole <a href="https://github.com/MaxiBahrami/black-hole/blob/main/explorer/HIGHER-TONES-RESULT.md">result</a> also tells what went wrong with all 20.</p>
+<h2>12. Repeat it</h2>
 <p>Every result has a code, and “Copy link” on the measuring page puts the settings, the method version and the result into a link. All mathematical functions are our own, built from + − × ÷ and square roots, because browsers round sines and logarithms differently. For six events, the engines of Node (the one in Chrome) and Safari gave identical results to the last bit, and so did Chrome itself for GW250114. Firefox has not been tested.</p>
 <p>The table of section 8: <code>node tools/results.js</code>. The one of section 9 comes from <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/twenty.yml">GitHub’s computers</a>. The test of the error bars: <code>node tests/honest-check.js</code>. GitHub’s computers run it after every change of the method, and <a href="https://github.com/MaxiBahrami/black-hole/actions/workflows/truth-test.yml">everybody can see the results</a>. The history of the method is in the <a href="https://github.com/MaxiBahrami/black-hole/tree/main/explorer#how-a-crash-is-measured">project notes</a>.</p>
 
-<h2>12. Questions for a reviewer</h2>
+<h2>13. Questions for a reviewer</h2>
 <ol>
 <li>Is a noise spectrum from only 13 pieces of 4 seconds good enough at these signal strengths? How much does its own uncertainty widen the intervals?</li>
 <li>Is it right to stop at 0.15 c³/GM, or does that lose too much of the ringdown for the heaviest events?</li>
