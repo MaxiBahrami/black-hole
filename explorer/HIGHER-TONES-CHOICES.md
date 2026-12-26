@@ -1,0 +1,37 @@
+# Higher tones: what the rules did not say
+
+**Written on 26 December 2026, before anybody here looked at the higher tones of the 20 newer crashes.** The [rules](HIGHER-TONES-RULES.md) stay as they are. While we tested with invented crashes, we had to make choices that the rules do not name. Here they are, so that everybody can see that they were made before the result.
+
+## Three choices
+
+1. **The error bar is the shortest one that holds 90% (or 99.7%).** The usual bar leaves out 5% at each end, so it can never include 0, even when the tone is not there.
+2. **The mass ratios are learned from the group.** How unequal are the two black holes of a pair usually? A wrong guess pulls A away from the truth. So the 17 crashes tell us this together with A: all powers of the mass ratio from -2 to 8 count the same before looking.
+3. **Recordings with a loud disturbance do not count in the tests.** Loud means more than twice as loud as usual, somewhere in the 32 seconds. This happened in about 6 of 100 pieces of noise. None of the 20 real recordings is that loud (at most 1.25 times), so no real crash is left out. With the loud pieces, the tests would have failed.
+
+## How we will look
+
+- Every crash is measured with `tools/strength.js`: start number 1, four teams, 10,000 steps after the warm-up. If the teams do not agree (R above 1.05), that crash walks four times as long.
+- Then all of them are measured again with start number 2. We tell both answers. The first one counts.
+- The 17 crashes are combined with `Z.together`. The answer from all 20 is only a warning example, see below.
+- Nobody looks before we know why very heavy invented crashes failed one check of the ordinary measurement (pull request 18).
+
+## The four tests
+
+The first two rounds found mistakes, and we repaired them. So these are the results of the third round, with new crashes. The pass marks were written down before it.
+
+| Test | 17 crashes | All 20 |
+|---|---|---|
+| 1. A = 1: the truth is inside the 90% bar | 36 of 40 | 33 of 40 |
+| 1. A = 1: false hints (1 outside the 99.7% bar, at most 1 allowed) | 1 of 40 | **2 of 40, failed** |
+| 2. A = 0: the truth is inside | 19 of 20 | 18 of 20 |
+| 2. A = 2: the truth is inside | 19 of 20 | 18 of 20 |
+| 3. Tilted spins move the answer by | +0.24 ± 0.11, that is 0.26 of the bar's half-width | +0.27 ± 0.10, that is **0.53**, too much |
+| 4. GW190814 and GW190412 together | 1.6, 90% bar 0.9 to 2.8: agrees with Einstein | |
+
+So the main answer may be used. The answer from all 20 is only shown as a warning example, as the rules say. The reason is mostly GW231123: its signal is so short that noise can make a completely wrong wave fit better than the true one.
+
+## What we expect now
+
+The bars are wider than the rules expected: about ± 0.9 for the 17 crashes, not ± 0.3 to 0.5. In the tests with A = 1, 0 was outside the 99.7% bar in 28 of 40 groups. With A = 2, 1 was outside the 99.7% bar in 12 of 20 groups. With A = 0, it was in only 2 of 20. **So we would miss many real differences.** "Einstein fits" will mean "within a wide bar".
+
+The runs: [A = 1](https://github.com/MaxiBahrami/black-hole/actions/runs/51847235371), [A = 1 again](https://github.com/MaxiBahrami/black-hole/actions/runs/51847244120), [A = 0](https://github.com/MaxiBahrami/black-hole/actions/runs/51847247552), [A = 2](https://github.com/MaxiBahrami/black-hole/actions/runs/51847251358), [tilted spins](https://github.com/MaxiBahrami/black-hole/actions/runs/51847239724), [any strength](https://github.com/MaxiBahrami/black-hole/actions/runs/51847259236), [like the known crashes](https://github.com/MaxiBahrami/black-hole/actions/runs/51847255601).
