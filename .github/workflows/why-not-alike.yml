@@ -1,0 +1,30 @@
+# LIGO's wave without tilt was not quite ours for crashes like GW241011. Which part is different? Every line is one crash, 1 = the same wave
+name: Why not alike?
+on:
+  push:
+    branches-ignore: [main]
+    paths: [.github/workflows/why-not-alike.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v8
+        with: { name: GW241011_233834, run-id: 51791156696, github-token: "${{ github.token }}", path: explorer/real }
+      - working-directory: explorer
+        run: |
+          pip install -q lalsuite==8.0.2
+          WAVES=ask node tests/honest-check.js real "$PWD/real/quiet" 0 4 like 5 1 > asked.txt
+          one() { name=$1; shift; mkdir -p "w/$name"; env "$@" python tests/tilted.py asked.txt "w/$name" level && env "$@" node tests/tilted-check.js asked.txt "w/$name" > "w/$name.txt" 2>&1 || true; }
+          one XPHM A=1 & one XPHM-exact EXACT=1 & one XHM MODEL=IMRPhenomXHM & one XHM-exact MODEL=IMRPhenomXHM EXACT=1 & wait
+          for t in 2,2 3,3 2,1 4,4; do one "XPHM-only-$t" ONLY=$t & done; wait
+          for t in 2,2 3,3 2,1 4,4; do one "XPHM-exact-only-$t" EXACT=1 ONLY=$t & done; wait
+          for f in w/*.txt; do echo "== $f"; cat "$f"; done
