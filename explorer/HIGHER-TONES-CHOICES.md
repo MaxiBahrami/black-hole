@@ -49,3 +49,22 @@ The tilted-spin test stopped before it measured anything. Before it uses LIGO's 
 **The reason is not our wave.** LIGO's formula without tilt (IMRPhenomXHM) and ours are alike to 0.99998 for the same crashes. LIGO's formula with tilt (IMRPhenomXPHM) can calculate the wobble in several ways. Its usual way (PrecVersion 300) is a little off as soon as the black holes spin, also when nothing is tilted. The newer way (320, SpinTaylor) is exactly the formula without tilt then, and it worked for 150 of 150 chance crashes. The runs: [tone by tone](https://github.com/MaxiBahrami/black-hole/actions/runs/51958486408), [which setting](https://github.com/MaxiBahrami/black-hole/actions/runs/51958684482), [a little tilt](https://github.com/MaxiBahrami/black-hole/actions/runs/51958939739).
 
 **So this test now uses the newer way.** We decided this before any tilted result of this round existed. The third round used the usual way. Both limits stay the same: 0.995 for the check, and half of the bar's half-width for the test.
+
+## The results of this last round
+
+| Test | Allowed | 17 crashes | All 20 |
+|---|---|---|---|
+| 1. A = 1: the truth is inside the 90% bar | at least 31 of 40 | 39 of 40 | 38 of 40 |
+| 1. A = 1: false hints | at most 1 of 40 | 0 | 1 |
+| 2. A = 0: the truth is inside | at least 15 of 20 | 18 of 20 | 18 of 20 |
+| 2. A = 2: the truth is inside | at least 15 of 20 | 18 of 20 | 15 of 20 |
+| 3. Tilted spins move the answer by | at most 0.5 of the bar's half-width | -0.02 ± 0.10, that is 0.02 | +0.23 ± 0.09, that is **0.51, too much** |
+| 4. GW190814 and GW190412 together | 1 inside the 90% bar | 1.61, bar 0.89 to 2.77 | |
+
+**All four tests passed for the main answer.** So the 17 crashes are opened now. The answer from all 20 stays only a warning example.
+
+With A = 1, 0 was outside the 99.7% bar in 21 of 40 groups. With A = 2, 1 was outside in 14 of 20. So we may well miss a real difference, or not be able to say that we hear the tone at all.
+
+The runs: [A = 1](https://github.com/MaxiBahrami/black-hole/actions/runs/51936950777), [A = 1 again](https://github.com/MaxiBahrami/black-hole/actions/runs/51936956439), [A = 0](https://github.com/MaxiBahrami/black-hole/actions/runs/51936959514), [A = 2](https://github.com/MaxiBahrami/black-hole/actions/runs/51936962624), [tilted spins](https://github.com/MaxiBahrami/black-hole/actions/runs/51959121337), [any strength](https://github.com/MaxiBahrami/black-hole/actions/runs/51936968392), [like the known crashes](https://github.com/MaxiBahrami/black-hole/actions/runs/51936965615).
+
+`tools/together.js` combines the crashes and says what the result means. We wrote it before looking, and it gave the same numbers as our test program for 80 of 80 groups of invented crashes. `.github/workflows/real-tones.yml` measures the real ones.

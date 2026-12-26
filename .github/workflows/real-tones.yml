@@ -1,0 +1,45 @@
+# The question of HIGHER-TONES-RULES.md, asked to the 20 real crashes. It starts when tools/tests-passed.txt is saved, and that happens only after the four tests have passed
+name: Higher tones of the 20 real crashes
+on:
+  push:
+    branches-ignore: [main]
+    paths: [explorer/tools/tests-passed.txt]
+permissions:
+  contents: read
+jobs:
+  names:
+    runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.l.outputs.list }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - id: l
+        run: echo "list=$(grep -oE '^GW[0-9_]+' explorer/tools/twenty.txt | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+  measure:
+    needs: names
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { name: "${{ fromJSON(needs.names.outputs.list) }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - name: Two starts, 10000 steps. If the four teams do not agree, four times as long
+        working-directory: explorer
+        env: { NAME: "${{ matrix.name }}" }
+        run: |
+          mkdir out; one() { f="out/$NAME-$1.json"; node tools/strength.js "$NAME" "$1" 10000 > "$f"; if node -e 'process.exit(JSON.parse(require("fs").readFileSync(process.argv[1])).agree > 1.05 ? 0 : 1)' "$f"; then node tools/strength.js "$NAME" "$1" 40000 > "$f"; fi; }
+          one 1 & a=$!; one 2 & b=$!; wait $a; wait $b; test "$(cat out/*.json | wc -l)" -eq 2
+      - uses: actions/upload-artifact@v7
+        with: { name: "tone-${{ matrix.name }}", path: explorer/out }
+  together:
+    needs: measure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v8
+        with: { pattern: tone-*, path: all, merge-multiple: true }
+      - run: node explorer/tools/together.js all > result.md && cat result.md && cat result.md >> "$GITHUB_STEP_SUMMARY"
