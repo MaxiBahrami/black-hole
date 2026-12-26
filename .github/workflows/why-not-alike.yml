@@ -1,5 +1,5 @@
 # LIGO's wave formula with tilt (IMRPhenomXPHM), used for a crash without tilt, should be the same as its formula without tilt (IMRPhenomXHM, the one we use). For crashes like GW241011 it is not quite. Why?
-# First we compared tone by tone: ours and XHM are alike to 0.99998, but XPHM differs already in the main tone (run 51958486408). Now: which setting of XPHM, and for which masses and spins? 1 = the same wave
+# First we compared tone by tone: ours and XHM are alike to 0.99998, but XPHM differs already in the main tone (run 51958486408). Then we tried its settings (run 51958684482): it depends on how XPHM calculates the wobble. 1 = the same wave
 name: Why not alike?
 on:
   push:
