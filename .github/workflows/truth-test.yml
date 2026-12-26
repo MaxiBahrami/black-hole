@@ -1,15 +1,17 @@
-# Are the error bars of "Measure a crash" honest? Hides 800 invented crashes in noise, measures them all, and counts how often the truth lies inside the error bar.
+# Are the error bars of "Measure a crash" honest? Hides 1200 invented crashes in noise, measures them all, and counts how often the truth lies inside the error bar.
 # Runs after every change of the method on a branch, or by hand (Actions, Truth test, Run workflow). The result is on the page of the run.
 name: Truth test
 on:
   workflow_dispatch:
     inputs:
-      kinds: { description: "Which crashes", default: '["heavy","light"]' }
+      kinds: { description: "Which crashes", default: '["heavy","light","giant"]' }
       parts: { description: "Which parts of 40 crashes each. A part always has the same crashes, so take new numbers for new ones", default: "[1,2,3,4,5,6,7,8,9,10]" }
       recordings: { description: "For real noise: the number of a run of Recordings. The parts are then names of crashes, and their quiet pieces are used", default: "" }
       tone: { description: "For real noise: how strong the invented tone (3,3) is, a number or any. Then its strength is measured too", default: "" }
       tilted: { description: "For real noise and like: tilted = LIGO's program invents the crashes with tilted spins, level = the same without tilt", default: "" }
       round: { description: "For real noise: another number hides other crashes in the same quiet pieces", default: "0" }
+      long: { description: "For the giant crashes: write all, and every crash also walks four times as long (more than an hour)", default: "" }
+      noise: { description: "For computed noise: write known, and the program is told how loud the noise really is. Only to look for mistakes", default: "" }
   push:
     branches-ignore: [main]
     paths: [.github/workflows/truth-test.yml, explorer/measure.js, explorer/signal.js, explorer/phenom.js, explorer/xhm.js, explorer/exact.js, explorer/tests/honest-check.js]
@@ -22,10 +24,10 @@ concurrency:
 jobs:
   measure:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     strategy:
       matrix:
-        kind: ${{ fromJSON(inputs.kinds || '["heavy","light"]') }}
+        kind: ${{ fromJSON(inputs.kinds || '["heavy","light","giant"]') }}
         part: ${{ fromJSON(inputs.parts || '[1,2,3,4,5,6,7,8,9,10]') }}
     steps:
       - uses: actions/checkout@v7
@@ -73,6 +75,8 @@ jobs:
         env:
           KIND: ${{ matrix.kind }}
           PART: ${{ matrix.part }}
+          LONG: ${{ inputs.long }}
+          NOISE: ${{ inputs.noise }}
         run: |
           mkdir out; pids=()
           for i in 1 2 3 4; do seed=$((50000 + PART * 10 + i)); node tests/honest-check.js one "$seed" 10 "$KIND" > "out/$KIND-$seed.txt" & pids+=($!); done
@@ -97,5 +101,5 @@ jobs:
       - name: Count how often the truth lies inside the error bar
         run: |
           bad=0
-          for kind in heavy light; do ls all/$kind-*.txt > /dev/null 2>&1 || continue; echo "## $kind"; echo '```'; node explorer/tests/honest-check.js add all/$kind-*.txt || bad=1; echo '```'; done > result.md
+          for kind in heavy light giant; do ls all/$kind-*.txt > /dev/null 2>&1 || continue; echo "## $kind"; echo '```'; node explorer/tests/honest-check.js add all/$kind-*.txt || bad=1; echo '```'; done > result.md
           cat result.md; cat result.md >> "$GITHUB_STEP_SUMMARY"; exit $bad

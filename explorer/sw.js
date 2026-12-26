@@ -1,6 +1,7 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-a7aaeda04147", FILES = {
+const VERSION = "black-hole-e7bf28a531e0", FILES = {
+ "HIGHER-TONES-CHOICES.md": "f70b9415c0b1",
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -17,9 +18,9 @@ const VERSION = "black-hole-a7aaeda04147", FILES = {
  "data/atlas.js": "124c5c691e4b",
  "data/crashes.js": "a7b05f00685b",
  "data/gw150914.js": "2ce7a1c3835d",
- "data/results.js": "3da4063df1a1",
+ "data/results.js": "c2dc29590768",
  "data/star.js": "bff2332fe073",
- "data/twenty.js": "34af71dc636d",
+ "data/twenty.js": "c20130e576f1",
  "draw.js": "fc69c313c1ef",
  "exact.js": "410a9be0c872",
  "explain.js": "494aeb40f28e",
@@ -41,10 +42,10 @@ const VERSION = "black-hole-a7aaeda04147", FILES = {
  "licences/ripple-MIT.txt": "ea7dc881f449",
  "manifest.webmanifest": "f88b5fd7cca0",
  "measure.html": "c6add845c34e",
- "measure.js": "33c866e5e979",
+ "measure.js": "2b77a3f46e78",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
- "method.html": "a549eb3e0784",
+ "method.html": "fc01e3f712cf",
  "method.js": "f694eaaabbc6",
  "phenom.js": "5cf4016d2fcc",
  "photo.html": "d1173c1ceb32",
@@ -52,7 +53,7 @@ const VERSION = "black-hole-a7aaeda04147", FILES = {
  "physics.js": "b4cc139abe8f",
  "render.js": "49aa74e77378",
  "render2.js": "59fdf48c3e6e",
- "repeat.js": "b4bf4fb58c0d",
+ "repeat.js": "0fb9a6b87193",
  "signal.html": "6e4a43173599",
  "signal.js": "199914dc10f3",
  "speed.js": "b2742f587b96",
