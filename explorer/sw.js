@@ -1,6 +1,6 @@
 /* Keeps a copy of all pages, so they open without internet. Written by tools/offline.js, don't change it by hand. */
 "use strict";
-const VERSION = "black-hole-dadf438008cb", FILES = {
+const VERSION = "black-hole-e8b046b79841", FILES = {
  "app.js": "fe70822d8cc9",
  "app2.js": "c6c8781e8617",
  "app3.js": "d46f302d7999",
@@ -19,7 +19,7 @@ const VERSION = "black-hole-dadf438008cb", FILES = {
  "data/gw150914.js": "2ce7a1c3835d",
  "data/results.js": "c2dc29590768",
  "data/star.js": "bff2332fe073",
- "data/twenty.js": "f83ac992c49a",
+ "data/twenty.js": "c20130e576f1",
  "draw.js": "fc69c313c1ef",
  "exact.js": "410a9be0c872",
  "explain.js": "494aeb40f28e",
@@ -44,7 +44,7 @@ const VERSION = "black-hole-dadf438008cb", FILES = {
  "measure.js": "98ad2a6d8c03",
  "merge.js": "14de1d40b810",
  "merger.html": "39c458de8eec",
- "method.html": "40e78a92b75f",
+ "method.html": "ac48fec67606",
  "method.js": "f694eaaabbc6",
  "phenom.js": "5cf4016d2fcc",
  "photo.html": "d1173c1ceb32",
