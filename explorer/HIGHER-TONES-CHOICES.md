@@ -41,3 +41,11 @@ The runs: [A = 1](https://github.com/MaxiBahrami/black-hole/actions/runs/5184723
 Still nobody has looked. While testing very heavy crashes we found a real mistake in the walk: one kind of step could not always be undone, and that is not allowed (`Z.there` in `measure.js`, `tests/walk.test.js`). The four tests above used this step. So they are repeated with the repaired walk and new crashes. **The pass marks stay the same:** with A = 1 the truth is inside the 90% bar in at least 31 of 40 groups and there is at most 1 false hint. With A = 0 and A = 2 it is inside in at least 15 of 20 groups. Tilted spins move the answer by at most half of the bar's half-width. The two known crashes agree with Einstein.
 
 If the main answer fails now, nobody looks, even though it passed before.
+
+## Added on 26 December 2026, before the tilted-spin test of this last round
+
+The tilted-spin test stopped before it measured anything. Before it uses LIGO's waves, it checks that they are our waves when nothing is tilted, and for crashes like GW241011 they were only alike to 0.993 (we ask for 0.995).
+
+**The reason is not our wave.** LIGO's formula without tilt (IMRPhenomXHM) and ours are alike to 0.99998 for the same crashes. LIGO's formula with tilt (IMRPhenomXPHM) can calculate the wobble in several ways. Its usual way (PrecVersion 300) is a little off as soon as the black holes spin, also when nothing is tilted. The newer way (320, SpinTaylor) is exactly the formula without tilt then, and it worked for 150 of 150 chance crashes. The runs: [tone by tone](https://github.com/MaxiBahrami/black-hole/actions/runs/51958486408), [which setting](https://github.com/MaxiBahrami/black-hole/actions/runs/51958684482), [a little tilt](https://github.com/MaxiBahrami/black-hole/actions/runs/51958939739).
+
+**So this test now uses the newer way.** We decided this before any tilted result of this round existed. The third round used the usual way. Both limits stay the same: 0.995 for the check, and half of the bar's half-width for the test.

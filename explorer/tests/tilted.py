@@ -11,16 +11,10 @@ for line in open(sys.argv[1]):
         for l, k in ((2, 2), (3, 3), (2, 1), (4, 4)):
             sim.SimInspiralModeArrayActivateMode(m, l, k); sim.SimInspiralModeArrayActivateMode(m, l, -k)
         sim.SimInspiralWaveformParamsInsertModeArray(p, m)
-    # only for looking into differences (see why-not-alike.yml). EXACT=1: without LALSuite's own shortcut for the higher tones and the tilt. MODEL: another formula. ONLY=3,3: the main tone and this one
-    if os.environ.get("EXACT"):
-        sim.SimInspiralWaveformParamsInsertPhenomXHMThresholdMband(p, 0.); sim.SimInspiralWaveformParamsInsertPhenomXPHMThresholdMband(p, 0.)
-    if os.environ.get("ONLY"):
-        m = sim.SimInspiralCreateModeArray()
-        for l, k in {(2, 2), tuple(int(v) for v in os.environ["ONLY"].split(","))}:
-            sim.SimInspiralModeArrayActivateMode(m, l, k); sim.SimInspiralModeArrayActivateMode(m, l, -k)
-        sim.SimInspiralWaveformParamsInsertModeArray(p, m)
+    # LALSuite can calculate the wobble in several ways. Its usual way (300) is not quite the formula without tilt when the tilt is zero, the newer one (320, SpinTaylor) is: tests/why-not-alike.py
+    sim.SimInspiralWaveformParamsInsertPhenomXPrecVersion(p, 320)
     # the two directions of stretching at every tone from 20 to 1000 hertz. The spins are given at 20 hertz
-    h, c = sim.SimInspiralChooseFDWaveform(q["m1"] * SUN, q["m2"] * SUN, *a, *b, q["d"] * MPC, q["tilt"], q["turn"], 0., 0., 0., DF, 20., 1024., 20., p, getattr(sim, os.environ.get("MODEL", "IMRPhenomXPHM")))
+    h, c = sim.SimInspiralChooseFDWaveform(q["m1"] * SUN, q["m2"] * SUN, *a, *b, q["d"] * MPC, q["tilt"], q["turn"], 0., 0., 0., DF, 20., 1024., 20., p, sim.IMRPhenomXPHM)
     h, c = (np.append(w.data.data, np.zeros(max(0, KB + 1 - len(w.data.data))))[KA:KB + 1] for w in (h, c))
     assert np.all(np.isfinite(h)) and np.any(h), q["piece"]
     np.concatenate([h.real, h.imag, c.real, c.imag]).astype("<f8").tofile(os.path.join(sys.argv[2], q["piece"] + ".f64"))
